@@ -1,310 +1,310 @@
-# 钩子设计手册
+# Cẩm nang thiết kế hook
 
-## 核心理念：每集结尾都是一道门
+## Triết lý cốt lõi: Mỗi đoạn kết tập là một cánh cửa
 
-观众看完一集，手指悬在屏幕上——划走还是继续？这个决定在最后10秒做出。钩子的作用就是让那根手指"划不动"。
+Xem xong một tập, ngón tay khán giả treo lơ lửng trên màn hình — lướt đi hay xem tiếp? Quyết định này được đưa ra trong 10 giây cuối cùng. Vai trò của hook chính là làm cho ngón tay đó "lướt không nổi".
 
-**钩子公式：** 制造一个观众"必须知道答案"的问题，然后——不给答案。
+**Công thức hook:** Tạo ra một câu hỏi mà khán giả "buộc phải biết đáp án", rồi — không đưa đáp án.
 
 ---
 
-## 5种钩子类型
+## 5 loại hook
 
-### 类型一：悬念钩
+### Loại một: Hook nút thắt
 
-**一句话定义：** 抛出一个关键疑问，答案留到下一集
+**Định nghĩa một câu:** Ném ra một nghi vấn then chốt, đáp án để dành đến tập sau
 
-**适用场景：** 所有题材通用，最基础也最有效的钩子
+**Tình huống áp dụng:** Dùng chung cho mọi thể loại, là loại hook cơ bản nhất và cũng hiệu quả nhất
 
-**机制：** 建立期待 → 接近答案 → 在揭晓前切断
+**Cơ chế:** Dựng kỳ vọng → tiến gần đáp án → cắt ngang ngay trước khi hé lộ
 
-**子模式：**
+**Các dạng con:**
 
-| 子模式 | 描述 | 示例 |
+| Dạng con | Mô tả | Ví dụ |
 |--------|------|------|
-| 身份悬念 | 某人真实身份即将揭晓 | 他缓缓摘下面具—— |
-| 结果悬念 | 某件事的结果悬而未决 | 验孕棒上的第二条线…… |
-| 选择悬念 | 主角面临艰难抉择 | 左边是他，右边是她，她看了看两人—— |
-| 来者悬念 | 有人来了但不知道是谁 | 门铃响了。这个时间，会是谁？ |
-| 发现悬念 | 发现了什么但观众没看到 | 她打开抽屉，瞳孔骤缩—— |
+| Nút thắt danh tính | Thân phận thật của một người sắp được hé lộ | Anh ta từ từ tháo mặt nạ xuống—— |
+| Nút thắt kết quả | Kết quả của một sự việc còn treo lửng chưa ngã ngũ | Vạch thứ hai trên que thử thai…… |
+| Nút thắt lựa chọn | Nhân vật chính đối mặt một quyết định nghiệt ngã | Bên trái là anh ấy, bên phải là cô ấy, cô nhìn hai người—— |
+| Nút thắt kẻ đến | Có người tới nhưng không biết là ai | Chuông cửa reo. Giờ này, sẽ là ai? |
+| Nút thắt phát hiện | Phát hiện ra thứ gì đó nhưng khán giả chưa thấy | Cô mở ngăn kéo, đồng tử co rút đột ngột—— |
 
-**剧本示例：**
-> △ （特写）她颤抖着打开那个快递盒。
+**Ví dụ kịch bản:**
+> △ （đặc tả）Cô run rẩy mở chiếc hộp bưu kiện đó.
 >
-> △ 里面不是她订的东西。是一张照片。
+> △ Bên trong không phải món cô đặt. Là một tấm ảnh.
 >
-> △ （特写）照片上的人——她认出来了。
+> △ （đặc tả）Người trong ảnh—— cô nhận ra rồi.
 >
-> **女主**（画外音，颤抖）："这不可能……你不是已经……"
+> **Nữ chính**（lời ngoài hình, run rẩy）: "Không thể nào…… anh chẳng phải đã……"
 >
-> 【本集完】
+> 【Hết tập】
 
-**设计要点：**
-- 疑问必须和核心剧情相关（不要用无关紧要的悬念骗观众）
-- 下一集必须回应这个悬念（不能装作没发生过）
-- 回应后可以不完全解答，但必须给出新信息
+**Điểm mấu chốt khi thiết kế:**
+- Nghi vấn phải liên quan đến cốt truyện chính (đừng dùng nút thắt vặt vãnh không liên quan để lừa khán giả)
+- Tập sau bắt buộc phải hồi đáp nút thắt này (không được giả vờ như chưa từng xảy ra)
+- Sau khi hồi đáp có thể chưa giải hết, nhưng bắt buộc phải đưa ra thông tin mới
 
 ---
 
-### 类型二：反转钩
+### Loại hai: Hook cú lật (twist)
 
-**一句话定义：** 在最后一刻抛出颠覆观众预期的信息
+**Định nghĩa một câu:** Vào khoảnh khắc cuối cùng ném ra thông tin lật đổ kỳ vọng của khán giả
 
-**适用场景：** 悬疑探案、重生穿越、古装宫廷、都市情感
+**Tình huống áp dụng:** Trinh thám huyền nghi, Trọng sinh xuyên không, Cổ trang cung đình, Tình cảm đô thị
 
-**机制：** 观众以为A → 最后一秒揭示其实是B → 切断
+**Cơ chế:** Khán giả tưởng là A → giây cuối cùng hé lộ thật ra là B → cắt ngang
 
-**子模式：**
+**Các dạng con:**
 
-| 子模式 | 描述 | 示例 |
+| Dạng con | Mô tả | Ví dụ |
 |--------|------|------|
-| 身份反转 | 以为是好人实则坏人（或反之） | 她背后传来他的声音——但说的是另一种语言 |
-| 局势反转 | 以为赢了实则输了（或反之） | 合同签完了。但最后一页…… |
-| 关系反转 | 以为是A关系实则是B关系 | DNA报告上写着——亲缘关系：父女 |
-| 时间反转 | 以为是现在实则是过去/未来 | 镜子里的她，头发全白了 |
-| 动机反转 | 以为是这个原因实则另有隐情 | "我从来没有恨过你。我恨的是我自己。" |
+| Lật danh tính | Tưởng là người tốt hoá ra kẻ xấu (hoặc ngược lại) | Sau lưng cô vang lên giọng anh—— nhưng nói bằng một thứ tiếng khác |
+| Lật cục diện | Tưởng đã thắng hoá ra đã thua (hoặc ngược lại) | Hợp đồng đã ký xong. Nhưng trang cuối cùng…… |
+| Lật quan hệ | Tưởng là quan hệ A hoá ra là quan hệ B | Trên bản báo cáo ADN ghi—— quan hệ huyết thống: cha con |
+| Lật thời gian | Tưởng là hiện tại hoá ra là quá khứ/tương lai | Cô trong gương, tóc đã bạc trắng |
+| Lật động cơ | Tưởng là vì lý do này hoá ra có uẩn khúc khác | "Anh chưa từng hận em. Người anh hận là chính bản thân anh." |
 
-**剧本示例：**
-> △ （全景）婚礼现场。宾客掌声雷动。
+**Ví dụ kịch bản:**
+> △ （toàn cảnh）Hiện trường hôn lễ. Quan khách vỗ tay như sấm.
 >
-> **主持人**："新郎可以亲吻新娘了。"
+> **Người dẫn chương trình**: "Chú rể có thể hôn cô dâu."
 >
-> △ 新郎掀开头纱。
+> △ Chú rể vén khăn voan lên.
 >
-> △ （特写）新郎的手——僵住了。
+> △ （đặc tả）Bàn tay chú rể—— cứng đờ.
 >
-> △ 头纱下面的人——不是她。
+> △ Người dưới lớp khăn voan—— không phải cô ấy.
 >
-> 【本集完】
+> 【Hết tập】
 
-**设计要点：**
-- 反转必须有前面的铺垫支撑（不能凭空跳出来）
-- 反转的冲击力取决于之前建立的"以为"有多稳固
-- 一个好的反转钩能让观众想回去重看前面的剧情
+**Điểm mấu chốt khi thiết kế:**
+- Cú lật phải có phần dẫn dắt phía trước làm bệ đỡ (không được nhảy ra từ hư không)
+- Sức công phá của cú lật tuỳ thuộc vào cái "tưởng rằng" được dựng trước đó vững chắc đến mức nào
+- Một hook cú lật hay khiến khán giả muốn quay lại xem lại những tình tiết trước đó
 
-**使用频率：** 全剧不超过5-7次，用多了观众会免疫
+**Tần suất sử dụng:** Cả bộ phim không quá 5-7 lần, dùng nhiều khán giả sẽ nhờn
 
 ---
 
-### 类型三：情绪钩
+### Loại ba: Hook cảm xúc
 
-**一句话定义：** 把情绪推到最高点然后切断，让观众"意犹未尽"
+**Định nghĩa một câu:** Đẩy cảm xúc lên đỉnh điểm rồi cắt ngang, để khán giả "còn chưa đã thèm"
 
-**适用场景：** 甜宠、霸道总裁、都市情感、家庭伦理
+**Tình huống áp dụng:** Ngọt sủng, Tổng tài bá đạo, Tình cảm đô thị, Luân lý gia đình
 
-**机制：** 情感铺垫 → 情绪升温 → 即将到达顶峰 → 切断
+**Cơ chế:** Dẫn dắt cảm xúc → cảm xúc nóng dần → sắp chạm đỉnh → cắt ngang
 
-**子模式：**
+**Các dạng con:**
 
-| 子模式 | 描述 | 示例 |
+| Dạng con | Mô tả | Ví dụ |
 |--------|------|------|
-| 甜蜜中断 | 快要亲上了/告白了被打断 | 他凑近，呼吸交缠——手机响了 |
-| 心碎中断 | 情感崩溃的最高点切断 | 她转过身，眼泪终于掉下来—— |
-| 误会引爆 | 误会刚刚产生的一刻 | 她刚好看到他牵着另一个女人的手 |
-| 决绝中断 | 做出痛苦决定的瞬间 | "我们……分开吧。" 他愣住了—— |
-| 重逢中断 | 久别重逢但还没相认 | 人群中，她停下脚步。那个背影…… |
+| Ngắt ngang ngọt ngào | Sắp hôn nhau/tỏ tình thì bị cắt ngang | Anh ghé sát, hơi thở đan quyện—— điện thoại reo |
+| Ngắt ngang tan vỡ | Cắt ngang ngay đỉnh điểm sụp đổ cảm xúc | Cô quay người đi, nước mắt cuối cùng cũng rơi xuống—— |
+| Hiểu lầm bùng nổ | Đúng khoảnh khắc hiểu lầm vừa nảy sinh | Cô vừa vặn thấy anh nắm tay một người phụ nữ khác |
+| Ngắt ngang dứt khoát | Khoảnh khắc đưa ra quyết định đau đớn | "Chúng ta…… chia tay đi." Anh sững người—— |
+| Ngắt ngang trùng phùng | Xa cách lâu ngày gặp lại nhưng chưa nhận ra nhau | Giữa đám đông, cô dừng bước. Bóng lưng ấy…… |
 
-**剧本示例：**
-> △ （近景）天台。风吹过两人的头发。
+**Ví dụ kịch bản:**
+> △ （cận cảnh）Sân thượng. Gió lùa qua mái tóc hai người.
 >
-> **男主**（认真地看着她）："我想了很久，有句话一直没说。"
+> **Nam chính**（nghiêm túc nhìn cô）: "Anh đã suy nghĩ rất lâu, có một câu mãi chưa nói ra."
 >
-> **女主**（心跳加速）："什么话？"
+> **Nữ chính**（tim đập dồn dập）: "Câu gì?"
 >
-> △ 他深吸一口气，双手捧住她的脸。
+> △ Anh hít một hơi thật sâu, hai tay ôm lấy khuôn mặt cô.
 >
-> **男主**："从遇见你那天起，我——"
+> **Nam chính**: "Từ ngày gặp em, anh——"
 >
-> △ 楼下突然传来尖叫声。两人同时回头。
+> △ Dưới lầu bỗng vang lên tiếng thét. Hai người cùng quay đầu lại.
 >
-> △ 楼下——浓烟滚滚。
+> △ Dưới lầu—— khói đen cuồn cuộn.
 >
-> 【本集完】
+> 【Hết tập】
 
-**设计要点：**
-- 情绪铺垫要足够长（至少半集以上的情感积累）
-- 中断的方式要自然合理（不能太刻意）
-- 下一集开头要延续这个情绪（不能跳过当没发生）
-- 甜宠剧的情绪钩是留存利器，但不能每集都用同一种
+**Điểm mấu chốt khi thiết kế:**
+- Phần dẫn dắt cảm xúc phải đủ dài (ít nhất là nửa tập tích luỹ cảm xúc trở lên)
+- Cách cắt ngang phải tự nhiên hợp lý (không được quá gượng ép)
+- Đầu tập sau phải nối tiếp cảm xúc này (không được nhảy qua coi như chưa xảy ra)
+- Hook cảm xúc của phim ngọt sủng là vũ khí giữ chân khán giả, nhưng không được tập nào cũng dùng cùng một kiểu
 
 ---
 
-### 类型四：信息钩
+### Loại bốn: Hook thông tin
 
-**一句话定义：** 透露一个改变全局的关键信息，但只说一半
+**Định nghĩa một câu:** Tiết lộ một thông tin then chốt thay đổi toàn cục, nhưng chỉ nói một nửa
 
-**适用场景：** 悬疑探案、重生穿越、古装宫廷、战神归来
+**Tình huống áp dụng:** Trinh thám huyền nghi, Trọng sinh xuyên không, Cổ trang cung đình, Chiến thần trở về
 
-**机制：** 发现关键信息 → 开始解读 → 只解读了一部分 → 切断
+**Cơ chế:** Phát hiện thông tin then chốt → bắt đầu giải mã → chỉ giải mã được một phần → cắt ngang
 
-**子模式：**
+**Các dạng con:**
 
-| 子模式 | 描述 | 示例 |
+| Dạng con | Mô tả | Ví dụ |
 |--------|------|------|
-| 证据揭露 | 发现关键证据 | 监控录像里那个身影——穿着和他一模一样的衣服 |
-| 秘密泄露 | 无意中听到/看到秘密 | 她躲在门后，听到了不该听的对话 |
-| 记忆闪回 | 突然想起被遗忘的记忆 | 她的脑海中闪过一个画面——那天，他不在场 |
-| 文件发现 | 发现改变局势的文件 | 保险箱里，一份从未见过的遗嘱 |
-| 线索串联 | 散落的线索突然串起来 | 三张照片摆在一起，她突然明白了—— |
+| Phơi bày bằng chứng | Phát hiện bằng chứng then chốt | Bóng người trong đoạn ghi hình giám sát—— mặc bộ đồ y hệt anh ta |
+| Rò rỉ bí mật | Vô tình nghe được/thấy được bí mật | Cô nấp sau cánh cửa, nghe được cuộc trò chuyện không nên nghe |
+| Hồi tưởng ký ức | Bỗng nhớ ra ký ức đã bị lãng quên | Trong đầu cô loé lên một hình ảnh—— hôm đó, anh không có mặt |
+| Phát hiện tài liệu | Phát hiện tài liệu làm xoay chuyển cục diện | Trong két sắt, một bản di chúc chưa từng thấy |
+| Nối kết manh mối | Những manh mối rời rạc bỗng nối lại với nhau | Ba tấm ảnh xếp cạnh nhau, cô bỗng hiểu ra—— |
 
-**剧本示例：**
-> △ （近景）深夜书房。她翻开父亲的旧笔记本。
+**Ví dụ kịch bản:**
+> △ （cận cảnh）Phòng sách đêm khuya. Cô lật cuốn sổ tay cũ của cha.
 >
-> △ 大部分页面都是普通的工作记录。
+> △ Phần lớn các trang đều là ghi chép công việc bình thường.
 >
-> △ 直到最后一页。
+> △ Cho đến trang cuối cùng.
 >
-> △ （特写）笔记本最后一页，只有一行字：
+> △ （đặc tả）Trang cuối cuốn sổ, chỉ có một dòng chữ:
 >
-> "如果有一天你看到这段话，不要相信任何人。包括——"
+> "Nếu một ngày con đọc được những lời này, đừng tin bất kỳ ai. Kể cả——"
 >
-> △ 后面的字被撕掉了。
+> △ Phần chữ phía sau bị xé mất.
 >
-> 【本集完】
+> 【Hết tập】
 
-**设计要点：**
-- 信息必须和主线剧情强相关
-- "只说一半"是关键——给够暗示但不给答案
-- 不能让观众觉得信息是编剧硬塞进来的
-- 信息钩适合推动剧情进入新阶段
+**Điểm mấu chốt khi thiết kế:**
+- Thông tin bắt buộc phải liên quan chặt chẽ với cốt truyện tuyến chính
+- "Chỉ nói một nửa" là mấu chốt—— đưa đủ gợi ý nhưng không đưa đáp án
+- Không được để khán giả cảm thấy thông tin bị biên kịch nhét vào một cách cứng nhắc
+- Hook thông tin thích hợp để đẩy cốt truyện bước sang giai đoạn mới
 
 ---
 
-### 类型五：危机钩
+### Loại năm: Hook nguy cơ
 
-**一句话定义：** 突然出现重大危机或威胁，主角来不及反应
+**Định nghĩa một câu:** Bỗng xuất hiện nguy cơ hoặc mối đe doạ lớn, nhân vật chính không kịp phản ứng
 
-**适用场景：** 末日重生、古装宫廷、悬疑探案、战神归来
+**Tình huống áp dụng:** Tận thế trọng sinh, Cổ trang cung đình, Trinh thám huyền nghi, Chiến thần trở về
 
-**机制：** 平静/胜利的假象 → 突发危机 → 危险逼近 → 切断
+**Cơ chế:** Ảo tưởng bình yên/chiến thắng → nguy cơ ập đến bất ngờ → hiểm nguy áp sát → cắt ngang
 
-**子模式：**
+**Các dạng con:**
 
-| 子模式 | 描述 | 示例 |
+| Dạng con | Mô tả | Ví dụ |
 |--------|------|------|
-| 突袭 | 敌人突然出现或发动攻击 | 他们刚放松警惕，门被踢开了 |
-| 背刺 | 信任的人突然反水 | 她接过他递来的水，喝了一口——他笑了 |
-| 暴露 | 主角的秘密/计划被发现 | "你以为我不知道你在做什么？"背后传来冷笑 |
-| 倒计时 | 时限将至但还未完成 | 炸弹上的数字：00:00:47。而钥匙还在楼上 |
-| 绝境 | 被逼到无路可退 | 前面是悬崖，后面是追兵。她低头看了一眼—— |
+| Tập kích | Kẻ địch bỗng xuất hiện hoặc phát động tấn công | Họ vừa lơi lỏng cảnh giác, cánh cửa bị đạp tung |
+| Đâm sau lưng | Người mình tin tưởng bỗng trở mặt | Cô nhận ly nước anh đưa, uống một ngụm—— anh cười |
+| Bại lộ | Bí mật/kế hoạch của nhân vật chính bị phát hiện | "Cô tưởng tôi không biết cô đang làm gì sao?" Sau lưng vang lên tiếng cười lạnh |
+| Đếm ngược | Thời hạn sắp hết mà vẫn chưa hoàn thành | Con số trên quả bom: 00:00:47. Mà chìa khoá vẫn còn ở trên lầu |
+| Đường cùng | Bị dồn đến bước không còn đường lui | Trước mặt là vách núi, sau lưng là truy binh. Cô cúi đầu nhìn xuống một cái—— |
 
-**剧本示例：**
-> △ （全景）庆功宴。所有人举杯庆祝。
+**Ví dụ kịch bản:**
+> △ （toàn cảnh）Tiệc mừng công. Mọi người nâng ly chúc mừng.
 >
-> △ 女主笑着和同事碰杯。
+> △ Nữ chính cười chạm ly với đồng nghiệp.
 >
-> △ 手机震动。她低头看了一眼。
+> △ Điện thoại rung. Cô cúi đầu nhìn một cái.
 >
-> △ （特写）消息内容："你老公在三楼开房。拍到了。照片已发你邮箱。"
+> △ （đặc tả）Nội dung tin nhắn: "Chồng cô đang thuê phòng ở tầng ba. Chụp được rồi. Ảnh đã gửi vào email của cô."
 >
-> △ （近景）她的笑容凝固在脸上。
+> △ （cận cảnh）Nụ cười đông cứng trên mặt cô.
 >
-> △ 丈夫从对面走过来："老婆，敬你一杯。"
+> △ Người chồng từ phía đối diện đi tới: "Vợ à, anh kính em một ly."
 >
-> △ 她看着他，手里的酒杯在微微颤抖。
+> △ Cô nhìn anh ta, ly rượu trong tay khẽ run rẩy.
 >
-> 【本集完】
+> 【Hết tập】
 
-**设计要点：**
-- 危机要突然且出乎意料
-- 危机的严重程度要足够大（不能是小事）
-- 主角必须来不及反应就被切断（反应留给下一集）
-- 不能连续多集都用同类型危机
+**Điểm mấu chốt khi thiết kế:**
+- Nguy cơ phải đến bất ngờ và ngoài dự liệu
+- Mức độ nghiêm trọng của nguy cơ phải đủ lớn (không được là chuyện nhỏ nhặt)
+- Nhân vật chính bắt buộc bị cắt ngang khi chưa kịp phản ứng (phản ứng để dành cho tập sau)
+- Không được nhiều tập liên tiếp cùng dùng một loại nguy cơ
 
 ---
 
-## 钩子使用策略
+## Chiến lược sử dụng hook
 
-### 分阶段钩子配置
+### Phân bổ hook theo giai đoạn
 
 ```
-起势段（前15%集数）：
-├── 主要钩子：悬念钩、信息钩
-├── 钩子强度：中等
-├── 目的：建立好奇心，让观众想看下去
-└── 频率：每集结尾都要有
+Giai đoạn Khởi động（15% số tập đầu）:
+├── Hook chủ đạo: hook nút thắt, hook thông tin
+├── Cường độ hook: trung bình
+├── Mục đích: dựng sự tò mò, khiến khán giả muốn xem tiếp
+└── Tần suất: cuối tập nào cũng phải có
 
-攀升段（15%-45%集数）：
-├── 主要钩子：悬念钩、情绪钩、反转钩
-├── 钩子强度：中等偏强
-├── 目的：维持粘性，制造付费动力
-└── 频率：每集结尾都要有，卡点集用最强钩子
+Giai đoạn Leo thang（15%-45% số tập）:
+├── Hook chủ đạo: hook nút thắt, hook cảm xúc, hook cú lật
+├── Cường độ hook: trung bình khá mạnh
+├── Mục đích: duy trì độ dính, tạo động lực trả phí
+└── Tần suất: cuối tập nào cũng phải có, tập chốt trả phí dùng hook mạnh nhất
 
-风暴段（45%-80%集数）：
-├── 主要钩子：反转钩、危机钩、信息钩
-├── 钩子强度：强
-├── 目的：高密度刺激，让观众停不下来
-└── 频率：每集结尾必有，部分集可叠加两种钩子
+Giai đoạn Bão tố（45%-80% số tập）:
+├── Hook chủ đạo: hook cú lật, hook nguy cơ, hook thông tin
+├── Cường độ hook: mạnh
+├── Mục đích: kích thích mật độ cao, khiến khán giả dừng không nổi
+└── Tần suất: cuối tập nào cũng phải có, một số tập có thể xếp chồng hai loại hook
 
-决战段（最后20%集数）：
-├── 主要钩子：危机钩、反转钩、悬念钩
-├── 钩子强度：最强
-├── 目的：推向终极高潮
-└── 频率：除最后一集外每集必有
-└── 最后一集：不需要钩子，需要圆满收束
+Giai đoạn Quyết chiến（20% số tập cuối）:
+├── Hook chủ đạo: hook nguy cơ, hook cú lật, hook nút thắt
+├── Cường độ hook: mạnh nhất
+├── Mục đích: đẩy tới cao trào tối thượng
+└── Tần suất: trừ tập cuối cùng, tập nào cũng phải có
+└── Tập cuối cùng: không cần hook, cần khép lại viên mãn
 ```
 
-### 不同题材的钩子侧重
+### Trọng tâm hook của các thể loại khác nhau
 
-| 题材 | 主钩子 | 副钩子 | 慎用钩子 |
+| Thể loại | Hook chính | Hook phụ | Hook cần thận trọng |
 |------|--------|--------|----------|
-| 战神归来 | 悬念钩、危机钩 | 信息钩 | 情绪钩（比重不宜过高） |
-| 霸道总裁 | 情绪钩 | 悬念钩 | 危机钩 |
-| 甜宠 | 情绪钩 | 悬念钩 | 危机钩（慎用，破坏甜感） |
-| 重生穿越 | 信息钩、反转钩 | 悬念钩 | — |
-| 家庭伦理 | 情绪钩、危机钩 | 信息钩 | — |
-| 古装宫廷 | 反转钩、危机钩 | 悬念钩 | — |
-| 悬疑探案 | 信息钩、悬念钩 | 反转钩 | 情绪钩（比重不宜过高） |
-| 末日重生 | 危机钩 | 悬念钩 | 情绪钩 |
+| Chiến thần trở về | Hook nút thắt, hook nguy cơ | Hook thông tin | Hook cảm xúc (không nên chiếm tỷ trọng quá cao) |
+| Tổng tài bá đạo | Hook cảm xúc | Hook nút thắt | Hook nguy cơ |
+| Ngọt sủng | Hook cảm xúc | Hook nút thắt | Hook nguy cơ (thận trọng, phá hỏng cảm giác ngọt) |
+| Trọng sinh xuyên không | Hook thông tin, hook cú lật | Hook nút thắt | — |
+| Luân lý gia đình | Hook cảm xúc, hook nguy cơ | Hook thông tin | — |
+| Cổ trang cung đình | Hook cú lật, hook nguy cơ | Hook nút thắt | — |
+| Trinh thám huyền nghi | Hook thông tin, hook nút thắt | Hook cú lật | Hook cảm xúc (không nên chiếm tỷ trọng quá cao) |
+| Tận thế trọng sinh | Hook nguy cơ | Hook nút thắt | Hook cảm xúc |
 
-### 钩子叠加规则
-
-```
-可叠加组合（效果翻倍）：
-├── 悬念钩 + 情绪钩：疑问+心动同时存在
-├── 反转钩 + 危机钩：反转带来的危机
-├── 信息钩 + 悬念钩：信息引出更大疑问
-└── 危机钩 + 情绪钩：危险中的情感抉择
-
-不建议叠加：
-├── 反转钩 + 反转钩：两个反转互相稀释
-├── 信息钩 + 信息钩：信息过载
-└── 三种以上钩子叠加：观众处理不过来
-```
-
----
-
-## 钩子与付费卡点的关系
+### Quy tắc xếp chồng hook
 
 ```
-付费卡点 = 最强钩子 + 最高情绪 + 最关键时刻
+Tổ hợp có thể xếp chồng（hiệu quả nhân đôi）:
+├── Hook nút thắt + hook cảm xúc: nghi vấn + rung động cùng tồn tại
+├── Hook cú lật + hook nguy cơ: nguy cơ do cú lật mang lại
+├── Hook thông tin + hook nút thắt: thông tin dẫn ra nghi vấn lớn hơn
+└── Hook nguy cơ + hook cảm xúc: lựa chọn tình cảm giữa hiểm nguy
 
-普通集钩子：
-├── 让观众想看下一集（免费继续看）
-└── 强度：中等
-
-卡点集钩子：
-├── 让观众不得不付费看下一集
-├── 强度：最强
-└── 必须结合付费卡点策略（参考 paywall-design.md）
+Không nên xếp chồng:
+├── Hook cú lật + hook cú lật: hai cú lật làm loãng lẫn nhau
+├── Hook thông tin + hook thông tin: quá tải thông tin
+└── Xếp chồng từ ba loại hook trở lên: khán giả xử lý không xuể
 ```
 
 ---
 
-## 钩子质量自检
+## Mối quan hệ giữa hook và điểm chốt trả phí
 
-| 检查项 | 标准 | 不合格处理 |
+```
+Điểm chốt trả phí = hook mạnh nhất + cảm xúc cao nhất + khoảnh khắc then chốt nhất
+
+Hook của tập thường:
+├── Khiến khán giả muốn xem tập sau (xem tiếp miễn phí)
+└── Cường độ: trung bình
+
+Hook của tập chốt trả phí:
+├── Khiến khán giả buộc phải trả phí để xem tập sau
+├── Cường độ: mạnh nhất
+└── Bắt buộc kết hợp chiến lược điểm chốt trả phí (tham khảo paywall-design.md)
+```
+
+---
+
+## Tự kiểm tra chất lượng hook
+
+| Hạng mục kiểm tra | Tiêu chuẩn | Xử lý khi không đạt |
 |--------|------|-----------|
-| 有未回答的问题吗？ | 至少1个观众迫切想知道的答案 | 增加悬念元素 |
-| 情绪到位了吗？ | 观众在结尾时情绪处于高位 | 加强情绪铺垫 |
-| 切断时机对吗？ | 在最关键的一刻戛然而止 | 调整切断位置 |
-| 和下一集衔接吗？ | 下集开头能自然承接 | 检查衔接逻辑 |
-| 钩子和主线相关吗？ | 不是无关紧要的小事 | 替换为核心剧情钩子 |
-| 是否重复了？ | 连续3集不用同类型钩子 | 替换钩子类型 |
+| Có câu hỏi chưa được trả lời không? | Ít nhất 1 đáp án mà khán giả nôn nóng muốn biết | Bổ sung yếu tố nút thắt |
+| Cảm xúc đã đạt chưa? | Cảm xúc khán giả ở mức cao vào lúc kết tập | Tăng cường phần dẫn dắt cảm xúc |
+| Thời điểm cắt ngang đúng không? | Ngưng bặt ngay ở khoảnh khắc then chốt nhất | Điều chỉnh vị trí cắt ngang |
+| Có ăn khớp với tập sau không? | Đầu tập sau nối tiếp được một cách tự nhiên | Kiểm tra logic ăn khớp |
+| Hook có liên quan tuyến chính không? | Không phải chuyện nhỏ nhặt vô can | Thay bằng hook thuộc cốt truyện chính |
+| Có bị lặp lại không? | 3 tập liên tiếp không dùng cùng loại hook | Đổi loại hook |
 
-**致命钩子问题：**
-- ❌ 无钩子硬结尾 → 观众没有理由继续看
-- ❌ 钩子悬念下集秒解 → 观众觉得被骗（虚假悬念）
-- ❌ 连续用同一种钩子 → 观众产生免疫
-- ❌ 钩子和剧情无关 → 观众觉得是凑数
-- ❌ 钩子给出太多信息 → 观众已经猜到答案，不需要看下集
+**Các vấn đề chí mạng của hook:**
+- ❌ Không hook, kết tập cứng nhắc → khán giả không có lý do xem tiếp
+- ❌ Nút thắt của hook giải ngay chớp nhoáng ở tập sau → khán giả thấy bị lừa (nút thắt giả)
+- ❌ Dùng liên tiếp cùng một loại hook → khán giả sinh nhờn
+- ❌ Hook không liên quan cốt truyện → khán giả thấy là chắp vá cho đủ
+- ❌ Hook đưa quá nhiều thông tin → khán giả đã đoán ra đáp án, không cần xem tập sau

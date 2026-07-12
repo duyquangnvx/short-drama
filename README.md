@@ -1,47 +1,47 @@
 # Short Drama Screenplay Skill
 
-> 专业的短剧剧本创作 AI 技能包，适用于各类 AI 编程助手的一站式微短剧编剧工具。
+> Bộ kỹ năng AI chuyên nghiệp cho sáng tác kịch bản phim ngắn, công cụ biên kịch phim ngắn trọn gói dành cho các loại trợ lý lập trình AI.
 
-从选题立项到分集撰写、质量自检、合规审核、海外出海，覆盖短剧剧本生产全流程。
-
----
-
-## 目录
-
-- [功能概览](#功能概览)
-- [安装方式](#安装方式)
-- [快速上手](#快速上手)
-- [命令手册](#命令手册)
-- [工作目录结构](#工作目录结构)
-- [参考知识库](#参考知识库)
-- [质量评分体系](#质量评分体系)
-- [示例输出](#示例输出)
-- [技术细节](#技术细节)
-- [致谢](#致谢)
-- [许可协议](#许可协议)
+Từ chọn đề tài lập dự án đến viết phân tập, tự kiểm chất lượng, kiểm duyệt tuân thủ, vươn ra thị trường nước ngoài, bao phủ toàn bộ quy trình sản xuất kịch bản phim ngắn.
 
 ---
 
-## 功能概览
+## Mục lục
 
-| 能力 | 说明 |
+- [Tổng quan tính năng](#tổng-quan-tính-năng)
+- [Cách cài đặt](#cách-cài-đặt)
+- [Bắt đầu nhanh](#bắt-đầu-nhanh)
+- [Cẩm nang lệnh](#cẩm-nang-lệnh)
+- [Cấu trúc thư mục làm việc](#cấu-trúc-thư-mục-làm-việc)
+- [Kho tri thức tham khảo](#kho-tri-thức-tham-khảo)
+- [Hệ thống chấm điểm chất lượng](#hệ-thống-chấm-điểm-chất-lượng)
+- [Ví dụ đầu ra](#ví-dụ-đầu-ra)
+- [Chi tiết kỹ thuật](#chi-tiết-kỹ-thuật)
+- [Lời cảm ơn](#lời-cảm-ơn)
+- [Giấy phép](#giấy-phép)
+
+---
+
+## Tổng quan tính năng
+
+| Năng lực | Mô tả |
 |------|------|
-| 13种题材模板 | 霸道总裁、甜宠、复仇、穿越、重生、悬疑、宫斗、都市、玄幻、末日、校园、职场、古装言情 |
-| 四层反派体系 | 小反派 → 中反派 → 大反派 → 隐藏反派，递进式对抗设计 |
-| 五种钩子类型 | 悬念钩、反转钩、情绪钩、信息钩、危机钩，每集结尾抓住观众 |
-| 节奏曲线系统 | 起势段(15%) → 攀升段(30%) → 风暴段(35%) → 决战段(20%) |
-| 付费卡点设计 | 科学布局付费墙，10-15%的集数设为付费卡点 |
-| 爽感矩阵 | 8类爽感要素配比，匹配不同题材的观众期待 |
-| 双语支持 | 国内格式（△镜头 + ♪配乐）和海外格式（INT./EXT. + WIDE SHOT） |
-| 合规审查 | 红线检测、高风险内容扫描、正能量价值观校验 |
+| 13 mẫu thể loại | Tổng tài bá đạo, Ngọt sủng, phục thù, xuyên không, trọng sinh, huyền nghi, cung đấu, đô thị, huyền huyễn, tận thế, học đường, công sở, ngôn tình cổ trang |
+| Hệ thống phản diện bốn lớp | Phản diện nhỏ → phản diện trung → phản diện lớn → phản diện ẩn, thiết kế đối đầu tăng tiến theo tầng |
+| Năm loại hook | Hook nút thắt, hook cú lật, hook cảm xúc, hook thông tin, hook nguy cơ; mỗi tập kết thúc phải giữ chân khán giả |
+| Hệ thống đường cong nhịp điệu | Giai đoạn Khởi động (15%) → Giai đoạn Leo thang (30%) → Giai đoạn Bão tố (35%) → Giai đoạn Quyết chiến (20%) |
+| Thiết kế điểm chốt trả phí | Bố trí tường phí một cách khoa học, 10-15% số tập được đặt làm điểm chốt trả phí |
+| Ma trận cảm giác sướng | Phối tỷ lệ 8 loại yếu tố gây sướng, khớp với kỳ vọng khán giả của từng thể loại |
+| Hỗ trợ song ngữ | Định dạng kiểu Trung (△ cỡ cảnh + ♪ nhạc nền) và định dạng nước ngoài (INT./EXT. + WIDE SHOT) |
+| Kiểm duyệt tuân thủ | Phát hiện lằn ranh đỏ, quét nội dung rủi ro cao, kiểm tra giá trị quan năng lượng tích cực |
 
 ---
 
-## 安装方式
+## Cách cài đặt
 
-### 全局安装（推荐）
+### Cài đặt toàn cục (khuyến nghị)
 
-将本仓库克隆到 AI 编程助手的技能目录：
+Clone kho này vào thư mục kỹ năng của trợ lý lập trình AI:
 
 ```bash
 # macOS / Linux
@@ -51,409 +51,409 @@ git clone https://github.com/0xsline/short-drama.git ~/.claude/skills/short-dram
 git clone https://github.com/0xsline/short-drama.git "$USERPROFILE/.claude/skills/short-drama"
 ```
 
-安装完成后，在任意目录启动你的 AI 编程助手即可使用。
+Sau khi cài đặt xong, khởi động trợ lý lập trình AI của bạn ở bất kỳ thư mục nào là có thể dùng.
 
-### 项目级安装
+### Cài đặt cấp dự án
 
-如果只想在特定项目中使用：
+Nếu bạn chỉ muốn dùng trong một dự án cụ thể:
 
 ```bash
 cd your-project
 git clone https://github.com/0xsline/short-drama.git .claude/skills/short-drama
 ```
 
-### 验证安装
+### Kiểm tra cài đặt
 
-启动 AI 编程助手后输入 `/start`，如果出现选题引导界面，说明安装成功。
-
----
-
-## 快速上手
-
-一个典型的短剧创作流程：
-
-```
-/start          → 选择题材、受众、调性、集数
-/plan      → 生成完整故事骨架
-/characters      → 设计角色档案和关系图
-/outline          → 生成分集目录（含钩子和标记）
-/episode 1        → 撰写第1集剧本
-/review 1        → 对第1集进行质量审查
-/episode 2-5      → 批量撰写第2-5集
-/review all      → 全集质量审查
-/compliance          → 合规审核
-/export          → 导出完整剧本
-```
-
-### 海外模式
-
-如果目标市场在海外：
-
-```
-/overseas          → 切换为英文 + 好莱坞格式
-/episode 1        → 按 INT./EXT. 格式撰写
-```
+Sau khi khởi động trợ lý lập trình AI, nhập `/start`; nếu xuất hiện giao diện hướng dẫn chọn đề tài thì cài đặt đã thành công.
 
 ---
 
-## 命令手册
+## Bắt đầu nhanh
 
-### `/start` — 选题立项
+Một quy trình sáng tác phim ngắn điển hình:
 
-启动新项目的创作流程，配置基础参数。
+```
+/start          → Chọn thể loại, đối tượng khán giả, tông điệu, số tập
+/plan      → Tạo bộ khung câu chuyện hoàn chỉnh
+/characters      → Thiết kế hồ sơ nhân vật và sơ đồ quan hệ
+/outline          → Tạo mục lục phân tập (kèm hook và ký hiệu)
+/episode 1        → Viết kịch bản Tập 1
+/review 1        → Kiểm tra chất lượng Tập 1
+/episode 2-5      → Viết hàng loạt Tập 2-5
+/review all      → Kiểm tra chất lượng toàn bộ tập
+/compliance          → Kiểm duyệt tuân thủ
+/export          → Xuất kịch bản hoàn chỉnh
+```
 
-**交互内容：**
+### Chế độ nước ngoài
 
-| 配置项 | 可选值 | 说明 |
+Nếu thị trường mục tiêu ở nước ngoài:
+
+```
+/overseas          → Chuyển sang tiếng Anh + định dạng Hollywood
+/episode 1        → Viết theo định dạng INT./EXT.
+```
+
+---
+
+## Cẩm nang lệnh
+
+### `/start` — Chọn đề tài lập dự án
+
+Khởi động quy trình sáng tác cho dự án mới, cấu hình các tham số cơ bản.
+
+**Nội dung tương tác:**
+
+| Mục cấu hình | Giá trị tùy chọn | Mô tả |
 |--------|--------|------|
-| 题材 | 13种（可组合最多2个） | 霸道总裁、甜宠、复仇、穿越、重生、悬疑、宫斗、都市、玄幻、末日、校园、职场、古装言情 |
-| 受众 | 女频 / 男频 / 全龄 | 目标观众定位 |
-| 调性 | 甜 / 虐 / 甜虐 / 爽 / 燃 / 搞笑 | 整体风格基调 |
-| 结局 | HE(好结局) / BE(坏结局) / OE(开放结局) | 故事走向 |
-| 集数 | 40 / 60 / 80 / 100 / 自定义 | 总集数 |
-| 语言 | zh-CN / en-US | 创作语言 |
-| 模式 | domestic / overseas | 国内格式或海外格式 |
+| Thể loại | 13 loại (kết hợp tối đa 2 loại) | Tổng tài bá đạo, Ngọt sủng, phục thù, xuyên không, trọng sinh, huyền nghi, cung đấu, đô thị, huyền huyễn, tận thế, học đường, công sở, ngôn tình cổ trang |
+| Đối tượng khán giả | hướng nữ / hướng nam / mọi lứa tuổi | Định vị khán giả mục tiêu |
+| Tông điệu | ngọt / ngược / ngọt ngược / sướng / máu lửa / hài hước | Tông chủ đạo tổng thể |
+| Cái kết | HE (kết đẹp) / BE (kết buồn) / OE (kết mở) | Hướng đi câu chuyện |
+| Số tập | 40 / 60 / 80 / 100 / tùy chỉnh | Tổng số tập |
+| Ngôn ngữ | vi-VN / en-US | Ngôn ngữ sáng tác |
+| Chế độ | domestic / overseas | Định dạng kiểu Trung hoặc định dạng nước ngoài |
 
-**状态追踪：** 配置完成后生成 `.drama-state.json` 文件，后续命令自动读取。
-
----
-
-### `/plan` — 创作方案
-
-生成完整的故事骨架，包含8个核心板块。
-
-**前置条件：** 已执行 `/start`
-
-**输出文件：** `creative-plan.md`
-
-**包含板块：**
-
-1. **人物名单** — 主角、反派、配角的姓名和身份
-2. **故事背景** — 时代、地点、社会环境
-3. **故事线** — 主线 + A/B副线，一句话概括
-4. **三幕结构** — 入局/纠缠/决战与团圆，各幕的核心事件
-5. **节奏曲线** — 起势段/攀升段/风暴段/决战段的集数配比
-6. **付费卡点** — 付费墙位置规划（占比10-15%）
-7. **爽感矩阵** — 8类爽感要素的配比（打脸/逆袭/甜宠/虐心/悬疑/燃/搞笑/感动）
-8. **结局设计** — 结局类型和关键场景
+**Theo dõi trạng thái:** Sau khi cấu hình xong sẽ tạo tệp `.drama-state.json`, các lệnh sau tự động đọc.
 
 ---
 
-### `/characters` — 角色设计
+### `/plan` — Phương án sáng tác
 
-创建完整的角色档案体系。
+Tạo bộ khung câu chuyện hoàn chỉnh, gồm 8 khối cốt lõi.
 
-**前置条件：** 已执行 `/plan`
+**Điều kiện tiên quyết:** Đã thực thi `/start`
 
-**输出文件：** `characters.md`
+**Tệp đầu ra:** `creative-plan.md`
 
-**包含内容：**
+**Các khối bao gồm:**
 
-- **角色档案** — 年龄、身份、性格关键词、核心驱动、人物弧光、标志特征、口头禅、背景故事
-- **角色关系图** — Mermaid 格式的关系网络图
-- **弧光设计** — 角色成长轨迹
-- **感情线** — 男女主的情感发展节点
-- **重点场景** — 角色高光时刻
-- **四层反派体系** — 每层反派的身份、动机、行为模式、击败/揭露过程
+1. **Danh sách nhân vật** — Tên và thân phận của nhân vật chính, phản diện, vai phụ
+2. **Bối cảnh câu chuyện** — Thời đại, địa điểm, môi trường xã hội
+3. **Tuyến truyện** — Tuyến chính + tuyến phụ A/B, tóm tắt trong một câu
+4. **Cấu trúc ba hồi** — Nhập cuộc/vướng mắc/quyết chiến và đoàn viên, sự kiện cốt lõi của từng hồi
+5. **Đường cong nhịp điệu** — Tỷ lệ phân bổ số tập của Giai đoạn Khởi động/Leo thang/Bão tố/Quyết chiến
+6. **Điểm chốt trả phí** — Quy hoạch vị trí tường phí (chiếm 10-15%)
+7. **Ma trận cảm giác sướng** — Phối tỷ lệ 8 loại yếu tố gây sướng (tát mặt/nghịch tập/ngọt sủng/ngược tâm/huyền nghi/máu lửa/hài hước/cảm động)
+8. **Thiết kế cái kết** — Loại kết thúc và phân cảnh then chốt
 
-**四层反派体系说明：**
+---
 
-| 层级 | 定位 | 活跃时段 | 示例 |
+### `/characters` — Thiết kế nhân vật
+
+Tạo hệ thống hồ sơ nhân vật hoàn chỉnh.
+
+**Điều kiện tiên quyết:** Đã thực thi `/plan`
+
+**Tệp đầu ra:** `characters.md`
+
+**Nội dung bao gồm:**
+
+- **Hồ sơ nhân vật** — Tuổi, thân phận, từ khóa tính cách, động lực cốt lõi, cung nhân vật, đặc điểm nhận diện, câu cửa miệng, câu chuyện quá khứ
+- **Sơ đồ quan hệ nhân vật** — Mạng lưới quan hệ định dạng Mermaid
+- **Thiết kế cung nhân vật** — Quỹ đạo trưởng thành của nhân vật
+- **Tuyến tình cảm** — Các nút phát triển tình cảm của nam nữ chính
+- **Phân cảnh trọng điểm** — Khoảnh khắc tỏa sáng của nhân vật
+- **Hệ thống phản diện bốn lớp** — Thân phận, động cơ, mô thức hành vi, quá trình đánh bại/vạch trần của từng lớp phản diện
+
+**Giải thích hệ thống phản diện bốn lớp:**
+
+| Tầng | Định vị | Thời đoạn hoạt động | Ví dụ |
 |------|------|----------|------|
-| 第一层 | 小反派·日常对抗 | 前1/4 | 刁难女主的表妹/同事 |
-| 第二层 | 中反派·阶段威胁 | 前2/3 | 商业对手、情敌 |
-| 第三层 | 大反派·核心对抗 | 中后期 | 幕后黑手、家族敌人 |
-| 第四层 | 隐藏反派·终极反转 | 后1/3揭露 | 身边最信任的人 |
+| Tầng 1 | Phản diện nhỏ · đối đầu thường nhật | 1/4 đầu | Cô em họ/đồng nghiệp gây khó dễ cho nữ chính |
+| Tầng 2 | Phản diện trung · đe dọa từng giai đoạn | 2/3 đầu | Đối thủ thương trường, tình địch |
+| Tầng 3 | Phản diện lớn · đối đầu cốt lõi | Trung-hậu kỳ | Kẻ giật dây phía sau, kẻ thù gia tộc |
+| Tầng 4 | Phản diện ẩn · cú lật tối thượng | Vạch trần ở 1/3 cuối | Người thân tín nhất bên cạnh |
 
 ---
 
-### `/outline` — 分集目录
+### `/outline` — Mục lục phân tập
 
-生成完整的分集目录表。
+Tạo bảng mục lục phân tập hoàn chỉnh.
 
-**前置条件：** 已执行 `/characters`
+**Điều kiện tiên quyết:** Đã thực thi `/characters`
 
-**输出文件：** `episode-directory.md`
+**Tệp đầu ra:** `episode-directory.md`
 
-**包含内容：**
+**Nội dung bao gồm:**
 
-- 按幕/段落分组的集数列表
-- 每集：集数、标题、一句话梗概、钩子类型、标记
-- 标记说明：🔥 重点集（25-35%）、💰 付费卡点（10-15%）
-- 统计信息：钩子类型分布、节奏段落分布、标记占比
+- Danh sách số tập được nhóm theo hồi/giai đoạn
+- Mỗi tập: số tập, tiêu đề, tóm tắt một câu, loại hook, ký hiệu
+- Giải thích ký hiệu: 🔥 tập trọng điểm (25-35%), 💰 điểm chốt trả phí (10-15%)
+- Thông tin thống kê: phân bố loại hook, phân bố giai đoạn nhịp điệu, tỷ lệ ký hiệu
 
-**覆盖要求：**
+**Yêu cầu bao phủ:**
 
-| 钩子类型 | 参考占比 |
+| Loại hook | Tỷ lệ tham khảo |
 |----------|----------|
-| 情绪钩 | 30-40%（甜宠类主钩子） |
-| 悬念钩 | 20-30% |
-| 危机钩 | 10-20% |
-| 信息钩 | 10-20% |
-| 反转钩 | 5-15% |
+| Hook cảm xúc | 30-40% (hook chủ đạo của thể loại ngọt sủng) |
+| Hook nút thắt | 20-30% |
+| Hook nguy cơ | 10-20% |
+| Hook thông tin | 10-20% |
+| Hook cú lật | 5-15% |
 
 ---
 
-### `/episode {N}` — 分集撰写
+### `/episode {N}` — Viết phân tập
 
-撰写具体集数的剧本。
+Viết kịch bản của tập cụ thể.
 
-**前置条件：** 已执行 `/outline`
+**Điều kiện tiên quyết:** Đã thực thi `/outline`
 
-**输出文件：** `episodes/ep{NNN}.md`
+**Tệp đầu ra:** `episodes/ep{NNN}.md`
 
-**参数格式：**
-
-```
-/episode 1          → 撰写第1集
-/episode 3-5        → 批量撰写第3、4、5集
-/episode next       → 撰写下一集（自动检测进度）
-```
-
-**剧本格式（国内 domestic 模式）：**
+**Định dạng tham số:**
 
 ```
-## 场景一：地点·内/外·日/夜
-
-♪ 配乐描述
-
-△ 全景/中景/近景/特写：画面描述
-
-**角色名**：（动作/表情）台词内容
+/episode 1          → Viết Tập 1
+/episode 3-5        → Viết hàng loạt Tập 3, 4, 5
+/episode next       → Viết tập tiếp theo (tự động phát hiện tiến độ)
 ```
 
-**镜头类型说明：**
+**Định dạng kịch bản (chế độ kiểu Trung, domestic):**
 
-| 标记 | 含义 | 用途 |
+```
+## Cảnh một: Địa điểm · Nội/Ngoại · Ngày/Đêm
+
+♪ Mô tả nhạc nền
+
+△ Toàn cảnh/Trung cảnh/Cận cảnh/Đặc tả: Mô tả khung hình
+
+**Tên nhân vật**: (động tác/biểu cảm) Nội dung lời thoại
+```
+
+**Giải thích loại cỡ cảnh:**
+
+| Ký hiệu | Ý nghĩa | Công dụng |
 |------|------|------|
-| △ 全景 | 展示整体环境 | 场景开头建立空间感 |
-| △ 中景 | 展示人物上半身和部分环境 | 对话、互动 |
-| △ 近景 | 展示人物面部和上身 | 情绪表达 |
-| △ 特写 | 展示局部细节 | 关键道具、表情、动作 |
+| △ toàn cảnh | Trình bày môi trường tổng thể | Đầu cảnh để thiết lập cảm giác không gian |
+| △ trung cảnh | Trình bày nửa thân trên và một phần môi trường của nhân vật | Đối thoại, tương tác |
+| △ cận cảnh | Trình bày khuôn mặt và thân trên của nhân vật | Biểu đạt cảm xúc |
+| △ đặc tả | Trình bày chi tiết cục bộ | Đạo cụ, biểu cảm, động tác then chốt |
 
-**每集结构：**
+**Cấu trúc mỗi tập:**
 
-- 顶部元信息：所属段落、钩子类型、标记、时长参考、情绪曲线
-- 2-5个场景（视时长而定）
-- 结尾钩子（🎣 本集钩子）
-- 下集预告（📺 下集预告）
+- Thông tin meta phần đầu: giai đoạn thuộc về, loại hook, ký hiệu, thời lượng tham khảo, đường cong cảm xúc
+- 2-5 phân cảnh (tùy thời lượng)
+- Hook kết thúc (🎣 hook của tập)
+- Giới thiệu tập sau (📺 giới thiệu tập sau)
 
 ---
 
-### `/review {N}` — 质量审查
+### `/review {N}` — Kiểm tra chất lượng
 
-对已撰写的剧集进行五维度质量评分。
+Chấm điểm chất lượng năm chiều cho các tập đã viết.
 
-**前置条件：** 对应集数已撰写
+**Điều kiện tiên quyết:** Tập tương ứng đã được viết
 
-**输出文件：** `reviews/ep{NNN}-review.md`
+**Tệp đầu ra:** `reviews/ep{NNN}-review.md`
 
-**参数格式：**
+**Định dạng tham số:**
 
 ```
-/review 1          → 审查第1集
-/review 3-5        → 批量审查第3-5集
-/review all        → 审查所有已写集数
+/review 1          → Kiểm tra Tập 1
+/review 3-5        → Kiểm tra hàng loạt Tập 3-5
+/review all        → Kiểm tra tất cả các tập đã viết
 ```
 
-**评分维度：** 见下方[质量评分体系](#质量评分体系)。
+**Các chiều chấm điểm:** Xem [Hệ thống chấm điểm chất lượng](#hệ-thống-chấm-điểm-chất-lượng) bên dưới.
 
 ---
 
-### `/export` — 导出剧本
+### `/export` — Xuất kịch bản
 
-将所有创作内容整合为专业排版的完整剧本。
+Tích hợp toàn bộ nội dung sáng tác thành kịch bản hoàn chỉnh được dàn trang chuyên nghiệp.
 
-**前置条件：** 至少已撰写部分集数
+**Điều kiện tiên quyết:** Đã viết ít nhất một phần các tập
 
-**输出目录：** `export/`
+**Thư mục đầu ra:** `export/`
 
-**导出内容：**
+**Nội dung xuất:**
 
-- 完整剧本（按集排列）
-- 角色表
-- 场景清单
-- 配乐提示表
+- Kịch bản hoàn chỉnh (sắp xếp theo tập)
+- Bảng nhân vật
+- Danh sách phân cảnh
+- Bảng gợi ý nhạc nền
 
 ---
 
-### `/overseas` — 海外模式
+### `/overseas` — Chế độ nước ngoài
 
-将创作切换为英文 + 好莱坞标准格式。
+Chuyển sáng tác sang tiếng Anh + định dạng chuẩn Hollywood.
 
-**格式变化：**
+**Thay đổi định dạng:**
 
-| 元素 | 国内格式 | 海外格式 |
+| Yếu tố | Định dạng kiểu Trung | Định dạng nước ngoài |
 |------|----------|----------|
-| 场景头 | `## 场景一：客厅·内·日` | `## Scene 1: INT. LIVING ROOM - DAY` |
-| 镜头 | `△ 全景：` | `WIDE SHOT:` |
-| 配乐 | `♪ 轻快的钢琴` | `♪ Upbeat piano melody` |
-| 对话 | `**苏念**：（微笑）你好` | `**SU NIAN**: (smiling) Hello` |
+| Dòng đầu cảnh | `## Cảnh một: Phòng khách · Nội · Ngày` | `## Scene 1: INT. LIVING ROOM - DAY` |
+| Cỡ cảnh | `△ Toàn cảnh:` | `WIDE SHOT:` |
+| Nhạc nền | `♪ Piano tươi tắn` | `♪ Upbeat piano melody` |
+| Đối thoại | `**Tô Niệm**: (mỉm cười) Xin chào` | `**SU NIAN**: (smiling) Hello` |
 
-**文化适配：**
+**Thích ứng văn hóa:**
 
-- 角色名转为拼音/英文名
-- 场景描述适配西方观众认知
-- 剧情节奏适配海外观看习惯
-- 法律/文化敏感内容自动调整
+- Tên nhân vật chuyển sang phiên âm/tên tiếng Anh
+- Mô tả phân cảnh thích ứng với nhận thức của khán giả phương Tây
+- Nhịp điệu cốt truyện thích ứng với thói quen xem của khán giả nước ngoài
+- Nội dung nhạy cảm về pháp lý/văn hóa được tự động điều chỉnh
 
 ---
 
-### `/compliance` — 合规审核
+### `/compliance` — Kiểm duyệt tuân thủ
 
-对全剧进行合规审查，检测潜在风险。
+Kiểm duyệt tuân thủ toàn bộ phim, phát hiện rủi ro tiềm ẩn.
 
-**前置条件：** 已有创作方案或分集内容
+**Điều kiện tiên quyết:** Đã có phương án sáng tác hoặc nội dung phân tập
 
-**输出文件：** `compliance-report.md`
+**Tệp đầu ra:** `compliance-report.md`
 
-**检查维度：**
+**Các chiều kiểm tra:**
 
-| 维度 | 检查内容 |
+| Chiều | Nội dung kiểm tra |
 |------|----------|
-| 红线检测 | 政治敏感、违法犯罪美化、色情暴力、歧视侮辱 |
-| 高风险内容 | 未成年人相关、宗教民族、历史事件、医疗法律 |
-| 正能量校验 | 价值观导向、社会影响、教育意义 |
-| 广告植入 | 软广合规性、品牌露出方式 |
+| Phát hiện lằn ranh đỏ | Nhạy cảm chính trị, tô vẽ tội phạm phạm pháp, sắc tình bạo lực, kỳ thị lăng mạ |
+| Nội dung rủi ro cao | Liên quan trẻ vị thành niên, tôn giáo dân tộc, sự kiện lịch sử, y tế pháp luật |
+| Kiểm tra năng lượng tích cực | Định hướng giá trị quan, tác động xã hội, ý nghĩa giáo dục |
+| Quảng cáo cài cắm | Tính tuân thủ của quảng cáo cài cắm, cách thức lộ thương hiệu |
 
 ---
 
-## 工作目录结构
+## Cấu trúc thư mục làm việc
 
-执行创作流程后，工作目录下会生成以下文件：
+Sau khi thực thi quy trình sáng tác, thư mục làm việc sẽ sinh ra các tệp sau:
 
 ```
 your-project/
-├── .drama-state.json        # 状态追踪文件（自动生成）
-├── creative-plan.md          # 创作方案
-├── characters.md             # 角色设计
-├── episode-directory.md      # 分集目录
-├── episodes/                 # 分集剧本目录
+├── .drama-state.json        # Tệp theo dõi trạng thái (tự động tạo)
+├── creative-plan.md          # Phương án sáng tác
+├── characters.md             # Thiết kế nhân vật
+├── episode-directory.md      # Mục lục phân tập
+├── episodes/                 # Thư mục kịch bản phân tập
 │   ├── ep001.md
 │   ├── ep002.md
 │   └── ...
-├── reviews/                  # 审查报告目录
+├── reviews/                  # Thư mục báo cáo kiểm tra
 │   ├── ep001-review.md
 │   └── ...
-├── compliance-report.md      # 合规报告
-└── export/                   # 导出目录
+├── compliance-report.md      # Báo cáo tuân thủ
+└── export/                   # Thư mục xuất
     └── ...
 ```
 
-**`.drama-state.json` 状态文件示例：**
+**Ví dụ tệp trạng thái `.drama-state.json`:**
 
 ```json
 {
   "currentStep": "episodes",
-  "genre": ["霸道总裁", "甜宠"],
-  "audience": "女频",
-  "tone": "甜虐",
+  "genre": ["Tổng tài bá đạo", "Ngọt sủng"],
+  "audience": "hướng nữ",
+  "tone": "ngọt ngược",
   "totalEpisodes": 60,
   "completedEpisodes": [1, 2],
-  "language": "zh-CN",
+  "language": "vi-VN",
   "mode": "domestic",
-  "dramaTitle": "偏偏宠你入骨"
+  "dramaTitle": "Cưng Chiều Em Tận Xương Tuỷ"
 }
 ```
 
 ---
 
-## 参考知识库
+## Kho tri thức tham khảo
 
-技能内置8份专业参考文档，覆盖短剧创作的核心知识：
+Kỹ năng tích hợp sẵn 8 tài liệu tham khảo chuyên nghiệp, bao phủ tri thức cốt lõi của sáng tác phim ngắn:
 
-| 文件 | 行数 | 内容 |
+| Tệp | Số dòng | Nội dung |
 |------|------|------|
-| `genre-guide.md` | 195 | 13种题材的核心要素、标志性桥段、节奏模板、台词风格 |
-| `opening-rules.md` | 205 | 开篇黄金30秒法则、5种开场模式、前3集结构公式 |
-| `rhythm-curve.md` | 263 | 四段式节奏曲线、集数配比公式、情绪波形设计 |
-| `hook-design.md` | 310 | 5种钩子类型的设计方法、组合策略、使用频率参考 |
-| `paywall-design.md` | 220 | 付费卡点选择策略、情绪阈值设计、不同位置的转化率分析 |
-| `satisfaction-matrix.md` | 319 | 8类爽感要素定义、题材配比建议、爽感密度计算 |
-| `villain-design.md` | 319 | 四层反派递进体系、伏笔设计技巧、揭露节奏控制 |
-| `compliance-checklist.md` | 295 | 红线清单、高风险内容识别、合规修改建议 |
+| `genre-guide.md` | 195 | Yếu tố cốt lõi, phân đoạn kinh điển, mẫu nhịp điệu, phong cách lời thoại của 13 thể loại |
+| `opening-rules.md` | 205 | Quy tắc 30 giây vàng mở đầu, 5 mô thức mở màn, công thức cấu trúc 3 tập đầu |
+| `rhythm-curve.md` | 263 | Đường cong nhịp điệu bốn giai đoạn, công thức phân bổ số tập, thiết kế sóng cảm xúc |
+| `hook-design.md` | 310 | Phương pháp thiết kế 5 loại hook, chiến lược kết hợp, tần suất sử dụng tham khảo |
+| `paywall-design.md` | 220 | Chiến lược chọn điểm chốt trả phí, thiết kế ngưỡng cảm xúc, phân tích tỷ lệ chuyển đổi ở các vị trí khác nhau |
+| `satisfaction-matrix.md` | 319 | Định nghĩa 8 loại yếu tố gây sướng, gợi ý phối tỷ lệ theo thể loại, tính mật độ cảm giác sướng |
+| `villain-design.md` | 319 | Hệ thống phản diện tăng tiến bốn lớp, kỹ thuật thiết kế phục bút, kiểm soát nhịp vạch trần |
+| `compliance-checklist.md` | 295 | Danh sách lằn ranh đỏ, nhận diện nội dung rủi ro cao, gợi ý chỉnh sửa tuân thủ |
 
 ---
 
-## 质量评分体系
+## Hệ thống chấm điểm chất lượng
 
-`/review` 命令使用五维度评分，每个维度 1-10 分，总分 50 分。
+Lệnh `/review` sử dụng chấm điểm năm chiều, mỗi chiều 1-10 điểm, tổng điểm 50 điểm.
 
-### 评分维度
+### Các chiều chấm điểm
 
-| 维度 | 权重 | 评价标准 |
+| Chiều | Trọng số | Tiêu chí đánh giá |
 |------|------|----------|
-| 节奏 | 10分 | 场景切换节奏、信息密度、前30秒入戏、末尾钩子 |
-| 爽点 | 10分 | 爽感要素密度、情绪高潮设计、观众满足感 |
-| 台词 | 10分 | 人物语言个性化、金句设计、画外音使用 |
-| 格式 | 10分 | 镜头语言规范、配乐提示、场景头标注、角色标注 |
-| 连贯性 | 10分 | 与角色档案一致、与前后集衔接、伏笔回收 |
+| Nhịp điệu | 10 điểm | Nhịp chuyển cảnh, mật độ thông tin, nhập cảnh trong 30 giây đầu, hook kết thúc |
+| Điểm sướng | 10 điểm | Mật độ yếu tố gây sướng, thiết kế cao trào cảm xúc, cảm giác thỏa mãn của khán giả |
+| Lời thoại | 10 điểm | Cá tính hóa ngôn ngữ nhân vật, thiết kế câu vàng, sử dụng lời ngoài hình |
+| Định dạng | 10 điểm | Chuẩn ngôn ngữ cỡ cảnh, gợi ý nhạc nền, ghi chú dòng đầu cảnh, ghi chú nhân vật |
+| Tính liền mạch | 10 điểm | Nhất quán với hồ sơ nhân vật, ăn khớp với tập trước tập sau, thu hồi phục bút |
 
-### 评级标准
+### Tiêu chí xếp hạng
 
-| 总分 | 评级 | 说明 |
+| Tổng điểm | Xếp hạng | Mô tả |
 |------|------|------|
-| 45-50 | 卓越 | 可直接投入拍摄 |
-| 38-44 | 优良 | 微调后可用 |
-| 30-37 | 合格 | 需要修改特定问题 |
-| 25-29 | 需改进 | 存在结构性问题 |
-| <25 | 需重写 | 不达标，建议重新创作 |
+| 45-50 | Xuất sắc | Có thể đưa vào quay ngay |
+| 38-44 | Tốt | Có thể dùng sau khi chỉnh nhẹ |
+| 30-37 | Đạt | Cần sửa các vấn đề cụ thể |
+| 25-29 | Cần cải thiện | Tồn tại vấn đề mang tính cấu trúc |
+| <25 | Cần viết lại | Không đạt chuẩn, khuyến nghị sáng tác lại |
 
-### 审查报告内容
+### Nội dung báo cáo kiểm tra
 
-- 五维度评分表（含每项详细评语）
-- 亮点列表（3-5个值得保留的设计）
-- 问题清单（分级：⛔ 阻断 / ⚠️ 建议 / ℹ️ 微调）
-- 全剧节奏适配度分析（ASCII 情绪波形图）
-- 修订建议优先级排序
+- Bảng chấm điểm năm chiều (kèm nhận xét chi tiết từng mục)
+- Danh sách điểm sáng (3-5 thiết kế đáng giữ lại)
+- Danh sách vấn đề (phân cấp: ⛔ chặn / ⚠️ đề xuất / ℹ️ chỉnh nhẹ)
+- Phân tích độ thích ứng nhịp điệu toàn phim (biểu đồ sóng cảm xúc ASCII)
+- Sắp xếp thứ tự ưu tiên các đề xuất chỉnh sửa
 
 ---
 
-## 示例输出
+## Ví dụ đầu ra
 
-以下是使用本技能创作的示例片段（摘自测试项目《偏偏宠你入骨》）：
+Dưới đây là các đoạn ví dụ được sáng tác bằng kỹ năng này (trích từ dự án thử nghiệm 《Cưng Chiều Em Tận Xương Tuỷ》):
 
-### 分集剧本片段
+### Đoạn kịch bản phân tập
 
 ```markdown
-## 场景一：念念甜品屋·内·日
+## Cảnh một: Tiệm Bánh Ngọt Niệm Niệm · Nội · Ngày
 
-♪ 轻快的钢琴配乐，带一点法式小调的慵懒
+♪ Nhạc nền piano tươi tắn, phảng phất chút uể oải kiểu tiểu khúc Pháp
 
-△ 全景：一间不大但布置温馨的社区甜品店，暖黄色灯光，
-墙上贴满顾客留言的便利贴，玻璃柜台里摆着各色精致甜品。
+△ Toàn cảnh: Một tiệm bánh ngọt khu dân cư không lớn nhưng bài trí ấm cúng, ánh đèn vàng ấm,
+tường dán đầy giấy nhớ lời nhắn của khách, trong tủ kính bày đủ loại bánh ngọt tinh tế.
 
-△ 中景：**苏念**（26岁，马尾，围裙上沾着面粉）正弯腰
-把一盘刚出炉的柠檬挞摆进柜台，动作轻柔。
+△ Trung cảnh: **Tô Niệm** (26 tuổi, tóc đuôi ngựa, tạp dề dính bột) đang cúi người
+xếp một khay bánh tart chanh vừa ra lò vào tủ, động tác nhẹ nhàng.
 
-**苏念**：（自言自语，满意地看着柠檬挞）
-今天这批酸度刚好，老陈头肯定又要买三个。
+**Tô Niệm**: (tự lẩm bẩm, hài lòng ngắm khay bánh tart chanh)
+Mẻ hôm nay độ chua vừa đúng, lão Trần đầu bạc chắc chắn lại mua ba cái cho xem.
 ```
 
-### 质量审查片段
+### Đoạn kiểm tra chất lượng
 
 ```
-| 维度    | 得分  | 评价 |
+| Chiều    | Điểm  | Đánh giá |
 |---------|-------|------|
-| 节奏    | 8/10  | 四场戏节奏分配合理 |
-| 爽点    | 7/10  | 铺垫集定位准确 |
-| 台词    | 9/10  | 台词贴合人物性格 |
-| 格式    | 9/10  | 镜头语言规范完整 |
-| 连贯性  | 9/10  | 与角色档案高度一致 |
+| Nhịp điệu | 8/10  | Bốn màn phân bổ nhịp hợp lý |
+| Điểm sướng | 7/10  | Định vị tập dẫn dắt chính xác |
+| Lời thoại | 9/10  | Lời thoại bám sát tính cách nhân vật |
+| Định dạng | 9/10  | Ngôn ngữ cỡ cảnh chuẩn và đầy đủ |
+| Tính liền mạch | 9/10  | Nhất quán cao với hồ sơ nhân vật |
 
-总分：42/50 ⭐⭐⭐⭐ 优良
+Tổng điểm: 42/50 ⭐⭐⭐⭐ Tốt
 ```
 
 ---
 
-## 技术细节
+## Chi tiết kỹ thuật
 
-### 技能架构
+### Kiến trúc kỹ năng
 
 ```
 short-drama/
-├── SKILL.md              # 技能入口文件（520行）
-└── references/           # 参考知识库（8个文件）
+├── SKILL.md              # Tệp đầu vào của kỹ năng (528 dòng)
+└── references/           # Kho tri thức tham khảo (8 tệp)
     ├── compliance-checklist.md
     ├── genre-guide.md
     ├── hook-design.md
@@ -464,45 +464,45 @@ short-drama/
     └── villain-design.md
 ```
 
-- **总计：** 9个文件，2646行，约93KB
-- **零依赖：** 纯 Markdown 规则文件，无需安装额外包
-- **按需加载：** 参考文档按命令触发条件动态加载，不会全部注入上下文
+- **Tổng cộng:** 9 tệp, 2654 dòng, khoảng 93KB
+- **Không phụ thuộc:** Tệp quy tắc Markdown thuần túy, không cần cài đặt gói bổ sung
+- **Tải theo nhu cầu:** Tài liệu tham khảo được tải động theo điều kiện kích hoạt của lệnh, không nạp toàn bộ vào ngữ cảnh
 
-### 参考文档加载机制
+### Cơ chế tải tài liệu tham khảo
 
-| 命令 | 加载的参考文档 |
+| Lệnh | Tài liệu tham khảo được tải |
 |------|----------------|
 | `/start` | genre-guide.md |
 | `/plan` | genre-guide.md, rhythm-curve.md, paywall-design.md, satisfaction-matrix.md |
 | `/characters` | villain-design.md |
 | `/outline` | rhythm-curve.md, hook-design.md, paywall-design.md |
-| `/episode {N}` | opening-rules.md（第1-3集时）, hook-design.md |
+| `/episode {N}` | opening-rules.md (khi ở Tập 1-3), hook-design.md |
 | `/review {N}` | rhythm-curve.md, hook-design.md, satisfaction-matrix.md |
 | `/compliance` | compliance-checklist.md |
 | `/overseas` | — |
 | `/export` | — |
 
-### 兼容性
+### Tính tương thích
 
-- 兼容任何支持 Skills 目录结构的 AI 编程助手（Claude Code、Codex CLI、Gemini CLI 等）
-
----
-
-## 致谢
-
-本技能的创作方法论和行业知识参考了短剧编剧领域的专业实践，包括：
-
-- 微短剧行业的钩子设计理论
-- 网络文学的节奏曲线公式
-- 影视编剧的四层反派递进体系
-- 国内广电总局内容审查相关规范
-
-感谢 [binghe](https://x.com/binghe) 在 AI 辅助编剧方向的探索和分享，为本项目提供了灵感来源。
+- Tương thích với mọi trợ lý lập trình AI hỗ trợ cấu trúc thư mục Skills (Claude Code, Codex CLI, Gemini CLI, v.v.)
 
 ---
 
-## 许可协议
+## Lời cảm ơn
 
-本项目采用 [MIT License](LICENSE) 开源协议。
+Phương pháp luận sáng tác và tri thức ngành của kỹ năng này tham khảo các thực hành chuyên nghiệp trong lĩnh vực biên kịch phim ngắn, bao gồm:
 
-你可以自由使用、修改和分发本技能包，但请保留原始许可声明。
+- Lý thuyết thiết kế hook của ngành phim ngắn
+- Công thức đường cong nhịp điệu của văn học mạng
+- Hệ thống phản diện tăng tiến bốn lớp của biên kịch điện ảnh - truyền hình
+- Các quy phạm liên quan đến kiểm duyệt nội dung của Tổng cục Phát thanh Truyền hình Trung Quốc
+
+Cảm ơn [binghe](https://x.com/binghe) vì những khám phá và chia sẻ theo hướng biên kịch có sự hỗ trợ của AI, đã mang lại nguồn cảm hứng cho dự án này.
+
+---
+
+## Giấy phép
+
+Dự án này áp dụng giấy phép mã nguồn mở [MIT License](LICENSE).
+
+Bạn có thể tự do sử dụng, chỉnh sửa và phân phối bộ kỹ năng này, nhưng vui lòng giữ lại tuyên bố giấy phép gốc.

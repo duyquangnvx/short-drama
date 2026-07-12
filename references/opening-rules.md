@@ -1,205 +1,205 @@
-# 开篇黄金法则
+# Quy tắc vàng mở màn
 
-## 核心原则：前5秒定生死
+## Nguyên tắc cốt lõi: 5 giây đầu định sống chết
 
-微短剧观众的注意力窗口极短。如果前5秒没有抓住他们，手指一划就流失了。
+Cửa sổ chú ý của khán giả phim ngắn cực kỳ ngắn. Nếu 5 giây đầu không giữ được họ, chỉ một cái vuốt ngón tay là mất khách.
 
-**黄金5秒法则：**
-- 第1秒：画面冲击或悬念抛出
-- 第3秒：核心冲突或身份反差建立
-- 第5秒：观众必须产生"接下来会怎样"的好奇心
+**Quy tắc vàng 5 giây:**
+- Giây thứ 1: Cú sốc hình ảnh hoặc tung ra nút thắt
+- Giây thứ 3: Thiết lập xung đột cốt lõi hoặc tương phản thân phận
+- Giây thứ 5: Khán giả phải nảy sinh sự tò mò "tiếp theo sẽ ra sao"
 
-**前30秒必须完成：**
-1. 建立核心冲突或悬念
-2. 展示主角处境（弱势/困境/反差）
-3. 抛出第一个钩子
+**30 giây đầu bắt buộc hoàn thành:**
+1. Thiết lập xung đột cốt lõi hoặc nút thắt
+2. Cho thấy hoàn cảnh của nhân vật chính (thế yếu / tuyệt cảnh / tương phản)
+3. Tung ra hook đầu tiên
 
-**绝对禁止的开场：**
-- ❌ 大段旁白介绍背景
-- ❌ 慢节奏风景空镜
-- ❌ 角色日常生活流水账
-- ❌ "从前有个人叫xxx"式平铺直叙
-- ❌ 多角色同时出场导致信息过载
-
----
-
-## 6种爆款开场模板
-
-### 模板一：直接打脸型
-
-**适用题材：** 战神归来、励志逆袭、家庭伦理
-
-**结构：**
-1. 主角被当众羞辱/轻视（画面冲击）
-2. 施辱者嚣张至极（激发观众愤怒）
-3. 主角隐忍或微妙反应（暗示身份不简单）
-
-**示例：**
-> △ （中景）婚宴大厅，觥筹交错。
->
-> **岳母**（不屑地扫了一眼）："你一个送外卖的，也配坐主桌？"
->
-> △ （特写）男人低头看了眼手机——屏幕上是一条转账通知：尾号8888账户到账 5,000,000,000。
->
-> 他默默关掉屏幕，没说话。
-
-**要点：** 羞辱越狠，后续打脸越爽。前期蓄力，后期爆发。
+**Những kiểu mở màn tuyệt đối cấm:**
+- ❌ Lời dẫn chuyện dài dòng giới thiệu bối cảnh
+- ❌ Cảnh không người ngắm cảnh chậm rãi
+- ❌ Kể lể sinh hoạt thường ngày của nhân vật
+- ❌ Kiểu kể lể phẳng lì "ngày xưa có một người tên là xxx"
+- ❌ Nhiều nhân vật cùng xuất hiện gây quá tải thông tin
 
 ---
 
-### 模板二：身份反转型
+## 6 mẫu mở màn phim ăn khách
 
-**适用题材：** 霸道总裁、萌宝、都市情感
+### Mẫu một: Kiểu tát mặt trực diện
 
-**结构：**
-1. 展示角色A对角色B的"低评价"
-2. 立刻揭露或暗示角色B的真实身份远超想象
-3. 制造巨大的认知反差
+**Thể loại phù hợp:** Chiến thần trở về, Nghịch tập truyền cảm hứng, Luân lý gia đình
 
-**示例：**
-> △ （全景）高档写字楼大堂。
->
-> **前台**（傲慢）："这里不是你能来的地方，保安——"
->
-> △ （中景）电梯门打开，总裁秘书快步走出。
->
-> **秘书**（恭敬地鞠躬）："您好，林总！董事长已经在顶层等您了。"
->
-> △ （特写）前台脸色瞬间煞白。
+**Cấu trúc:**
+1. Nhân vật chính bị làm nhục / xem thường trước đám đông (cú sốc hình ảnh)
+2. Kẻ gây nhục ngông cuồng tột độ (khơi dậy sự phẫn nộ của khán giả)
+3. Nhân vật chính nhẫn nhịn hoặc phản ứng tinh tế (ám chỉ thân phận không đơn giản)
 
-**要点：** 反差越大越有效。"看不起"和"真实身份"之间的落差就是爽感来源。
+**Ví dụ:**
+> △ (trung cảnh) Sảnh tiệc cưới, chén chú chén anh.
+>
+> **Mẹ vợ** (khinh khỉnh liếc một cái): "Cái ngữ giao đồ ăn như anh, cũng xứng ngồi bàn chính à?"
+>
+> △ (đặc tả) Người đàn ông cúi đầu liếc điện thoại — trên màn hình là một thông báo chuyển khoản: Tài khoản đuôi 8888 vừa nhận 5.000.000.000.
+>
+> Anh lặng lẽ tắt màn hình, không nói gì.
+
+**Điểm mấu chốt:** Làm nhục càng cay nghiệt, màn tát mặt về sau càng sướng. Trước dồn nén, sau bùng nổ.
 
 ---
 
-### 模板三：极端困境型
+### Mẫu hai: Kiểu lật ngược thân phận
 
-**适用题材：** 重生穿越、末日重生、悬疑探案
+**Thể loại phù hợp:** Tổng tài bá đạo, Bé cưng, Tình cảm đô thị
 
-**结构：**
-1. 主角处于绝境/死亡边缘（强烈代入感）
-2. 发生不可思议的转折（重生/穿越/觉醒）
-3. 主角意识到获得了"第二次机会"
+**Cấu trúc:**
+1. Cho thấy nhân vật A "đánh giá thấp" nhân vật B
+2. Lập tức hé lộ hoặc ám chỉ thân phận thật của nhân vật B vượt xa tưởng tượng
+3. Tạo ra sự tương phản nhận thức khổng lồ
 
-**示例：**
-> △ （特写）血泊中，女人的手指无力地抓着地面。
+**Ví dụ:**
+> △ (toàn cảnh) Sảnh lớn tòa cao ốc văn phòng hạng sang.
 >
-> **女主**（画外音，虚弱）："如果能重来一次……我绝不会再相信他……"
+> **Lễ tân** (kiêu ngạo): "Đây không phải chỗ anh được vào, bảo vệ đâu—"
 >
-> △ 画面猛然一白。
+> △ (trung cảnh) Cửa thang máy mở, thư ký của tổng tài rảo bước ra.
 >
-> △ （全景）阳光明媚的卧室。闹钟响了。
+> **Thư ký** (cung kính cúi người): "Chào ngài, tổng Lâm! Chủ tịch đã đợi ngài trên tầng thượng rồi."
 >
-> △ （近景）女主猛地坐起来，看着镜子里年轻了十岁的自己，浑身颤抖。
->
-> **女主**："这是……2016年？"
+> △ (đặc tả) Sắc mặt lễ tân lập tức tái mét.
 
-**要点：** 前世越惨，重生动机越强烈。观众会期待"这次她要怎么改写命运"。
+**Điểm mấu chốt:** Tương phản càng lớn càng hiệu quả. Khoảng cách giữa cái "coi thường" và "thân phận thật" chính là nguồn cơn của cảm giác sướng.
 
 ---
 
-### 模板四：倒叙悬念型
+### Mẫu ba: Kiểu tuyệt cảnh cực đoan
 
-**适用题材：** 悬疑探案、都市情感、古装宫廷
+**Thể loại phù hợp:** Trọng sinh xuyên không, Tận thế trọng sinh, Trinh thám huyền nghi
 
-**结构：**
-1. 先展示一个高冲击力的结果场景（血案/婚礼/葬礼/审判）
-2. 打出字幕"XX天前"或"一切要从那天说起"
-3. 回到故事开端，观众带着悬念看发展
+**Cấu trúc:**
+1. Nhân vật chính rơi vào tuyệt cảnh / bên bờ cái chết (cảm giác nhập vai mạnh)
+2. Xảy ra bước ngoặt không tưởng (trọng sinh / xuyên không / thức tỉnh)
+3. Nhân vật chính nhận ra mình có được "cơ hội thứ hai"
 
-**示例：**
-> △ （全景）法庭。被告席上的女人满脸伤痕，却面带微笑。
+**Ví dụ:**
+> △ (đặc tả) Trong vũng máu, ngón tay người phụ nữ bấu vô lực xuống nền đất.
 >
-> **法官**："被告人陈薇，你对杀害丈夫的指控，是否认罪？"
+> **Nữ chính** (lời ngoài hình, yếu ớt): "Nếu được làm lại một lần… tôi tuyệt đối sẽ không tin hắn nữa…"
 >
-> △ （特写）女人抬起头，眼神平静得可怕。
+> △ Màn hình chợt lóe trắng.
 >
-> **陈薇**："认。但在认罪之前，我想让所有人知道——这三年里，他对我做了什么。"
+> △ (toàn cảnh) Phòng ngủ chan hòa nắng. Đồng hồ báo thức reo.
 >
-> ♪ 音乐提示：低沉钢琴，压迫感
+> △ (cận cảnh) Nữ chính bật dậy, nhìn bản thân trong gương trẻ ra mười tuổi, toàn thân run rẩy.
 >
-> 字幕：三年前
+> **Nữ chính**: "Đây là… năm 2016 sao?"
 
-**要点：** 结果场景必须"不可思议"或"反常识"，让观众必须知道"为什么会变成这样"。
+**Điểm mấu chốt:** Kiếp trước càng thảm, động cơ trọng sinh càng mãnh liệt. Khán giả sẽ mong chờ "lần này cô ấy sẽ viết lại số phận thế nào".
 
 ---
 
-### 模板五：高甜钩子型
+### Mẫu bốn: Kiểu hồi tưởng gài nút thắt
 
-**适用题材：** 甜宠、霸道总裁、穿越甜文
+**Thể loại phù hợp:** Trinh thám huyền nghi, Tình cảm đô thị, Cổ trang cung đình
 
-**结构：**
-1. 男女主在尴尬/意外情境下"亲密接触"
-2. 双方产生化学反应（心跳/脸红/对视）
-3. 一方说出一句让人心跳加速的台词
+**Cấu trúc:**
+1. Cho thấy trước một cảnh kết cục có sức công phá lớn (án mạng / đám cưới / tang lễ / phiên tòa)
+2. Đánh dòng chữ trên màn hình "XX ngày trước" hoặc "mọi chuyện phải kể từ ngày hôm đó"
+3. Quay về khởi đầu câu chuyện, khán giả mang theo nút thắt để xem diễn biến
 
-**示例：**
-> △ （中景）拥挤的地铁车厢，急刹车，女主一个趔趄——
+**Ví dụ:**
+> △ (toàn cảnh) Phòng xử án. Người phụ nữ trên ghế bị cáo mặt đầy thương tích, nhưng lại mỉm cười.
 >
-> △ （近景）一只手稳稳接住了她的腰。
+> **Thẩm phán**: "Bị cáo Trần Vy, đối với cáo buộc sát hại chồng, cô có nhận tội không?"
 >
-> △ （特写）四目相对。男人西装笔挺，薄唇微抿。
+> △ (đặc tả) Người phụ nữ ngẩng đầu, ánh mắt bình thản đến đáng sợ.
 >
-> **男主**（低声，只有她听得到）："站不稳就别松手。"
+> **Trần Vy**: "Nhận. Nhưng trước khi nhận tội, tôi muốn để tất cả mọi người biết — trong ba năm qua, anh ta đã làm gì tôi."
 >
-> △ （特写）女主耳根泛红。
+> ♪ Gợi ý nhạc: Piano trầm, cảm giác đè nén
+>
+> Chữ trên màn hình: Ba năm trước
 
-**要点：** 甜宠开场的核心是"心动瞬间"。不需要大场面，一个眼神一句话就够了。关键是让观众"磕到了"。
+**Điểm mấu chốt:** Cảnh kết cục phải "không tưởng" hoặc "phản trực giác", khiến khán giả buộc phải biết "vì sao lại thành ra như vậy".
 
 ---
 
-### 模板六：重生起始型
+### Mẫu năm: Kiểu hook siêu ngọt
 
-**适用题材：** 重生穿越、末日重生、战神归来
+**Thể loại phù hợp:** Ngọt sủng, Tổng tài bá đạo, Ngọt văn xuyên không
 
-**结构：**
-1. 直接从重生/穿越/回归的那一刻开始
-2. 主角快速确认现状（时间、地点、身份）
-3. 立刻展示主角的"金手指"或"改变计划"
+**Cấu trúc:**
+1. Nam nữ chính "tiếp xúc thân mật" trong tình huống ngượng ngùng / bất ngờ
+2. Đôi bên nảy sinh phản ứng hóa học (tim đập / đỏ mặt / nhìn nhau)
+3. Một bên buông ra một câu thoại khiến người ta tim đập gia tốc
 
-**示例：**
-> △ （特写）男人睁开眼睛，瞳孔骤缩。
+**Ví dụ:**
+> △ (trung cảnh) Toa tàu điện ngầm chật cứng, phanh gấp, nữ chính chới với một cái—
 >
-> △ （主观镜头）破旧的出租屋，桌上的手机显示：2019年3月15日。
+> △ (cận cảnh) Một bàn tay vững vàng đỡ lấy eo cô.
 >
-> **男主**（画外音）："回来了……距离末日降临，还有整整三年。"
+> △ (đặc tả) Bốn mắt nhìn nhau. Người đàn ông vest thẳng thớm, đôi môi mỏng mím nhẹ.
 >
-> △ （中景）他翻身下床，打开手机通讯录，拨出一个号码。
+> **Nam chính** (khẽ giọng, chỉ mình cô nghe được): "Đứng không vững thì đừng buông tay."
 >
-> **男主**："王哥，城南那个仓库还在出租吗？我要了。对，现在就要。"
+> △ (đặc tả) Vành tai nữ chính ửng đỏ.
 
-**要点：** 重生型开场要"快"。观众不需要知道前世的全部故事，只需要知道"这个人知道未来会发生什么，他开始行动了"。
+**Điểm mấu chốt:** Cốt lõi của mở màn ngọt sủng là "khoảnh khắc rung động". Không cần đại cảnh, một ánh mắt một câu nói là đủ. Mấu chốt là khiến khán giả "đổ".
 
 ---
 
-## 开场质量自检清单
+### Mẫu sáu: Kiểu khởi đầu trọng sinh
 
-写完第一集开场后，对照以下清单检查：
+**Thể loại phù hợp:** Trọng sinh xuyên không, Tận thế trọng sinh, Chiến thần trở về
 
-| 检查项 | 标准 | 不合格处理 |
+**Cấu trúc:**
+1. Bắt đầu thẳng từ khoảnh khắc trọng sinh / xuyên không / trở về
+2. Nhân vật chính nhanh chóng xác nhận hiện trạng (thời gian, địa điểm, thân phận)
+3. Lập tức phô ra "kim thủ chỉ" hoặc "kế hoạch thay đổi" của nhân vật chính
+
+**Ví dụ:**
+> △ (đặc tả) Người đàn ông mở mắt, đồng tử co rút đột ngột.
+>
+> △ (cảnh chủ quan) Căn phòng trọ cũ nát, điện thoại trên bàn hiển thị: Ngày 15 tháng 3 năm 2019.
+>
+> **Nam chính** (lời ngoài hình): "Quay về rồi… cách ngày tận thế giáng xuống, còn tròn ba năm."
+>
+> △ (trung cảnh) Anh trở mình xuống giường, mở danh bạ điện thoại, bấm gọi một số máy.
+>
+> **Nam chính**: "Anh Vương, cái kho ở phía nam thành còn cho thuê không? Tôi lấy. Đúng, lấy ngay bây giờ."
+
+**Điểm mấu chốt:** Mở màn kiểu trọng sinh phải "nhanh". Khán giả không cần biết toàn bộ câu chuyện kiếp trước, chỉ cần biết "người này biết tương lai sẽ xảy ra chuyện gì, và anh ta đã bắt đầu hành động".
+
+---
+
+## Bảng tự kiểm tra chất lượng mở màn
+
+Sau khi viết xong mở màn tập 1, đối chiếu bảng dưới đây để kiểm tra:
+
+| Hạng mục kiểm tra | Tiêu chuẩn | Xử lý khi không đạt |
 |--------|------|-----------|
-| 前5秒有冲击力吗？ | 有画面冲击或悬念 | 重写开头 |
-| 前30秒完成核心建立了吗？ | 冲突/身份/困境已展示 | 压缩前置信息 |
-| 有信息过载吗？ | 首场不超过3个角色 | 减少出场人物 |
-| 有旁白铺垫吗？ | 无或极少 | 改为画面叙事 |
-| 观众有"想看下去"的理由吗？ | 至少1个未解答的疑问 | 增加悬念 |
-| 主角有代入感吗？ | 处境引发同情/好奇 | 强化主角困境 |
+| 5 giây đầu có sức công phá không? | Có cú sốc hình ảnh hoặc nút thắt | Viết lại phần mở đầu |
+| 30 giây đầu đã hoàn thành thiết lập cốt lõi chưa? | Đã cho thấy xung đột / thân phận / tuyệt cảnh | Nén bớt thông tin dẫn nhập |
+| Có quá tải thông tin không? | Cảnh đầu không quá 3 nhân vật | Giảm bớt nhân vật xuất hiện |
+| Có dẫn dắt bằng lời ngoài hình không? | Không có hoặc cực ít | Chuyển sang kể bằng hình ảnh |
+| Khán giả có lý do "muốn xem tiếp" không? | Ít nhất 1 câu hỏi chưa được giải đáp | Thêm nút thắt |
+| Nhân vật chính có gây nhập vai không? | Hoàn cảnh khơi dậy sự đồng cảm / tò mò | Tăng cường tuyệt cảnh của nhân vật chính |
 
 ---
 
-## 不同题材的开场推荐
+## Gợi ý mở màn cho từng thể loại
 
-| 题材 | 推荐模板 | 备选模板 |
+| Thể loại | Mẫu đề xuất | Mẫu dự phòng |
 |------|---------|---------|
-| 都市情感 | 身份反转型 | 倒叙悬念型 |
-| 霸道总裁 | 高甜钩子型 | 身份反转型 |
-| 甜宠 | 高甜钩子型 | 身份反转型 |
-| 重生穿越 | 极端困境型 | 重生起始型 |
-| 战神归来 | 直接打脸型 | 重生起始型 |
-| 古装宫廷 | 倒叙悬念型 | 极端困境型 |
-| 励志逆袭 | 直接打脸型 | 极端困境型 |
-| 家庭伦理 | 直接打脸型 | 倒叙悬念型 |
-| 萌宝 | 身份反转型 | 高甜钩子型 |
-| 悬疑探案 | 倒叙悬念型 | 极端困境型 |
-| 软科幻 | 极端困境型 | 重生起始型 |
-| 末日重生 | 重生起始型 | 极端困境型 |
-| 喜剧 | 身份反转型 | 直接打脸型 |
+| Tình cảm đô thị | Kiểu lật ngược thân phận | Kiểu hồi tưởng gài nút thắt |
+| Tổng tài bá đạo | Kiểu hook siêu ngọt | Kiểu lật ngược thân phận |
+| Ngọt sủng | Kiểu hook siêu ngọt | Kiểu lật ngược thân phận |
+| Trọng sinh xuyên không | Kiểu tuyệt cảnh cực đoan | Kiểu khởi đầu trọng sinh |
+| Chiến thần trở về | Kiểu tát mặt trực diện | Kiểu khởi đầu trọng sinh |
+| Cổ trang cung đình | Kiểu hồi tưởng gài nút thắt | Kiểu tuyệt cảnh cực đoan |
+| Nghịch tập truyền cảm hứng | Kiểu tát mặt trực diện | Kiểu tuyệt cảnh cực đoan |
+| Luân lý gia đình | Kiểu tát mặt trực diện | Kiểu hồi tưởng gài nút thắt |
+| Bé cưng | Kiểu lật ngược thân phận | Kiểu hook siêu ngọt |
+| Trinh thám huyền nghi | Kiểu hồi tưởng gài nút thắt | Kiểu tuyệt cảnh cực đoan |
+| Khoa học viễn tưởng nhẹ | Kiểu tuyệt cảnh cực đoan | Kiểu khởi đầu trọng sinh |
+| Tận thế trọng sinh | Kiểu khởi đầu trọng sinh | Kiểu tuyệt cảnh cực đoan |
+| Hài kịch | Kiểu lật ngược thân phận | Kiểu tát mặt trực diện |

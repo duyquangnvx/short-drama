@@ -1,77 +1,77 @@
-# 节奏曲线设计
+# Thiết kế đường cong nhịp điệu
 
-## 核心理念：张弛有度，让观众上瘾
+## Ý tưởng cốt lõi: căng-chùng hợp lý, khiến khán giả nghiện
 
-微短剧的节奏不是"一直爽"，而是"紧→松→更紧→松→最紧"的波形。就像过山车，持续加速反而麻木，有起有落才刺激。
+Nhịp điệu của phim ngắn không phải là "sướng liên tục", mà là dạng sóng "căng → chùng → căng hơn → chùng → căng nhất". Giống như tàu lượn siêu tốc, cứ tăng tốc mãi thì lại hoá tê liệt, có lên có xuống mới kích thích.
 
-**节奏公式：** 紧张蓄力 → 爽点释放 → 短暂喘息 → 新一轮蓄力
+**Công thức nhịp điệu:** Căng thẳng dồn nén → Giải toả điểm sướng → Nghỉ lấy hơi ngắn → Một vòng dồn nén mới
 
 ---
 
-## 单集微结构（1-3分钟）
+## Vi cấu trúc của một tập (1-3 phút)
 
-每一集都是一个完整的"微型三幕剧"：
+Mỗi tập đều là một "vở kịch ba hồi thu nhỏ" hoàn chỉnh:
 
-### 前30秒：钩子段
+### 30 giây đầu: Đoạn hook
 
-**任务：** 抓住观众，不让划走
-
-```
-结构：
-├── 承接上集悬念（如果不是第1集）
-├── 抛出本集核心冲突或疑问
-└── 建立本集情绪基调
-```
-
-**技巧：**
-- 第1集：直接用开场模板（参考 opening-rules.md）
-- 非第1集：先花5秒回应上集悬念，再立刻制造新张力
-- 禁止平淡开场，每集开头都当第1集来写
-
-### 中间1-1.5分钟：冲突升级段
-
-**任务：** 推进剧情，层层递进
+**Nhiệm vụ:** Níu chân khán giả, không để họ lướt qua
 
 ```
-结构：
-├── 场次一：冲突展开（信息量最大的场次）
-├── 场次二：压力升级（反派行动 / 误会加深 / 困境加剧）
-├── 场次三（可选）：转折或新信息介入
-└── 情绪持续上升，不能在中段出现平台期
+Cấu trúc:
+├── Tiếp nối nút thắt của tập trước (nếu không phải Tập 1)
+├── Tung ra xung đột hoặc câu hỏi cốt lõi của tập
+└── Thiết lập tông cảm xúc chủ đạo của tập
 ```
 
-**节奏要求：**
-- 每个场次之间要有递进关系，不能平行并列
-- 中段不能出现"信息真空"（无新信息的过渡场景）
-- 对话节奏要快，删掉一切不推进剧情的台词
+**Kỹ thuật:**
+- Tập 1: dùng thẳng mẫu mở màn (tham khảo opening-rules.md)
+- Không phải Tập 1: dành 5 giây đầu đáp lại nút thắt tập trước, rồi lập tức tạo căng thẳng mới
+- Cấm mở màn nhạt nhoà, mở đầu tập nào cũng phải viết như thể là Tập 1
 
-### 最后30秒：爽点/钩子段
+### 1-1.5 phút giữa: Đoạn nâng cấp xung đột
 
-**任务：** 释放爽点 + 制造下集期待
+**Nhiệm vụ:** Đẩy cốt truyện, dồn dập từng lớp
 
 ```
-结构（二选一）：
-├── 方案A：爽点释放 → 新悬念（适用于常规集）
-│   ├── 本集核心冲突的阶段性解决
-│   ├── 给观众一个满足感
-│   └── 但同时抛出新问题或暗示新危机
+Cấu trúc:
+├── Phân cảnh một: mở ra xung đột (phân cảnh có lượng thông tin lớn nhất)
+├── Phân cảnh hai: leo thang áp lực (phản diện hành động / hiểu lầm sâu hơn / khốn cảnh trầm trọng thêm)
+├── Phân cảnh ba (tuỳ chọn): bước ngoặt hoặc thông tin mới xen vào
+└── Cảm xúc liên tục dâng lên, không được xuất hiện đoạn chững ở giữa
+```
+
+**Yêu cầu nhịp điệu:**
+- Giữa các phân cảnh phải có quan hệ dồn tiến, không được dàn hàng song song
+- Đoạn giữa không được xuất hiện "khoảng trống thông tin" (cảnh chuyển tiếp không có thông tin mới)
+- Nhịp thoại phải nhanh, cắt bỏ mọi lời thoại không đẩy cốt truyện
+
+### 30 giây cuối: Đoạn điểm sướng/hook
+
+**Nhiệm vụ:** Giải toả điểm sướng + tạo mong đợi cho tập sau
+
+```
+Cấu trúc (chọn một trong hai):
+├── Phương án A: Giải toả điểm sướng → Nút thắt mới (dùng cho tập thông thường)
+│   ├── Giải quyết từng phần xung đột cốt lõi của tập
+│   ├── Cho khán giả một cảm giác thoả mãn
+│   └── Nhưng đồng thời tung ra vấn đề mới hoặc ám chỉ nguy cơ mới
 │
-└── 方案B：极致悬念 → 硬切（适用于卡点集💰）
-    ├── 把情绪推到最高点
-    ├── 在最关键的一刻切断
-    └── 观众必须看下一集才能知道结果
+└── Phương án B: Nút thắt cực đỉnh → Cắt phựt (dùng cho tập điểm chốt 💰)
+    ├── Đẩy cảm xúc lên điểm cao nhất
+    ├── Cắt đứt ngay khoảnh khắc then chốt nhất
+    └── Khán giả buộc phải xem tập sau mới biết kết quả
 ```
 
 ---
 
-## 全剧节奏波形
+## Dạng sóng nhịp điệu toàn phim
 
-### 四阶段波形模型
+### Mô hình sóng bốn giai đoạn
 
-将全剧分为四个阶段，每个阶段有不同的节奏特征：
+Chia toàn phim thành bốn giai đoạn, mỗi giai đoạn có đặc trưng nhịp điệu khác nhau:
 
 ```
-情绪强度
+Cường độ cảm xúc
  ▲
  │           ★                              ★★★
  │          ╱╲          ★★               ╱    ╲
@@ -80,184 +80,184 @@
  │  ╱  ╲╱      ╲    ╱      ╲╱    ╲  ╱          ╲
  │ ╱            ╲  ╱              ╲╱            ╲
  │╱              ╲╱                              ╲
- ├──────────┬──────────┬──────────┬──────────────→ 集数
-   起势段      攀升段      风暴段       决战段
+ ├──────────┬──────────┬──────────┬──────────────→ Số tập
+ Khởi động   Leo thang    Bão tố      Quyết chiến
 
-★ = 高潮点    ╱╲ = 紧张-释放循环
+★ = điểm cao trào    ╱╲ = chu kỳ căng-giải toả
 ```
 
-### 第一阶段：起势段（前15%集数）
+### Giai đoạn một: Giai đoạn Khởi động (15% số tập đầu)
 
-**对应集数（60集为例）：** 第1-9集
+**Số tập tương ứng (ví dụ phim 60 tập):** Tập 1-9
 
-**节奏特征：**
-- 节奏偏快，密集建立信息
-- 高潮强度：★★☆☆☆（小型爽点）
-- 每2-3集一个小高潮
-- 免费内容区间，必须积累钩子
+**Đặc trưng nhịp điệu:**
+- Nhịp hơi nhanh, thiết lập thông tin dày đặc
+- Cường độ cao trào: ★★☆☆☆ (điểm sướng nhỏ)
+- Cứ 2-3 tập một cao trào nhỏ
+- Khoảng nội dung miễn phí, bắt buộc phải tích luỹ hook
 
-**核心任务：**
+**Nhiệm vụ cốt lõi:**
 ```
-├── 建立核心角色和关系（不超过5个主要角色）
-├── 展示主角困境（引发共鸣/同情）
-├── 制造至少3个未解悬念
-├── 给观众"爽"的预告（小规模打脸/撒糖/能力展示）
-├── 为首个付费卡点蓄力
-└── 最后1-2集免费内容放最强钩子
-```
-
-**禁忌：**
-- 不要在起势段就把最大的秘密揭露
-- 不要出场太多角色导致信息过载
-- 不要节奏太慢，"第5集还在铺垫"就晚了
-
-### 第二阶段：攀升段（15%-45%集数）
-
-**对应集数（60集为例）：** 第10-27集
-
-**节奏特征：**
-- 节奏稳定上升，高潮间隔缩短
-- 高潮强度：★★★☆☆（中型爽点）
-- 每5-7集一个中高潮
-- 付费卡点密度最高的区间
-
-**核心任务：**
-```
-├── 主线冲突全面展开
-├── 感情线开始推进（暧昧/试探/初步确认）
-├── 小反派登场并被击败（给观众阶段性满足）
-├── 中反派开始露出獠牙
-├── 主角获得初步成长/实力提升
-├── 不断制造"以为解决了其实没有"的波动
-└── 为风暴段的大爆发蓄力
+├── Thiết lập nhân vật và quan hệ cốt lõi (không quá 5 nhân vật chính)
+├── Trưng ra khốn cảnh của nhân vật chính (gợi đồng cảm/thương cảm)
+├── Tạo ít nhất 3 nút thắt chưa giải
+├── Cho khán giả "nếm trước" cảm giác sướng (tát mặt/rải đường/phô diễn năng lực quy mô nhỏ)
+├── Dồn nén cho điểm chốt trả phí đầu tiên
+└── 1-2 tập miễn phí cuối cùng đặt hook mạnh nhất
 ```
 
-**节奏技巧：**
-- "两步前进一步后退"：主角赢两次，然后遇到更大的挫折
-- 感情线和主线交替推进，不要同时高潮
-- 每次小高潮后给1-2集喘息，但喘息集也必须有新信息
+**Điều cấm kỵ:**
+- Đừng vội hé lộ bí mật lớn nhất ngay ở Giai đoạn Khởi động
+- Đừng cho quá nhiều nhân vật xuất hiện gây quá tải thông tin
+- Đừng để nhịp quá chậm, "đến Tập 5 vẫn còn dẫn dắt" là đã muộn
 
-### 第三阶段：风暴段（45%-80%集数）
+### Giai đoạn hai: Giai đoạn Leo thang (15%-45% số tập)
 
-**对应集数（60集为例）：** 第28-48集
+**Số tập tương ứng (ví dụ phim 60 tập):** Tập 10-27
 
-**节奏特征：**
-- 节奏最快，高潮密集
-- 高潮强度：★★★★☆（大型爽点）
-- 每3-5集一个大高潮
-- 全剧最精彩、信息量最大的区间
+**Đặc trưng nhịp điệu:**
+- Nhịp tăng ổn định, khoảng cách giữa các cao trào ngắn lại
+- Cường độ cao trào: ★★★☆☆ (điểm sướng trung bình)
+- Cứ 5-7 tập một cao trào vừa
+- Khoảng có mật độ điểm chốt trả phí cao nhất
 
-**核心任务：**
+**Nhiệm vụ cốt lõi:**
 ```
-├── 核心秘密开始揭露（但不是一次性全部揭露）
-├── 中反派被击败，大反派正面登场
-├── 感情线迎来最大考验（误会/分离/背叛疑云）
-├── 主角跌入低谷（全剧最低点）
-├── 绝地反弹开始
-├── 身份揭露 / 真相大白的关键几集
-└── 为决战段铺设最后的伏笔
-```
-
-**节奏技巧：**
-- 这个阶段是"情绪过山车最陡的一段"
-- 主角的低谷不能太长（2-3集），否则观众受不了
-- 每次大高潮之间可以穿插感情线甜蜜片段作为调剂
-- 反转密度最高，但每个反转都要有前面的铺垫支撑
-
-### 第四阶段：决战段（最后20%集数）
-
-**对应集数（60集为例）：** 第49-60集
-
-**节奏特征：**
-- 节奏先紧后收，一路冲向最高点然后迅速收束
-- 高潮强度：★★★★★（全剧最强爽点）
-- 终极对决是全剧最高潮
-- 结局后需要1-2集收束情感
-
-**核心任务：**
-```
-├── 终极对决前的最后准备（联盟/策略/心理建设）
-├── 终极对决（大反派 vs 主角，全剧最高潮）
-├── 隐藏反派揭露（如果有，在终极对决中或之后）
-├── 所有悬念回收（不能留下未回答的核心问题）
-├── 感情线大结局（告白/婚礼/重逢）
-├── 配角支线收束
-└── 最后1集：情感余韵，给观众满足感
+├── Xung đột tuyến chính mở ra toàn diện
+├── Tuyến tình cảm bắt đầu tiến triển (ám muội/thăm dò/xác nhận bước đầu)
+├── Phản diện nhỏ xuất hiện rồi bị đánh bại (cho khán giả thoả mãn từng chặng)
+├── Phản diện trung bắt đầu lộ nanh vuốt
+├── Nhân vật chính đạt được trưởng thành/nâng cấp thực lực bước đầu
+├── Không ngừng tạo dao động "tưởng đã giải quyết nhưng thực ra chưa"
+└── Dồn nén cho cú bùng nổ lớn của Giai đoạn Bão tố
 ```
 
-**节奏技巧：**
-- 终极对决不要只占1集，要给足2-3集的篇幅
-- 结局不要拖，高潮之后2-3集内必须全部收束
-- 最后一集的基调取决于结局类型：大团圆要温馨，开放式要留悬念余味
-- 隐藏反派的揭露时机：在观众觉得"终于结束了"的时候再来一击
+**Kỹ thuật nhịp điệu:**
+- "Tiến hai bước lùi một bước": nhân vật chính thắng hai lần, rồi gặp vấp ngã lớn hơn
+- Tuyến tình cảm và tuyến chính tiến luân phiên, đừng lên cao trào cùng lúc
+- Sau mỗi cao trào nhỏ cho 1-2 tập nghỉ lấy hơi, nhưng tập nghỉ cũng bắt buộc phải có thông tin mới
+
+### Giai đoạn ba: Giai đoạn Bão tố (45%-80% số tập)
+
+**Số tập tương ứng (ví dụ phim 60 tập):** Tập 28-48
+
+**Đặc trưng nhịp điệu:**
+- Nhịp nhanh nhất, cao trào dày đặc
+- Cường độ cao trào: ★★★★☆ (điểm sướng lớn)
+- Cứ 3-5 tập một cao trào lớn
+- Khoảng đặc sắc nhất, lượng thông tin lớn nhất toàn phim
+
+**Nhiệm vụ cốt lõi:**
+```
+├── Bí mật cốt lõi bắt đầu được hé lộ (nhưng không hé lộ toàn bộ một lần)
+├── Phản diện trung bị đánh bại, phản diện lớn (trùm cuối) chính thức xuất hiện
+├── Tuyến tình cảm đón thử thách lớn nhất (hiểu lầm/chia ly/nghi án phản bội)
+├── Nhân vật chính rơi xuống đáy vực (điểm thấp nhất toàn phim)
+├── Bắt đầu bật dậy từ đường cùng
+├── Vài tập then chốt hé lộ thân phận / phơi bày sự thật
+└── Cài đặt phục bút cuối cùng cho Giai đoạn Quyết chiến
+```
+
+**Kỹ thuật nhịp điệu:**
+- Giai đoạn này là "đoạn dốc nhất của tàu lượn cảm xúc"
+- Đáy vực của nhân vật chính không được kéo dài (2-3 tập), nếu không khán giả không chịu nổi
+- Giữa các cao trào lớn có thể xen đoạn ngọt ngào của tuyến tình cảm để điều tiết
+- Mật độ cú lật cao nhất, nhưng mỗi cú lật đều phải có dẫn dắt phía trước làm chỗ dựa
+
+### Giai đoạn bốn: Giai đoạn Quyết chiến (20% số tập cuối)
+
+**Số tập tương ứng (ví dụ phim 60 tập):** Tập 49-60
+
+**Đặc trưng nhịp điệu:**
+- Nhịp căng trước thu sau, lao thẳng đến điểm cao nhất rồi nhanh chóng thu về
+- Cường độ cao trào: ★★★★★ (điểm sướng mạnh nhất toàn phim)
+- Cuộc đối đầu cuối cùng là cao trào lớn nhất toàn phim
+- Sau kết thúc cần 1-2 tập thu về cảm xúc
+
+**Nhiệm vụ cốt lõi:**
+```
+├── Chuẩn bị cuối cùng trước cuộc đối đầu quyết định (liên minh/chiến lược/xây dựng tâm lý)
+├── Cuộc đối đầu quyết định (phản diện lớn vs nhân vật chính, cao trào lớn nhất toàn phim)
+├── Hé lộ phản diện ẩn (nếu có, trong hoặc sau cuộc đối đầu quyết định)
+├── Thu hồi mọi nút thắt (không được để sót câu hỏi cốt lõi chưa trả lời)
+├── Kết thúc lớn của tuyến tình cảm (tỏ tình/đám cưới/tái ngộ)
+├── Thu về các tuyến phụ của vai phụ
+└── Tập cuối cùng: dư âm cảm xúc, cho khán giả cảm giác thoả mãn
+```
+
+**Kỹ thuật nhịp điệu:**
+- Cuộc đối đầu quyết định đừng chỉ chiếm 1 tập, phải cho đủ 2-3 tập dung lượng
+- Kết thúc đừng lê thê, trong 2-3 tập sau cao trào phải thu về toàn bộ
+- Tông của tập cuối tuỳ thuộc loại kết thúc: đại đoàn viên thì ấm áp, kết mở thì để lại dư vị nút thắt
+- Thời điểm hé lộ phản diện ẩn: giáng thêm một đòn đúng lúc khán giả tưởng "cuối cùng cũng xong rồi"
 
 ---
 
-## 节奏调控工具
+## Công cụ điều tiết nhịp điệu
 
-### 加速节奏的手段
+### Thủ pháp tăng tốc nhịp điệu
 
-| 手段 | 效果 | 使用场景 |
+| Thủ pháp | Hiệu quả | Tình huống sử dụng |
 |------|------|----------|
-| 短场次快切 | 增加紧迫感 | 追逐/对峙/倒计时 |
-| 多线交叉叙事 | 增加信息密度 | 阴谋即将败露 |
-| 对话加速 | 提高紧张感 | 争吵/揭露/质问 |
-| 倒计时设置 | 制造deadline | 营救/拆弹/赶路 |
-| 连续反转 | 打破观众预期 | 高潮段 |
+| Phân cảnh ngắn cắt nhanh | Tăng cảm giác cấp bách | Rượt đuổi/đối đầu/đếm ngược |
+| Tự sự đan xen nhiều tuyến | Tăng mật độ thông tin | Âm mưu sắp bại lộ |
+| Tăng tốc đối thoại | Tăng căng thẳng | Cãi vã/hé lộ/chất vấn |
+| Đặt đồng hồ đếm ngược | Tạo deadline | Giải cứu/gỡ bom/chạy đua đường trường |
+| Cú lật liên hoàn | Phá vỡ dự đoán của khán giả | Đoạn cao trào |
 
-### 减速节奏的手段
+### Thủ pháp giảm tốc nhịp điệu
 
-| 手段 | 效果 | 使用场景 |
+| Thủ pháp | Hiệu quả | Tình huống sử dụng |
 |------|------|----------|
-| 双人对话场景 | 情感深入 | 感情线推进 |
-| 独处/回忆 | 角色内心展示 | 低谷/转折前 |
-| 日常生活片段 | 呼吸感 | 大高潮后 |
-| 风景/环境描写 | 氛围转换 | 场景转换 |
+| Cảnh đối thoại hai người | Đào sâu cảm xúc | Đẩy tuyến tình cảm |
+| Ở một mình/hồi tưởng | Trưng ra nội tâm nhân vật | Trước đáy vực/bước ngoặt |
+| Đoạn sinh hoạt thường nhật | Cảm giác nghỉ thở | Sau cao trào lớn |
+| Tả phong cảnh/môi trường | Chuyển đổi bầu không khí | Chuyển cảnh |
 
-### 使用原则
+### Nguyên tắc sử dụng
 
 ```
-加速:减速 比例（按阶段）:
-├── 起势段: 6:4（稍快）
-├── 攀升段: 7:3（持续加速）
-├── 风暴段: 8:2（极速，仅在高潮间短暂喘息）
-└── 决战段: 9:1（前段极速）→ 3:7（结局减速收束）
+Tỷ lệ tăng tốc:giảm tốc (theo giai đoạn):
+├── Giai đoạn Khởi động: 6:4 (hơi nhanh)
+├── Giai đoạn Leo thang: 7:3 (liên tục tăng tốc)
+├── Giai đoạn Bão tố: 8:2 (cực nhanh, chỉ nghỉ lấy hơi ngắn giữa các cao trào)
+└── Giai đoạn Quyết chiến: 9:1 (đoạn đầu cực nhanh) → 3:7 (kết thúc giảm tốc thu về)
 ```
 
 ---
 
-## 不同题材的节奏差异
+## Khác biệt nhịp điệu giữa các thể loại
 
-| 题材 | 起势特点 | 高潮分布 | 结尾节奏 |
+| Thể loại | Đặc điểm khởi động | Phân bố cao trào | Nhịp kết thúc |
 |------|----------|----------|----------|
-| 战神归来 | 极快（受辱→蓄力） | 打脸高潮间隔均匀 | 终极揭露后快速收束 |
-| 霸道总裁 | 中快（相遇→误会） | 甜虐交替波形 | 误会冰释后高甜收束 |
-| 甜宠 | 快（心动→推拉） | 持续高糖，微虐调味 | 甜蜜大结局 |
-| 重生穿越 | 极快（重生→行动） | 蝴蝶效应层层推进 | 改写命运高潮收束 |
-| 悬疑探案 | 中速（案发→调查） | 线索→推理→反转循环 | 真相大白后快速收束 |
-| 家庭伦理 | 中速（矛盾积累） | 被欺负→反击循环 | 善恶有报大结局 |
-| 古装宫廷 | 中快（入宫→站队） | 宫斗回合制推进 | 最终博弈后权力落定 |
-| 末日重生 | 极快（末日→求生） | 危机→解决→新危机 | 建立安全区/击败Boss |
+| Chiến thần trở về | Cực nhanh (bị làm nhục→dồn nén) | Cao trào tát mặt cách đều | Sau hé lộ cuối cùng thu về nhanh |
+| Tổng tài bá đạo | Vừa nhanh (gặp gỡ→hiểu lầm) | Sóng ngọt-ngược xen kẽ | Sau khi hiểu lầm tan biến thu về siêu ngọt |
+| Ngọt sủng | Nhanh (rung động→kéo đẩy) | Ngọt cao liên tục, ngược nhẹ làm gia vị | Kết thúc lớn ngọt ngào |
+| Trọng sinh xuyên không | Cực nhanh (trọng sinh→hành động) | Hiệu ứng cánh bướm dồn tiến từng lớp | Cao trào cải mệnh thu về |
+| Trinh thám huyền nghi | Vừa (án phát→điều tra) | Chu kỳ manh mối→suy luận→cú lật | Sau khi phơi bày sự thật thu về nhanh |
+| Luân lý gia đình | Vừa (mâu thuẫn tích tụ) | Chu kỳ bị bắt nạt→phản đòn | Kết thúc lớn thiện ác hữu báo |
+| Cổ trang cung đình | Vừa nhanh (nhập cung→chọn phe) | Cung đấu tiến theo từng hiệp | Sau ván cuối quyền lực an định |
+| Tận thế trọng sinh | Cực nhanh (tận thế→sinh tồn) | Nguy cơ→giải quyết→nguy cơ mới | Lập vùng an toàn/đánh bại Boss |
 
 ---
 
-## 节奏自检方法
+## Phương pháp tự kiểm tra nhịp điệu
 
-写完每5集后，回顾检查：
+Sau khi viết xong mỗi 5 tập, nhìn lại và kiểm tra:
 
 ```
-节奏自检清单：
-├── 这5集的情绪曲线是否有起伏？（不能一直平/一直高）
-├── 每集是否都有至少1个新信息或新进展？
-├── 有没有连续2集以上的"信息真空"？
-├── 高潮点之间的间隔是否合理？（不超过5集）
-├── 喘息段是否也在推进剧情？（不能只是闲聊）
-├── 整体走势是否符合当前阶段的节奏特征？
-└── 观众在任意一集退出，是否都会有"未完成"的感觉？
+Danh sách tự kiểm tra nhịp điệu:
+├── Đường cong cảm xúc của 5 tập này có lên xuống không? (không được cứ phẳng/cứ cao)
+├── Mỗi tập có ít nhất 1 thông tin mới hay tiến triển mới không?
+├── Có "khoảng trống thông tin" kéo dài từ 2 tập trở lên không?
+├── Khoảng cách giữa các điểm cao trào có hợp lý không? (không quá 5 tập)
+├── Đoạn nghỉ lấy hơi có đang đẩy cốt truyện không? (không được chỉ tán gẫu)
+├── Xu thế tổng thể có khớp với đặc trưng nhịp điệu của giai đoạn hiện tại không?
+└── Nếu khán giả rời đi ở bất kỳ tập nào, họ có cảm giác "chưa trọn vẹn" không?
 ```
 
-**致命节奏问题：**
-- ❌ 连续3集以上无实质性剧情推进 → 观众弃剧
-- ❌ 高潮之间间隔超过8集 → 观众失去耐心
-- ❌ 全剧最高潮出现在非最后阶段 → 后续乏力
-- ❌ 结局拖沓超过3集 → 观众觉得注水
+**Vấn đề nhịp điệu chí mạng:**
+- ❌ Từ 3 tập trở lên không có tiến triển cốt truyện thực chất → khán giả bỏ phim
+- ❌ Khoảng cách giữa các cao trào vượt quá 8 tập → khán giả mất kiên nhẫn
+- ❌ Cao trào lớn nhất toàn phim xuất hiện ở giai đoạn không phải cuối cùng → về sau đuối sức
+- ❌ Kết thúc lê thê quá 3 tập → khán giả thấy bị kéo dài loãng

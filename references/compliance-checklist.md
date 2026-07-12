@@ -1,295 +1,295 @@
-# 内容合规自检清单
+# Danh sách tự kiểm tra tuân thủ nội dung
 
-## 核心理念：红线不能碰，灰区要小心
+## Ý niệm cốt lõi: Không được chạm lằn ranh đỏ, phải cẩn thận với vùng xám
 
-微短剧审核趋严，一旦触碰红线，整部剧可能下架甚至连累平台账号。合规不是创作的敌人，而是护栏——在护栏内把故事讲好，才是真本事。
+Kiểm duyệt phim ngắn ngày càng siết chặt; một khi chạm phải lằn ranh đỏ, cả bộ phim có thể bị gỡ bỏ, thậm chí liên lụy đến tài khoản của nền tảng. Tuân thủ không phải là kẻ thù của sáng tạo, mà là hàng rào bảo vệ — kể được câu chuyện hay trong phạm vi hàng rào ấy mới là bản lĩnh thực sự.
 
-**合规三原则：**
-1. **红线原则：** 绝对禁止的内容，零容忍
-2. **灰区原则：** 敏感但可处理的内容，需要技巧性规避
-3. **正向原则：** 主动传递积极价值观，不只是"不犯错"
-
----
-
-## 一、红线清单（绝对禁止）
-
-### 1. 政治类红线
-
-| 禁止内容 | 说明 |
-|----------|------|
-| 损害国家形象 | 丑化国家机关、公职人员形象 |
-| 歪曲历史事实 | 篡改重大历史事件、抹黑英雄人物 |
-| 危害国家统一 | 涉及领土主权、民族分裂相关内容 |
-| 煽动对立情绪 | 挑拨民族关系、地域歧视、阶层对立 |
-| 违反宗教政策 | 宣扬宗教极端、邪教内容 |
-
-### 2. 暴力类红线
-
-| 禁止内容 | 说明 |
-|----------|------|
-| 血腥暴力细节 | 特写伤口、血液喷射、肢体分离等 |
-| 虐待展示 | 详细展示虐待过程（包括动物虐待） |
-| 教唆犯罪 | 展示犯罪手法细节、提供可模仿的操作步骤 |
-| 美化暴力 | 将暴力行为塑造为"酷"或"正义" |
-| 校园暴力美化 | 将校园欺凌浪漫化或轻描淡写 |
-
-### 3. 色情类红线
-
-| 禁止内容 | 说明 |
-|----------|------|
-| 裸露/性行为 | 任何程度的裸露或性行为画面 |
-| 性暗示过度 | 过分露骨的性暗示镜头或台词 |
-| 未成年相关 | 任何涉及未成年人的情色内容 |
-| 性骚扰美化 | 将性骚扰行为塑造为"霸道""浪漫" |
-| 物化身体 | 以展示身体为目的的无剧情镜头 |
-
-### 4. 违法类红线
-
-| 禁止内容 | 说明 |
-|----------|------|
-| 涉毒内容 | 展示吸毒过程、美化毒品 |
-| 赌博教唆 | 展示赌博技巧、美化赌博 |
-| 诈骗手法 | 详细展示诈骗流程和技巧 |
-| 非法集资 | 宣传传销、非法金融活动 |
-| 侵犯隐私 | 偷拍、跟踪等行为作为正面手段 |
+**Ba nguyên tắc tuân thủ:**
+1. **Nguyên tắc lằn ranh đỏ:** Nội dung bị cấm tuyệt đối, không khoan nhượng.
+2. **Nguyên tắc vùng xám:** Nội dung nhạy cảm nhưng có thể xử lý, cần né tránh một cách khéo léo.
+3. **Nguyên tắc tích cực:** Chủ động truyền tải giá trị quan tích cực, không chỉ dừng ở "không phạm lỗi".
 
 ---
 
-## 二、高风险灰区（需要技巧性处理）
+## I. Danh sách lằn ranh đỏ (cấm tuyệt đối)
 
-### 1. 价值观灰区
+### 1. Lằn ranh đỏ về chính trị
 
-| 灰区内容 | 风险点 | 处理方式 |
+| Nội dung bị cấm | Diễn giải |
+|----------|------|
+| Bôi nhọ hình ảnh quốc gia | Bôi xấu hình ảnh cơ quan nhà nước, công chức |
+| Xuyên tạc sự thật lịch sử | Sửa đổi các sự kiện lịch sử trọng đại, bôi nhọ nhân vật anh hùng |
+| Phương hại thống nhất quốc gia | Nội dung liên quan đến chủ quyền lãnh thổ, chia rẽ dân tộc |
+| Kích động tâm lý đối đầu | Khơi mào mâu thuẫn dân tộc, kỳ thị vùng miền, đối lập giai tầng |
+| Vi phạm chính sách tôn giáo | Cổ xúy tôn giáo cực đoan, nội dung tà giáo |
+
+### 2. Lằn ranh đỏ về bạo lực
+
+| Nội dung bị cấm | Diễn giải |
+|----------|------|
+| Chi tiết bạo lực máu me | Đặc tả vết thương, máu phun, phân ly chi thể v.v. |
+| Phô bày hành vi ngược đãi | Trình bày chi tiết quá trình ngược đãi (bao gồm cả ngược đãi động vật) |
+| Xúi giục phạm tội | Phô bày chi tiết thủ đoạn phạm tội, cung cấp các bước thao tác có thể bắt chước |
+| Tô vẽ bạo lực | Khắc họa hành vi bạo lực thành "ngầu" hoặc "chính nghĩa" |
+| Tô vẽ bạo lực học đường | Lãng mạn hóa hoặc xem nhẹ hành vi bắt nạt học đường |
+
+### 3. Lằn ranh đỏ về khiêu dâm
+
+| Nội dung bị cấm | Diễn giải |
+|----------|------|
+| Khỏa thân / hành vi tình dục | Bất kỳ mức độ khỏa thân hoặc cảnh hành vi tình dục nào |
+| Ám chỉ tình dục quá mức | Cảnh quay hoặc lời thoại ám chỉ tình dục lộ liễu quá mức |
+| Liên quan trẻ vị thành niên | Bất kỳ nội dung tình dục nào liên quan đến trẻ vị thành niên |
+| Tô vẽ quấy rối tình dục | Khắc họa hành vi quấy rối tình dục thành "bá đạo", "lãng mạn" |
+| Vật hóa cơ thể | Cảnh quay không có tình tiết, chỉ nhằm phô bày cơ thể |
+
+### 4. Lằn ranh đỏ về vi phạm pháp luật
+
+| Nội dung bị cấm | Diễn giải |
+|----------|------|
+| Nội dung liên quan ma túy | Phô bày quá trình sử dụng ma túy, tô vẽ ma túy |
+| Xúi giục cờ bạc | Phô bày kỹ xảo cờ bạc, tô vẽ cờ bạc |
+| Thủ đoạn lừa đảo | Phô bày chi tiết quy trình và thủ đoạn lừa đảo |
+| Huy động vốn trái phép | Tuyên truyền đa cấp, hoạt động tài chính phi pháp |
+| Xâm phạm quyền riêng tư | Quay lén, theo dõi... được xem như thủ đoạn chính diện |
+
+---
+
+## II. Vùng xám rủi ro cao (cần xử lý khéo léo)
+
+### 1. Vùng xám về giá trị quan
+
+| Nội dung vùng xám | Điểm rủi ro | Cách xử lý |
 |----------|--------|----------|
-| 主角"法外开恩" | 主角以暴制暴、私刑正义 | 必须有法律后果或角色反思，不能把私刑当正义 |
-| 金钱万能论 | 用钱解决一切问题 | 核心冲突要靠智慧/情感/正当手段解决，金钱只是辅助 |
-| 封建糟粕 | 包办婚姻、重男轻女当正面 | 可以展示但必须批判，不能美化 |
-| 拜金主义 | 嫌贫爱富、唯金钱论 | 反派可以拜金，主角必须展示正确价值观 |
-| 仇富/仇穷 | 刻板化描写某个阶层 | 角色可以有阶层差异，但不能全面丑化某个群体 |
-| 职场PUA美化 | 将职场压迫美化为"磨练" | 主角应反抗不合理待遇，不是逆来顺受 |
+| Nhân vật chính "tự xử ngoài luật" | Nhân vật chính lấy bạo trị bạo, hành hình tư nhân kiểu chính nghĩa | Bắt buộc phải có hậu quả pháp lý hoặc nhân vật tự vấn, không được coi hành hình tư nhân là chính nghĩa |
+| Thuyết tiền là vạn năng | Dùng tiền giải quyết mọi vấn đề | Xung đột cốt lõi phải được giải quyết bằng trí tuệ / tình cảm / thủ đoạn chính đáng, tiền bạc chỉ là phụ trợ |
+| Hủ tục phong kiến | Hôn nhân sắp đặt, trọng nam khinh nữ được coi là chính diện | Có thể phô bày nhưng bắt buộc phải phê phán, không được tô vẽ |
+| Chủ nghĩa sùng bái vật chất | Chê nghèo yêu giàu, chỉ tôn thờ tiền bạc | Phản diện có thể sùng bái vật chất, nhân vật chính bắt buộc phải thể hiện giá trị quan đúng đắn |
+| Thù ghét người giàu / người nghèo | Miêu tả rập khuôn một giai tầng nào đó | Nhân vật có thể có khác biệt giai tầng, nhưng không được bôi xấu toàn diện một nhóm người |
+| Tô vẽ PUA chốn công sở | Tô vẽ sự chèn ép chốn công sở thành "tôi luyện" | Nhân vật chính nên phản kháng sự đối xử bất hợp lý, chứ không cam chịu khuất phục |
 
-### 2. 关系类灰区
+### 2. Vùng xám về quan hệ
 
-| 灰区内容 | 风险点 | 处理方式 |
+| Nội dung vùng xám | Điểm rủi ro | Cách xử lý |
 |----------|--------|----------|
-| 霸道总裁强吻 | 未经同意的亲密行为 | 改为双向情感确认后的亲密，或用"差点亲上"替代 |
-| 年龄差恋爱 | 年龄差距过大引发争议 | 确保双方都是成年人，避免暗示权力不对等 |
-| 三角恋处理 | 美化劈腿/出轨 | 出轨方必须承担后果，不能洗白 |
-| 师生恋 | 权力关系不对等 | 极度敏感，建议避免；如必须写，要在毕业后且无利益关系 |
-| 复仇过度 | 报复手段超出合理范围 | 复仇要有度，不能比反派还残忍 |
-| 家暴情节 | 展示家暴但无后果 | 必须有反抗、有法律介入、有惩罚 |
+| Tổng tài bá đạo cưỡng hôn | Hành vi thân mật không được đồng ý | Đổi thành thân mật sau khi cả hai phía xác nhận tình cảm, hoặc thay bằng "suýt hôn" |
+| Yêu đương chênh lệch tuổi tác | Chênh lệch tuổi tác quá lớn gây tranh cãi | Đảm bảo cả hai đều đã trưởng thành, tránh ám chỉ quyền lực bất đối xứng |
+| Xử lý tình tay ba | Tô vẽ việc bắt cá hai tay / ngoại tình | Bên ngoại tình bắt buộc phải gánh hậu quả, không được tẩy trắng |
+| Tình thầy trò | Quan hệ quyền lực bất đối xứng | Cực kỳ nhạy cảm, khuyến nghị tránh; nếu bắt buộc phải viết, phải là sau khi tốt nghiệp và không còn quan hệ lợi ích |
+| Trả thù quá độ | Thủ đoạn báo thù vượt quá phạm vi hợp lý | Trả thù phải có chừng mực, không được tàn nhẫn hơn cả phản diện |
+| Tình tiết bạo hành gia đình | Phô bày bạo hành gia đình nhưng không có hậu quả | Bắt buộc phải có phản kháng, có pháp luật can thiệp, có trừng phạt |
 
-### 3. 表现手法灰区
+### 3. Vùng xám về thủ pháp thể hiện
 
-| 灰区内容 | 风险点 | 处理方式 |
+| Nội dung vùng xám | Điểm rủi ro | Cách xử lý |
 |----------|--------|----------|
-| 恐怖氛围 | 过度惊吓、阴暗画面 | 用悬疑气氛替代直接惊吓，控制恐怖程度 |
-| 赌博情节 | 以赌博作为剧情工具 | 赌博者必须付出代价，不能靠赌博翻身 |
-| 迷信内容 | 算命、做法等超自然元素 | 可以作为文化元素出现，不能作为解决问题的手段 |
-| 奢侈消费 | 过度展示奢华生活 | 适度展示可以，不能以炫富为核心卖点 |
-| 医疗情节 | 不专业的医疗处理 | 涉及医疗内容要基本准确，不误导观众 |
+| Bầu không khí kinh dị | Hù dọa quá độ, hình ảnh u ám | Dùng bầu không khí huyền nghi thay cho hù dọa trực tiếp, kiểm soát mức độ kinh dị |
+| Tình tiết cờ bạc | Dùng cờ bạc làm công cụ kịch bản | Người đánh bạc bắt buộc phải trả giá, không được dựa vào cờ bạc để lật kèo |
+| Nội dung mê tín | Xem bói, làm phép... và các yếu tố siêu nhiên | Có thể xuất hiện như yếu tố văn hóa, không được dùng làm cách giải quyết vấn đề |
+| Tiêu dùng xa xỉ | Phô bày cuộc sống xa hoa quá mức | Phô bày vừa phải thì được, không được lấy việc khoe của làm điểm bán cốt lõi |
+| Tình tiết y tế | Xử lý y tế thiếu chuyên môn | Nội dung liên quan y tế phải cơ bản chính xác, không gây hiểu lầm cho khán giả |
 
 ---
 
-## 三、短剧常见踩坑点
+## III. Các điểm dễ vấp bẫy thường gặp ở phim ngắn
 
-### 踩坑清单（按题材分类）
+### Danh sách các điểm vấp bẫy (phân theo thể loại)
 
-**战神归来类：**
-- ❌ 主角随意动用军事力量处理私事
-- ❌ 军衔/军装使用不规范
-- ❌ 暗示军人可以凌驾于法律之上
-- ✅ 军人身份带来的是责任和纪律，不是特权
+**Thể loại Chiến thần trở về:**
+- ❌ Nhân vật chính tùy tiện dùng sức mạnh quân sự để xử lý việc riêng
+- ❌ Sử dụng quân hàm / quân phục không đúng quy cách
+- ❌ Ám chỉ quân nhân có thể đứng trên pháp luật
+- ✅ Thân phận quân nhân mang lại trách nhiệm và kỷ luật, không phải đặc quyền
 
-**霸道总裁类：**
-- ❌ 强吻、强行带走、限制人身自由当浪漫
-- ❌ 用金钱控制女主的感情和选择
-- ❌ 女主毫无独立人格，完全依附男主
-- ✅ 尊重对方意愿，双向奔赴，女主有自我
+**Thể loại Tổng tài bá đạo:**
+- ❌ Cưỡng hôn, cưỡng ép đưa đi, hạn chế tự do thân thể được coi là lãng mạn
+- ❌ Dùng tiền bạc khống chế tình cảm và lựa chọn của nữ chính
+- ❌ Nữ chính hoàn toàn không có nhân cách độc lập, lệ thuộc hoàn toàn vào nam chính
+- ✅ Tôn trọng ý nguyện của đối phương, đôi bên cùng hướng về nhau, nữ chính có cái tôi
 
-**甜宠类：**
-- ❌ 跟踪、偷拍当"深情"
-- ❌ 替女主做所有决定当"保护"
-- ❌ 吃醋时的暴力/控制行为当"在乎"
-- ✅ 健康的恋爱关系：信任、沟通、尊重边界
+**Thể loại Ngọt sủng:**
+- ❌ Theo dõi, quay lén được coi là "si tình"
+- ❌ Quyết định thay nữ chính mọi việc được coi là "bảo vệ"
+- ❌ Hành vi bạo lực / khống chế khi ghen được coi là "quan tâm"
+- ✅ Quan hệ yêu đương lành mạnh: tin tưởng, trò chuyện, tôn trọng ranh giới
 
-**家庭伦理类：**
-- ❌ 婆媳矛盾中全面丑化一方
-- ❌ 将忍耐家暴描写为"美德"
-- ❌ 离婚后一方净身出户当"大度"
-- ✅ 展示健康的家庭关系处理方式，法律意识
+**Thể loại Luân lý gia đình:**
+- ❌ Bôi xấu toàn diện một bên trong mâu thuẫn mẹ chồng nàng dâu
+- ❌ Khắc họa việc nhẫn nhịn bạo hành gia đình thành "đức hạnh"
+- ❌ Sau ly hôn một bên ra đi tay trắng được coi là "độ lượng"
+- ✅ Thể hiện cách xử lý quan hệ gia đình lành mạnh, ý thức pháp luật
 
-**重生穿越类：**
-- ❌ 利用未来知识进行股票交易等违法行为
-- ❌ 用现代价值观全盘否定古代
-- ❌ 穿越后"开挂"毫无挑战
-- ✅ 保留一定历史尊重，主角成长要有代价
+**Thể loại Trọng sinh xuyên không:**
+- ❌ Lợi dụng tri thức về tương lai để giao dịch chứng khoán và các hành vi phạm pháp khác
+- ❌ Dùng giá trị quan hiện đại để phủ định hoàn toàn thời cổ đại
+- ❌ Sau khi xuyên không "bật cheat" không hề có thử thách
+- ✅ Giữ một mức độ tôn trọng lịch sử nhất định, sự trưởng thành của nhân vật chính phải có cái giá
 
-**古装宫廷类：**
-- ❌ 歪曲真实历史人物形象
-- ❌ 美化后宫争斗中的极端手段（下毒害人等）
-- ❌ 宣扬皇权至上、奴才思想
-- ✅ 可以有宫斗但要有正面角色的坚守
+**Thể loại Cổ trang cung đình:**
+- ❌ Xuyên tạc hình ảnh nhân vật lịch sử có thật
+- ❌ Tô vẽ những thủ đoạn cực đoan trong đấu đá hậu cung (đầu độc hại người v.v.)
+- ❌ Cổ xúy tư tưởng hoàng quyền tối thượng, nô tài
+- ✅ Có thể có cung đấu nhưng phải có sự kiên định của nhân vật chính diện
 
-**悬疑探案类：**
-- ❌ 详细展示犯罪手法（可被模仿）
-- ❌ 美化罪犯或同情化处理
-- ❌ 主角使用非法手段获取证据
-- ✅ 法律框架内解决问题，正义通过合法途径实现
+**Thể loại Trinh thám huyền nghi:**
+- ❌ Phô bày chi tiết thủ đoạn phạm tội (có thể bị bắt chước)
+- ❌ Tô vẽ tội phạm hoặc xử lý theo hướng đồng cảm
+- ❌ Nhân vật chính dùng thủ đoạn phi pháp để thu thập chứng cứ
+- ✅ Giải quyết vấn đề trong khuôn khổ pháp luật, chính nghĩa được thực thi qua con đường hợp pháp
 
 ---
 
-## 四、正向价值观引导
+## IV. Định hướng giá trị quan tích cực
 
-### 必须传递的正向价值
-
-```
-核心正向价值（至少体现2-3个）：
-├── 善有善报：好人最终得到好结果
-├── 正义必胜：邪不压正，坏人必受惩罚
-├── 自强不息：通过正当努力改变命运
-├── 家庭和睦：家人之间的爱与支持
-├── 诚信守诺：信守承诺、诚实做人
-├── 法治精神：在法律框架内解决问题
-├── 男女平等：尊重每个人的独立人格
-└── 社会责任：个人成功回馈社会
-```
-
-### 反面教材处理原则
+### Các giá trị tích cực bắt buộc phải truyền tải
 
 ```
-反面内容展示规则：
-├── 可以展示恶行（用于激发观众愤怒/同情）
-├── 但恶行必须得到惩罚（善恶有报）
-├── 不能将恶行美化或合理化
-├── 受害者不能"感谢"施害者
-├── 主角的复仇手段不能比反派更恶劣
-└── 结局必须传递正面信息
+Giá trị tích cực cốt lõi (thể hiện ít nhất 2-3 giá trị):
+├── Thiện giả thiện báo: người tốt cuối cùng nhận kết quả tốt
+├── Chính nghĩa tất thắng: tà không thắng chính, kẻ xấu tất bị trừng phạt
+├── Tự cường bất tức: đổi vận mệnh bằng nỗ lực chính đáng
+├── Gia đình hòa thuận: tình yêu và sự nâng đỡ giữa người thân
+├── Giữ chữ tín, trọng lời hứa: giữ lời cam kết, sống trung thực
+├── Tinh thần pháp trị: giải quyết vấn đề trong khuôn khổ pháp luật
+├── Nam nữ bình đẳng: tôn trọng nhân cách độc lập của mỗi người
+└── Trách nhiệm xã hội: thành công cá nhân đền đáp lại xã hội
 ```
 
-### 结局价值观要求
+### Nguyên tắc xử lý nội dung phản diện
 
-| 结局类型 | 价值观要求 |
+```
+Quy tắc phô bày nội dung phản diện:
+├── Có thể phô bày cái ác (dùng để khơi dậy sự phẫn nộ / đồng cảm của khán giả)
+├── Nhưng cái ác bắt buộc phải bị trừng phạt (thiện ác hữu báo)
+├── Không được tô vẽ hay hợp lý hóa cái ác
+├── Nạn nhân không được "cảm ơn" kẻ gây hại
+├── Thủ đoạn báo thù của nhân vật chính không được ác độc hơn phản diện
+└── Cái kết bắt buộc phải truyền tải thông điệp tích cực
+```
+
+### Yêu cầu về giá trị quan của cái kết
+
+| Loại kết thúc | Yêu cầu giá trị quan |
 |----------|------------|
-| 大团圆 | 善有善报，坏人受到惩罚 |
-| 开放式 | 正面力量占上风，留有希望 |
-| 悲剧式 | 引发反思，传递警示意义 |
-| 反转式 | 最终反转必须指向正面 |
+| Đại đoàn viên | Thiện giả thiện báo, kẻ xấu bị trừng phạt |
+| Kết mở | Sức mạnh chính diện chiếm ưu thế, để lại hy vọng |
+| Kết bi kịch | Khơi gợi suy ngẫm, truyền tải ý nghĩa cảnh tỉnh |
+| Kết cú lật | Cú lật cuối cùng bắt buộc phải hướng đến điều tích cực |
 
 ---
 
-## 五、平台审核重点
+## V. Trọng điểm kiểm duyệt của nền tảng
 
-### 各平台关注点差异
+### Khác biệt về điểm quan tâm giữa các nền tảng
 
-| 审核维度 | 重点关注 |
+| Chiều kiểm duyệt | Trọng điểm quan tâm |
 |----------|----------|
-| 标题/封面 | 禁止低俗标题党、性暗示封面 |
-| 前3集 | 审核最严，决定是否通过 |
-| 付费卡点 | 不允许用低俗内容作为付费钩子 |
-| 弹幕/评论区 | 内容引导方向是否正面 |
-| 整体价值导向 | 全剧传递的核心信息是否正面 |
+| Tiêu đề / ảnh bìa | Cấm tiêu đề giật gân dung tục, ảnh bìa ám chỉ tình dục |
+| 3 tập đầu | Kiểm duyệt nghiêm ngặt nhất, quyết định có được duyệt hay không |
+| Điểm chốt trả phí | Không cho phép dùng nội dung dung tục làm hook trả phí |
+| Bình luận trôi / khu bình luận | Hướng dẫn nội dung có tích cực hay không |
+| Định hướng giá trị tổng thể | Thông điệp cốt lõi cả bộ phim truyền tải có tích cực hay không |
 
-### 易被退回的问题
+### Những vấn đề dễ bị trả về
 
 ```
-高频退回原因：
-├── 标题含"禁忌""出轨""复仇"等敏感词
-├── 封面图过度暴露或暗示
-├── 前3集出现过激冲突（打斗、吵架过于激烈）
-├── 台词含脏话、人身攻击
-├── 反派行为过于真实具体（可被模仿）
-├── 结局没有正面收束
-├── 涉及真实品牌/机构/人物未授权
-└── 背景音乐未获授权
+Nguyên nhân bị trả về tần suất cao:
+├── Tiêu đề chứa các từ nhạy cảm như "cấm kỵ", "ngoại tình", "báo thù"
+├── Ảnh bìa hở hang hoặc ám chỉ quá mức
+├── 3 tập đầu xuất hiện xung đột quá khích (đánh nhau, cãi vã quá kịch liệt)
+├── Lời thoại chứa từ tục, công kích cá nhân
+├── Hành vi phản diện quá chân thực cụ thể (có thể bị bắt chước)
+├── Cái kết không thu về hướng tích cực
+├── Liên quan đến thương hiệu / cơ quan / nhân vật có thật mà chưa được cấp phép
+└── Nhạc nền chưa được cấp phép
 ```
 
 ---
 
-## 六、合规自检表
+## VI. Bảng tự kiểm tra tuân thủ
 
-### 逐集自检
+### Tự kiểm tra theo từng tập
 
-写完每集后，逐项检查：
+Sau khi viết xong mỗi tập, kiểm tra từng mục:
 
-| 序号 | 检查项 | 标准 | 处理 |
+| STT | Mục kiểm tra | Tiêu chuẩn | Xử lý |
 |------|--------|------|------|
-| 1 | 红线内容 | 无任何红线内容 | 发现即删除 |
-| 2 | 灰区内容 | 已做规避处理 | 调整表现方式 |
-| 3 | 台词合规 | 无脏话/歧视/人身攻击 | 修改台词 |
-| 4 | 暴力程度 | 无血腥特写/虐待细节 | 弱化处理 |
-| 5 | 情感尺度 | 无过度亲密/性暗示 | 调整分寸 |
-| 6 | 价值导向 | 本集不传递负面价值 | 补充正面元素 |
+| 1 | Nội dung lằn ranh đỏ | Không có bất kỳ nội dung lằn ranh đỏ nào | Phát hiện là xóa ngay |
+| 2 | Nội dung vùng xám | Đã né tránh xử lý | Điều chỉnh cách thể hiện |
+| 3 | Lời thoại tuân thủ | Không có từ tục / kỳ thị / công kích cá nhân | Sửa lời thoại |
+| 4 | Mức độ bạo lực | Không có đặc tả máu me / chi tiết ngược đãi | Xử lý làm nhẹ đi |
+| 5 | Mức độ tình cảm | Không thân mật quá mức / ám chỉ tình dục | Điều chỉnh chừng mực |
+| 6 | Định hướng giá trị | Tập này không truyền tải giá trị tiêu cực | Bổ sung yếu tố tích cực |
 
-### 全剧自检
+### Tự kiểm tra toàn bộ phim
 
-全剧完成后，整体检查：
+Sau khi hoàn thành cả bộ phim, kiểm tra tổng thể:
 
-| 序号 | 检查项 | 标准 | 处理 |
+| STT | Mục kiểm tra | Tiêu chuẩn | Xử lý |
 |------|--------|------|------|
-| 1 | 善恶有报 | 坏人全部受到惩罚 | 补写惩罚情节 |
-| 2 | 主角价值观 | 主角行为整体正面 | 调整行为动机 |
-| 3 | 女性形象 | 女性角色有独立人格 | 增加独立情节 |
-| 4 | 正向结局 | 结局传递正面信息 | 调整结局方向 |
-| 5 | 敏感内容 | 无政治/宗教/民族敏感 | 删除相关内容 |
-| 6 | 版权问题 | 无未授权品牌/音乐/人物 | 替换为虚构 |
-| 7 | 可模仿性 | 无可被模仿的危险行为 | 模糊处理细节 |
+| 1 | Thiện ác hữu báo | Kẻ xấu đều bị trừng phạt | Viết bổ sung tình tiết trừng phạt |
+| 2 | Giá trị quan nhân vật chính | Hành vi nhân vật chính tổng thể là chính diện | Điều chỉnh động cơ hành vi |
+| 3 | Hình tượng nữ giới | Nhân vật nữ có nhân cách độc lập | Tăng thêm tình tiết độc lập |
+| 4 | Cái kết tích cực | Cái kết truyền tải thông điệp tích cực | Điều chỉnh hướng kết thúc |
+| 5 | Nội dung nhạy cảm | Không có nhạy cảm chính trị / tôn giáo / dân tộc | Xóa nội dung liên quan |
+| 6 | Vấn đề bản quyền | Không có thương hiệu / nhạc / nhân vật chưa cấp phép | Thay bằng yếu tố hư cấu |
+| 7 | Khả năng bắt chước | Không có hành vi nguy hiểm có thể bị bắt chước | Xử lý làm mờ chi tiết |
 
 ---
 
-## 七、出海合规补充
+## VII. Bổ sung tuân thủ cho thị trường nước ngoài
 
-### 海外市场额外注意事项
+### Các lưu ý bổ sung cho thị trường hải ngoại
 
-| 市场 | 额外合规要求 |
+| Thị trường | Yêu cầu tuân thủ bổ sung |
 |------|-------------|
-| 东南亚 | 尊重宗教信仰（伊斯兰教地区尤为敏感）、避免种族歧视 |
-| 中东 | 严格着装要求、禁止酒精/猪肉相关内容、宗教敏感度极高 |
-| 欧美 | 版权意识强（音乐/品牌）、种族多样性、政治正确 |
-| 日韩 | 历史敏感话题、文化尊重、肖像权严格 |
-| 拉美 | 避免刻板印象、尊重当地文化习俗 |
+| Đông Nam Á | Tôn trọng tín ngưỡng tôn giáo (khu vực Hồi giáo đặc biệt nhạy cảm), tránh kỳ thị chủng tộc |
+| Trung Đông | Yêu cầu nghiêm ngặt về trang phục, cấm nội dung liên quan rượu / thịt lợn, độ nhạy cảm tôn giáo cực cao |
+| Âu-Mỹ | Ý thức bản quyền cao (nhạc / thương hiệu), đa dạng chủng tộc, đúng đắn chính trị |
+| Nhật-Hàn | Chủ đề lịch sử nhạy cảm, tôn trọng văn hóa, quyền hình ảnh nghiêm ngặt |
+| Mỹ Latinh | Tránh định kiến rập khuôn, tôn trọng phong tục văn hóa bản địa |
 
-### 通用出海合规原则
+### Nguyên tắc tuân thủ chung khi vươn ra nước ngoài
 
 ```
-出海内容合规：
-├── 删除所有中国特有政治敏感内容
-├── 替换中国特有法律/制度描述为通用表达
-├── 检查人名/地名是否在目标市场有负面含义
-├── 宗教元素处理：中立或删除
-├── 肤色/种族：确保多样性和尊重
-├── 性别议题：符合目标市场的接受度
-└── 文化冲突点：提前排查并调整
+Tuân thủ nội dung cho thị trường nước ngoài:
+├── Xóa bỏ toàn bộ nội dung nhạy cảm chính trị đặc thù của Trung Quốc
+├── Thay mô tả pháp luật / thể chế đặc thù của Trung Quốc bằng cách diễn đạt phổ quát
+├── Kiểm tra tên người / địa danh có mang nghĩa tiêu cực ở thị trường mục tiêu không
+├── Xử lý yếu tố tôn giáo: trung lập hoặc xóa bỏ
+├── Màu da / chủng tộc: đảm bảo đa dạng và tôn trọng
+├── Vấn đề giới: phù hợp với mức độ chấp nhận của thị trường mục tiêu
+└── Điểm xung đột văn hóa: rà soát và điều chỉnh trước
 ```
 
 ---
 
-## 合规处理优先级
+## Thứ tự ưu tiên xử lý tuân thủ
 
 ```
-发现问题时的处理优先级：
+Thứ tự ưu tiên xử lý khi phát hiện vấn đề:
 
-P0 - 立即删除（红线内容）：
-├── 政治敏感
-├── 色情内容
-├── 教唆犯罪
-└── 未成年相关
+P0 - Xóa ngay lập tức (nội dung lằn ranh đỏ):
+├── Nhạy cảm chính trị
+├── Nội dung khiêu dâm
+├── Xúi giục phạm tội
+└── Liên quan trẻ vị thành niên
 
-P1 - 必须修改（高风险灰区）：
-├── 价值观偏差
-├── 暴力过度
-├── 性骚扰美化
-└── 法外开恩
+P1 - Bắt buộc sửa (vùng xám rủi ro cao):
+├── Lệch lạc giá trị quan
+├── Bạo lực quá độ
+├── Tô vẽ quấy rối tình dục
+└── Tự xử ngoài luật
 
-P2 - 建议优化（低风险灰区）：
-├── 表现手法偏激
-├── 奢侈消费展示
-├── 迷信元素
-└── 医疗不准确
+P2 - Khuyến nghị tối ưu (vùng xám rủi ro thấp):
+├── Thủ pháp thể hiện quá khích
+├── Phô bày tiêu dùng xa xỉ
+├── Yếu tố mê tín
+└── Y tế thiếu chính xác
 
-P3 - 锦上添花（正向引导）：
-├── 增加正面价值表达
-├── 强化法治元素
-├── 补充社会责任感
-└── 展示健康关系
+P3 - Điểm tô thêm (định hướng tích cực):
+├── Tăng cường thể hiện giá trị tích cực
+├── Củng cố yếu tố pháp trị
+├── Bổ sung ý thức trách nhiệm xã hội
+└── Thể hiện quan hệ lành mạnh
 ```

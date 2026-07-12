@@ -1,319 +1,319 @@
-# 爽点矩阵
+# Ma trận điểm sướng
 
-## 核心理念：爽点是微短剧的燃料
+## Ý tưởng cốt lõi: điểm sướng là nhiên liệu của phim ngắn
 
-观众看微短剧的核心诉求就是"爽"。爽点设计得好，观众欲罢不能；设计得差，观众昏昏欲睡。
+Nhu cầu cốt lõi của khán giả khi xem phim ngắn chính là "sướng". Điểm sướng thiết kế tốt, khán giả không dứt ra được; thiết kế kém, khán giả buồn ngủ rũ rượi.
 
-**爽点的本质：** 压抑 → 释放。压抑越深，释放越爽。没有前期压抑的"爽"是廉价的，无法持久。
+**Bản chất của điểm sướng:** dồn nén → giải toả. Dồn nén càng sâu, giải toả càng sướng. Cái "sướng" không có dồn nén ở giai đoạn trước là rẻ tiền, không thể kéo dài.
 
 ---
 
-## 5大爽点类型
+## 5 loại điểm sướng lớn
 
-### 类型一：身份碾压
+### Loại một: Áp đảo bằng thân phận
 
-**一句话定义：** 被看不起的人亮出真实身份，全场震惊
+**Định nghĩa một câu:** người bị coi thường phơi bày thân phận thật, cả sân khấu chấn động
 
-**情绪公式：** 轻视/侮辱 → 蓄力 → 身份揭露 → 碾压 → 跪地求饶
+**Công thức cảm xúc:** khinh thường/sỉ nhục → dồn nén → hé lộ thân phận → áp đảo → quỳ gối cầu xin tha thứ
 
-**核心受众：** 男频为主，女频也适用（霸总、萌宝题材）
+**Đối tượng khán giả cốt lõi:** chủ yếu hướng nam, hướng nữ cũng dùng được (thể loại tổng tài bá đạo, bé cưng)
 
-**子模式：**
+**Biến thể:**
 
-| 子模式 | 描述 | 示例 |
+| Biến thể | Mô tả | Ví dụ |
 |--------|------|------|
-| 军衔碾压 | 军人亮出高级军衔 | 解开衣领，露出五星军衔 |
-| 身份证明碾压 | 出示证件/证书 | 亮出集团创始人名片 |
-| 电话碾压 | 一个电话解决一切 | 打电话让对方老板亲自来赔罪 |
-| 财富碾压 | 展示压倒性财力 | 刷卡买下整栋楼 |
-| 能力碾压 | 当场展示超群实力 | 一只手击败所有保镖 |
-| 关系碾压 | 大人物主动表示尊敬 | 市长亲自到场鞠躬 |
+| Áp đảo bằng quân hàm | quân nhân phô bày quân hàm cấp cao | mở cổ áo, để lộ quân hàm năm sao |
+| Áp đảo bằng giấy tờ thân phận | trưng ra chứng nhận/chứng chỉ | chìa danh thiếp nhà sáng lập tập đoàn |
+| Áp đảo bằng cuộc gọi | một cú điện thoại giải quyết tất cả | gọi điện bắt sếp của đối phương đích thân đến tạ lỗi |
+| Áp đảo bằng tài sản | phô ra tiềm lực tài chính áp đảo | quẹt thẻ mua đứt cả toà nhà |
+| Áp đảo bằng năng lực | phô diễn thực lực siêu quần ngay tại chỗ | một tay hạ gục toàn bộ vệ sĩ |
+| Áp đảo bằng quan hệ | nhân vật lớn chủ động tỏ lòng tôn kính | thị trưởng đích thân đến cúi chào |
 
-**剧本示例：**
-> △ （中景）酒店大堂。经理拦住了穿着朴素的男人。
+**Ví dụ kịch bản:**
+> △ （trung cảnh）Sảnh khách sạn. Quản lý chặn người đàn ông ăn mặc giản dị lại.
 >
-> **经理**（傲慢）："先生，这里最低消费十万。您确定没走错？"
+> **Quản lý**（ngạo mạn）："Thưa ông, ở đây mức chi tối thiểu là mười vạn. Ông chắc không nhầm chỗ chứ?"
 >
-> △ 男人没说话，掏出手机拨了个号。
+> △ Người đàn ông không nói gì, rút điện thoại bấm một số.
 >
-> △ （特写）手机屏幕：正在呼叫——"王董"
+> △ （đặc tả）Màn hình điện thoại: đang gọi—— "Chủ tịch Vương"
 >
-> △ 十秒后。电梯门打开。酒店董事长几乎是跑出来的。
+> △ Mười giây sau. Cửa thang máy mở. Chủ tịch hội đồng quản trị khách sạn gần như chạy ra.
 >
-> **董事长**（弯腰90度）："陈总！您怎么不提前说一声！这是您的酒店，哪有最低消费！"
+> **Chủ tịch HĐQT**（cúi gập 90 độ）："Tổng Trần! Sao ngài không báo trước một tiếng! Đây là khách sạn của ngài, làm gì có mức chi tối thiểu!"
 >
-> △ （特写）经理的脸——煞白。
+> △ （đặc tả）Gương mặt quản lý—— trắng bệch.
 
-**设计要点：**
-- 前期受辱必须够狠（观众愤怒值拉满）
-- 揭露方式要有仪式感（不能太随意）
-- 围观者的反应是爽感放大器（必须写）
-- 施辱者的下场要交代（跪地/被开除/痛哭）
+**Điểm mấu chốt khi thiết kế:**
+- Sự sỉ nhục ở giai đoạn đầu phải đủ tàn nhẫn (đẩy mức phẫn nộ của khán giả lên đỉnh)
+- Cách hé lộ phải có tính nghi thức (không được quá tuỳ tiện)
+- Phản ứng của người xung quanh là bộ khuếch đại cảm giác sướng (bắt buộc phải viết)
+- Kết cục của kẻ sỉ nhục phải được giao đãi rõ (quỳ gối/bị sa thải/khóc lóc)
 
-**强度分级：**
-- ★★☆：小范围揭露（1-3人知道）
-- ★★★：中等范围（一群人见证）
-- ★★★★：大范围碾压（全场/全公司/全网）
-- ★★★★★：终极揭露（全剧最大身份揭秘）
+**Phân cấp cường độ:**
+- ★★☆: hé lộ phạm vi nhỏ (1-3 người biết)
+- ★★★: phạm vi trung bình (một đám người chứng kiến)
+- ★★★★: áp đảo phạm vi lớn (cả sân khấu/cả công ty/cả mạng)
+- ★★★★★: hé lộ tối thượng (màn vén thân phận lớn nhất toàn phim)
 
 ---
 
-### 类型二：打脸复仇
+### Loại hai: Tát mặt phục thù
 
-**一句话定义：** 以彼之道还施彼身，让恶人搬起石头砸自己的脚
+**Định nghĩa một câu:** lấy gậy ông đập lưng ông, khiến kẻ ác tự lấy đá ghè chân mình
 
-**情绪公式：** 被欺负/被陷害 → 隐忍/蓄力 → 反击 → 恶人当众出丑/受罚
+**Công thức cảm xúc:** bị bắt nạt/bị hãm hại → nhẫn nhịn/dồn nén → phản công → kẻ ác bẽ mặt trước đám đông/bị trừng phạt
 
-**核心受众：** 男女通吃，尤其下沉市场
+**Đối tượng khán giả cốt lõi:** nam nữ đều mê, nhất là thị trường bình dân
 
-**子模式：**
+**Biến thể:**
 
-| 子模式 | 描述 | 示例 |
+| Biến thể | Mô tả | Ví dụ |
 |--------|------|------|
-| 原话奉还 | 用对方说过的话回击 | "你不是说我永远不可能成功吗？" |
-| 证据反杀 | 关键证据在最后时刻亮出 | 播放录音/视频，当众打脸 |
-| 局中局 | 主角早已设好陷阱 | 反派以为得逞，其实掉入圈套 |
-| 以牙还牙 | 让对方经历同样的痛苦 | 反派被同样手段对付 |
-| 群众审判 | 在众人面前揭露真相 | 宴会上播放反派恶行证据 |
-| 实力碾压 | 用绝对实力回击质疑 | 被嘲笑的人拿出碾压级成绩 |
+| Trả lại nguyên văn | dùng chính lời đối phương từng nói để phản đòn | "Chẳng phải anh nói tôi vĩnh viễn không thể thành công sao?" |
+| Chứng cứ phản sát | tung ra chứng cứ then chốt vào thời khắc cuối cùng | phát ghi âm/video, tát mặt giữa đám đông |
+| Bẫy trong bẫy | nhân vật chính đã giăng bẫy từ trước | phản diện tưởng đắc thủ, thực ra rơi vào tròng |
+| Ăn miếng trả miếng | khiến đối phương nếm trải chính nỗi đau đó | phản diện bị đối phó bằng đúng thủ đoạn của mình |
+| Đám đông phán xử | vạch trần sự thật trước mặt mọi người | tại bữa tiệc phát chứng cứ tội ác của phản diện |
+| Áp đảo bằng thực lực | dùng thực lực tuyệt đối để đáp trả sự nghi ngờ | người bị chê cười tung ra thành tích áp đảo |
 
-**剧本示例：**
-> △ （全景）股东大会。
+**Ví dụ kịch bản:**
+> △ （toàn cảnh）Đại hội cổ đông.
 >
-> **反派**（得意）："各位，林总已经被证实挪用公款，我提议立即罢免——"
+> **Phản diện**（đắc ý）："Thưa các vị, Tổng Lâm đã bị xác nhận biển thủ công quỹ, tôi đề nghị bãi nhiệm ngay lập tức——"
 >
-> **女主**（从门口走入，平静）："张总，你说的挪用公款……是指这个吗？"
+> **Nữ chính**（bước vào từ cửa, bình thản）："Tổng Trương, cái mà anh gọi là biển thủ công quỹ… là chỉ cái này phải không?"
 >
-> △ 她按下遥控器。大屏幕亮起。
+> △ Cô nhấn nút điều khiển từ xa. Màn hình lớn sáng lên.
 >
-> △ （特写）屏幕上：一笔笔转账记录，全部指向张总个人账户。
+> △ （đặc tả）Trên màn hình: từng khoản chuyển tiền một, tất cả đều đổ về tài khoản cá nhân của Tổng Trương.
 >
-> **女主**："我花了三个月，查清了每一笔。张总，这些钱……都是你转的吧？"
+> **Nữ chính**："Tôi mất ba tháng, truy ra rõ ràng từng khoản một. Tổng Trương, số tiền này… đều do anh chuyển đi phải không?"
 >
-> △ （中景）会议室鸦雀无声。张总的脸从得意变成惨白。
+> △ （trung cảnh）Phòng họp im phăng phắc. Gương mặt Tổng Trương từ đắc ý chuyển sang tái mét.
 >
-> **女主**（微笑）："对了，我已经把这份资料同步给了审计组。"
+> **Nữ chính**（mỉm cười）："À đúng rồi, tôi đã đồng bộ toàn bộ hồ sơ này cho tổ kiểm toán."
 
-**设计要点：**
-- 反派之前的嚣张行为必须让观众记忆深刻
-- 打脸的方式要出人意料（不能太直白）
-- 打脸时主角要冷静（越冷静越爽）
-- 旁观者的震惊反应必不可少
-- 打脸后要有"余韵"（反派的惨状/众人的议论）
+**Điểm mấu chốt khi thiết kế:**
+- Hành vi ngông cuồng trước đó của phản diện phải khiến khán giả nhớ sâu
+- Cách tát mặt phải bất ngờ (không được quá lộ liễu)
+- Khi tát mặt, nhân vật chính phải điềm tĩnh (càng điềm tĩnh càng sướng)
+- Phản ứng chấn động của người ngoài cuộc là không thể thiếu
+- Sau khi tát mặt phải có "dư âm" (bộ dạng thảm hại của phản diện/lời bàn tán của đám đông)
 
-**强度分级：**
-- ★★☆：小打脸（言语回击，对方面子受损）
-- ★★★：中打脸（当众揭露，对方名誉受损）
-- ★★★★：大打脸（证据确凿，对方失去权力/地位）
-- ★★★★★：终极打脸（全剧大反派的最终覆灭）
+**Phân cấp cường độ:**
+- ★★☆: tát mặt nhỏ (phản đòn bằng lời, đối phương mất mặt)
+- ★★★: tát mặt vừa (vạch trần trước đám đông, đối phương tổn hại danh dự)
+- ★★★★: tát mặt lớn (chứng cứ rành rành, đối phương mất quyền lực/địa vị)
+- ★★★★★: tát mặt tối thượng (sự sụp đổ cuối cùng của phản diện lớn nhất toàn phim)
 
 ---
 
-### 类型三：逆袭翻盘
+### Loại ba: Nghịch tập lật kèo
 
-**一句话定义：** 从谷底绝地反弹，命运彻底逆转
+**Định nghĩa một câu:** từ đáy vực bật ngược trong tuyệt cảnh, số phận đảo chiều triệt để
 
-**情绪公式：** 跌入谷底 → 绝望 → 转机出现 → 一步步翻盘 → 站上巅峰
+**Công thức cảm xúc:** rơi xuống đáy vực → tuyệt vọng → bước ngoặt xuất hiện → từng bước lật kèo → đứng lên đỉnh cao
 
-**核心受众：** 男女通吃，励志/逆袭类核心爽点
+**Đối tượng khán giả cốt lõi:** nam nữ đều mê, điểm sướng cốt lõi của thể loại truyền cảm hứng/nghịch tập
 
-**子模式：**
+**Biến thể:**
 
-| 子模式 | 描述 | 示例 |
+| Biến thể | Mô tả | Ví dụ |
 |--------|------|------|
-| 绝境翻盘 | 最后时刻扭转败局 | 签约前一秒拿到关键合同 |
-| 实力进阶 | 获得新能力/资源 | 觉醒/升级/得到贵人相助 |
-| 逆风翻盘 | 所有人都觉得必输时赢了 | 所有人劝放弃，偏偏成功了 |
-| 连环翻盘 | 一个接一个扭转局面 | 先翻商业局，再翻情感局 |
-| 复仇翻盘 | 带着力量回来复仇 | 被扫地出门后成为竞争对手 |
+| Lật kèo trong tuyệt cảnh | xoay chuyển thế thua vào thời khắc cuối cùng | giành được hợp đồng then chốt một giây trước khi ký |
+| Tiến bậc thực lực | có được năng lực/tài nguyên mới | thức tỉnh/lên cấp/được quý nhân giúp đỡ |
+| Lật kèo ngược gió | thắng khi ai cũng nghĩ chắc chắn thua | mọi người khuyên bỏ cuộc, ấy vậy mà lại thành công |
+| Lật kèo liên hoàn | xoay chuyển cục diện hết cái này đến cái khác | trước lật ván cờ thương trường, sau lật ván cờ tình cảm |
+| Lật kèo phục thù | mang sức mạnh trở về báo thù | bị đuổi ra khỏi cửa rồi trở thành đối thủ cạnh tranh |
 
-**剧本示例：**
-> △ （全景）拍卖会场。
+**Ví dụ kịch bản:**
+> △ （toàn cảnh）Sàn đấu giá.
 >
-> **拍卖师**："最后一次，8000万——"
+> **Người điều phối đấu giá**："Lần cuối cùng, 80 triệu——"
 >
-> **反派**（得意地看向角落）："看吧，你连竞拍的资格都没有。"
+> **Phản diện**（đắc ý nhìn về góc phòng）："Thấy chưa, đến tư cách tham gia đấu giá cô còn không có."
 >
-> △ （近景）女主低头。手在发抖。
+> △ （cận cảnh）Nữ chính cúi đầu. Tay run rẩy.
 >
-> △ 手机震动。一条消息。
+> △ Điện thoại rung. Một tin nhắn.
 >
-> △ （特写）消息内容：「审批通过。账户已到账3亿。——陈律师」
+> △ （đặc tả）Nội dung tin nhắn: 「Đã phê duyệt. Tài khoản đã nhận 300 triệu. —— Luật sư Trần」
 >
-> **女主**（缓缓抬头，声音平稳）："一亿。"
+> **Nữ chính**（từ từ ngẩng đầu, giọng bình ổn）："Một trăm triệu."
 >
-> △ 全场安静。
+> △ Cả sân im lặng.
 >
-> **女主**："不够的话……三亿。我全要了。"
+> **Nữ chính**："Không đủ thì… ba trăm triệu. Tôi lấy hết."
 >
-> △ （特写）反派——手中的号码牌掉在地上。
+> △ （đặc tả）Phản diện—— tấm bảng số trong tay rơi xuống đất.
 
-**设计要点：**
-- 谷底必须够低（让观众心疼/愤怒）
-- 转机不能太突兀（前面要有伏笔铺垫）
-- 翻盘过程要有节奏（不能一步到位）
-- 翻盘时要有"见证者"（让欺负过主角的人亲眼看到）
+**Điểm mấu chốt khi thiết kế:**
+- Đáy vực phải đủ thấp (để khán giả xót xa/phẫn nộ)
+- Bước ngoặt không được quá đột ngột (phía trước phải có phục bút dẫn dắt)
+- Quá trình lật kèo phải có nhịp điệu (không được xong ngay một bước)
+- Khi lật kèo phải có "người chứng kiến" (để những kẻ từng bắt nạt nhân vật chính tận mắt thấy)
 
 ---
 
-### 类型四：情感爆发
+### Loại bốn: Bùng nổ cảm xúc
 
-**一句话定义：** 压抑已久的情感突然释放，直击人心
+**Định nghĩa một câu:** cảm xúc dồn nén đã lâu bất chợt giải toả, đánh thẳng vào lòng người
 
-**情绪公式：** 误会/压抑/隐忍 → 情感积累到极限 → 爆发/告白/和解 → 泪目/心跳
+**Công thức cảm xúc:** hiểu lầm/dồn nén/nhẫn nhịn → cảm xúc tích tụ đến cực hạn → bùng nổ/tỏ tình/hoà giải → rơi nước mắt/thổn thức
 
-**核心受众：** 女频为主，适用于所有情感向题材
+**Đối tượng khán giả cốt lõi:** chủ yếu hướng nữ, dùng được cho mọi thể loại thiên về tình cảm
 
-**子模式：**
+**Biến thể:**
 
-| 子模式 | 描述 | 示例 |
+| Biến thể | Mô tả | Ví dụ |
 |--------|------|------|
-| 告白爆发 | 压抑的感情终于说出口 | 雨中告白/机场告白 |
-| 真相告白 | 一直隐藏的真相终于揭露 | "我一直都知道，只是不敢说" |
-| 误会冰释 | 积累已久的误会终于解开 | 看到日记/录音才知道真相 |
-| 久别重逢 | 分别很久的人再次相见 | 以为已死的人出现在门口 |
-| 牺牲揭露 | 对方为自己做的牺牲终于被知道 | 原来那个匿名捐助者就是他 |
-| 爆发哭诉 | 长期压抑后情绪崩溃 | 强撑的人终于崩溃大哭 |
+| Bùng nổ tỏ tình | tình cảm dồn nén cuối cùng cũng nói ra | tỏ tình trong mưa/tỏ tình ở sân bay |
+| Tỏ lộ sự thật | sự thật che giấu bấy lâu cuối cùng cũng hé lộ | "Anh vẫn luôn biết, chỉ là không dám nói" |
+| Hoá giải hiểu lầm | hiểu lầm tích tụ đã lâu cuối cùng cũng được giải | xem nhật ký/ghi âm mới biết sự thật |
+| Trùng phùng sau xa cách | người xa cách đã lâu lại gặp nhau | người tưởng đã chết xuất hiện ngoài cửa |
+| Tỏ lộ hy sinh | sự hy sinh đối phương làm cho mình cuối cùng cũng được biết | hoá ra người quyên góp giấu tên chính là anh |
+| Bùng nổ khóc than | cảm xúc sụp đổ sau thời gian dài dồn nén | người gắng gượng cuối cùng cũng vỡ oà bật khóc |
 
-**剧本示例（告白爆发）：**
-> △ （全景）雨夜。女主站在路边，浑身湿透。
+**Ví dụ kịch bản (bùng nổ tỏ tình):**
+> △ （toàn cảnh）Đêm mưa. Nữ chính đứng bên đường, ướt sũng cả người.
 >
-> △ 男主从车里冲出来。
+> △ Nam chính lao ra khỏi xe.
 >
-> **男主**（喊）："你疯了？淋雨干什么？"
+> **Nam chính**（quát）："Em điên à? Dầm mưa làm gì?"
 >
-> **女主**（背对他，声音发抖）："你走吧。"
+> **Nữ chính**（quay lưng lại anh, giọng run run）："Anh đi đi."
 >
-> **男主**："我不走。"
+> **Nam chính**："Anh không đi."
 >
-> **女主**（转身，眼眶通红）："你到底要我怎样？你一边推开我一边对我好，你知不知道我——"
+> **Nữ chính**（quay người lại, hốc mắt đỏ hoe）："Rốt cuộc anh muốn em thế nào? Anh vừa đẩy em ra vừa đối tốt với em, anh có biết em——"
 >
-> △ 男主一步上前，把她拉进怀里。雨水打在两人身上。
+> △ Nam chính bước tới một bước, kéo cô vào lòng. Nước mưa xối lên người cả hai.
 >
-> **男主**（低声，只有她听得到）："对不起。从那天起，我就没放下过你。一天都没有。"
+> **Nam chính**（khẽ giọng, chỉ mình cô nghe được）："Xin lỗi em. Từ hôm ấy, anh chưa từng buông em ra. Một ngày cũng chưa."
 >
-> △ （特写）女主埋在他胸口，肩膀在抖。
+> △ （đặc tả）Nữ chính vùi mặt vào ngực anh, bờ vai run rẩy.
 >
-> ♪ 音乐提示：钢琴缓缓奏起，温柔而悲伤
+> ♪ Gợi ý nhạc: tiếng dương cầm chậm rãi vang lên, dịu dàng mà bi thương
 
-**设计要点：**
-- 情感压抑越久，爆发越感人
-- 爆发的台词要"真"（不要太文艺腔）
-- 肢体语言比台词更有力量
-- 配乐在情感爆发时至关重要
-- 不要连续安排情感爆发（会稀释效果）
+**Điểm mấu chốt khi thiết kế:**
+- Cảm xúc dồn nén càng lâu, bùng nổ càng cảm động
+- Lời thoại lúc bùng nổ phải "thật" (đừng quá kiểu cách văn vẻ)
+- Ngôn ngữ cơ thể mạnh hơn lời thoại
+- Nhạc nền cực kỳ quan trọng lúc bùng nổ cảm xúc
+- Đừng sắp xếp bùng nổ cảm xúc liên tiếp (sẽ làm loãng hiệu quả)
 
-**强度分级：**
-- ★★☆：小甜（暧昧/偷看/脸红）
-- ★★★：中甜（表白/拥抱/牵手）
-- ★★★★：大甜（告白/亲吻/和好）
-- ★★★★★：极甜（求婚/牺牲揭露/生死重逢）
+**Phân cấp cường độ:**
+- ★★☆: ngọt nhỏ (ám muội/lén nhìn/đỏ mặt)
+- ★★★: ngọt vừa (tỏ tình/ôm/nắm tay)
+- ★★★★: ngọt lớn (tỏ lòng/hôn/làm lành)
+- ★★★★★: cực ngọt (cầu hôn/tỏ lộ hy sinh/trùng phùng sinh tử)
 
 ---
 
-### 类型五：悬念揭秘
+### Loại năm: Vén màn bí ẩn
 
-**一句话定义：** 困扰已久的谜题终于揭晓，真相比想象更震撼
+**Định nghĩa một câu:** câu đố day dứt đã lâu cuối cùng cũng được giải, sự thật còn chấn động hơn tưởng tượng
 
-**情绪公式：** 谜题建立 → 线索积累 → 真相逼近 → 终极揭秘 → 震惊/恍然大悟
+**Công thức cảm xúc:** dựng câu đố → tích tụ manh mối → sự thật cận kề → vén màn tối thượng → chấn động/vỡ lẽ
 
-**核心受众：** 男女通吃，悬疑类核心爽点
+**Đối tượng khán giả cốt lõi:** nam nữ đều mê, điểm sướng cốt lõi của thể loại huyền nghi
 
-**子模式：**
+**Biến thể:**
 
-| 子模式 | 描述 | 示例 |
+| Biến thể | Mô tả | Ví dụ |
 |--------|------|------|
-| 身份揭秘 | 某人的真实身份揭露 | 身边最信任的人是幕后黑手 |
-| 阴谋揭秘 | 隐藏的阴谋被揭露 | 原来一切都是精心策划的局 |
-| 关系揭秘 | 角色间的隐藏关系被发现 | 原来他们是亲兄妹 |
-| 动机揭秘 | 不可理解行为背后的真实原因 | 原来他的冷漠是为了保护她 |
-| 历史揭秘 | 过去被隐藏的真相 | 原来当年那场事故不是意外 |
+| Vén màn thân phận | thân phận thật của một người được hé lộ | người tin tưởng nhất bên cạnh là kẻ chủ mưu giấu mặt |
+| Vén màn âm mưu | âm mưu ẩn giấu bị phơi bày | hoá ra tất cả đều là một cái bẫy sắp đặt kỹ lưỡng |
+| Vén màn quan hệ | quan hệ ẩn giấu giữa các nhân vật bị phát hiện | hoá ra họ là anh em ruột |
+| Vén màn động cơ | nguyên nhân thật sau hành vi không thể lý giải | hoá ra sự lạnh lùng của anh là để bảo vệ cô |
+| Vén màn quá khứ | sự thật bị che giấu trong quá khứ | hoá ra vụ tai nạn năm ấy không phải là ngẫu nhiên |
 
-**设计要点：**
-- 谜题铺垫越充分，揭秘越震撼
-- 揭秘前要有"差一步就知道"的焦虑感
-- 真相必须出人意料但又合情合理（有伏笔支撑）
-- 揭秘后要有角色反应（震惊/崩溃/愤怒）
-- 一个大揭秘可以带出新的谜题（推动剧情）
+**Điểm mấu chốt khi thiết kế:**
+- Câu đố được dẫn dắt càng đầy đủ, vén màn càng chấn động
+- Trước khi vén màn phải có cảm giác lo âu "chỉ còn một bước là biết"
+- Sự thật phải bất ngờ nhưng vẫn hợp tình hợp lý (có phục bút chống đỡ)
+- Sau khi vén màn phải có phản ứng của nhân vật (chấn động/sụp đổ/phẫn nộ)
+- Một màn vén lớn có thể kéo theo câu đố mới (thúc đẩy cốt truyện)
 
 ---
 
-## 爽点分布策略
+## Chiến lược phân bổ điểm sướng
 
-### 全剧爽点密度规划
+### Quy hoạch mật độ điểm sướng toàn phim
 
 ```
-全剧爽点分布（以60集为例）：
+Phân bổ điểm sướng toàn phim (lấy 60 tập làm ví dụ):
 
-起势段（第1-9集）：
-├── 爽点密度：每2-3集一个
-├── 爽点强度：★★☆（小爽）
-├── 推荐类型：身份碾压（小规模）、情感爆发（小甜）
-└── 目的：给观众"尝甜头"，建立期待
+Giai đoạn Khởi động (Tập 1-9):
+├── Mật độ điểm sướng: cứ 2-3 tập một điểm
+├── Cường độ điểm sướng: ★★☆ (sướng nhỏ)
+├── Loại đề xuất: Áp đảo bằng thân phận (quy mô nhỏ), Bùng nổ cảm xúc (ngọt nhỏ)
+└── Mục đích: cho khán giả "nếm chút ngọt", xây dựng kỳ vọng
 
-攀升段（第10-27集）：
-├── 爽点密度：每3-5集一个
-├── 爽点强度：★★★（中爽）
-├── 推荐类型：打脸复仇、逆袭翻盘、身份碾压
-└── 目的：持续满足，养成付费习惯
+Giai đoạn Leo thang (Tập 10-27):
+├── Mật độ điểm sướng: cứ 3-5 tập một điểm
+├── Cường độ điểm sướng: ★★★ (sướng vừa)
+├── Loại đề xuất: Tát mặt phục thù, Nghịch tập lật kèo, Áp đảo bằng thân phận
+└── Mục đích: liên tục thoả mãn, tạo thói quen trả phí
 
-风暴段（第28-48集）：
-├── 爽点密度：每2-4集一个
-├── 爽点强度：★★★★（大爽）
-├── 推荐类型：所有类型交替使用
-└── 目的：高密度爽点轰炸，高潮迭起
+Giai đoạn Bão tố (Tập 28-48):
+├── Mật độ điểm sướng: cứ 2-4 tập một điểm
+├── Cường độ điểm sướng: ★★★★ (sướng lớn)
+├── Loại đề xuất: mọi loại luân phiên sử dụng
+└── Mục đích: dội bom điểm sướng mật độ cao, cao trào dồn dập
 
-决战段（第49-60集）：
-├── 爽点密度：几乎每集都有
-├── 爽点强度：★★★★★（极爽）
-├── 推荐类型：终极身份碾压 + 终极打脸 + 情感大爆发
-└── 目的：全剧最爽，给观众最大满足
+Giai đoạn Quyết chiến (Tập 49-60):
+├── Mật độ điểm sướng: gần như tập nào cũng có
+├── Cường độ điểm sướng: ★★★★★ (cực sướng)
+├── Loại đề xuất: Áp đảo bằng thân phận tối thượng + Tát mặt tối thượng + Bùng nổ cảm xúc lớn
+└── Mục đích: sướng nhất toàn phim, cho khán giả sự thoả mãn tối đa
 ```
 
-### 爽点类型搭配原则
+### Nguyên tắc phối hợp các loại điểm sướng
 
 ```
-搭配原则：
-├── 同类型爽点不连续出现（连续打脸会审美疲劳）
-├── 情感爽点和力量爽点交替使用
-├── 大爽点前面要有小爽点铺垫
-├── 大爽点后面可以接情感爽点作为余韵
-└── 全剧必须包含至少3种以上爽点类型
+Nguyên tắc phối hợp:
+├── Điểm sướng cùng loại không xuất hiện liên tục (tát mặt liên tục sẽ gây bội thực)
+├── Điểm sướng cảm xúc và điểm sướng sức mạnh dùng luân phiên
+├── Trước điểm sướng lớn phải có điểm sướng nhỏ dẫn dắt
+├── Sau điểm sướng lớn có thể nối tiếp điểm sướng cảm xúc làm dư âm
+└── Toàn phim phải bao gồm ít nhất 3 loại điểm sướng trở lên
 ```
 
-### 不同题材的爽点侧重
+### Trọng tâm điểm sướng theo từng thể loại
 
-| 题材 | 主爽点（60%） | 副爽点（30%） | 辅助爽点（10%） |
+| Thể loại | Điểm sướng chính (60%) | Điểm sướng phụ (30%) | Điểm sướng bổ trợ (10%) |
 |------|-------------|-------------|---------------|
-| 战神归来 | 身份碾压 | 打脸复仇 | 情感爆发 |
-| 霸道总裁 | 情感爆发 | 身份碾压 | 悬念揭秘 |
-| 甜宠 | 情感爆发 | 身份碾压 | 打脸复仇 |
-| 重生穿越 | 逆袭翻盘 | 悬念揭秘 | 打脸复仇 |
-| 家庭伦理 | 打脸复仇 | 逆袭翻盘 | 情感爆发 |
-| 古装宫廷 | 逆袭翻盘 | 打脸复仇 | 悬念揭秘 |
-| 悬疑探案 | 悬念揭秘 | 逆袭翻盘 | 情感爆发 |
-| 末日重生 | 逆袭翻盘 | 身份碾压 | 悬念揭秘 |
-| 励志逆袭 | 逆袭翻盘 | 打脸复仇 | 情感爆发 |
-| 萌宝 | 身份碾压 | 情感爆发 | 悬念揭秘 |
+| Chiến thần trở về | Áp đảo bằng thân phận | Tát mặt phục thù | Bùng nổ cảm xúc |
+| Tổng tài bá đạo | Bùng nổ cảm xúc | Áp đảo bằng thân phận | Vén màn bí ẩn |
+| Ngọt sủng | Bùng nổ cảm xúc | Áp đảo bằng thân phận | Tát mặt phục thù |
+| Trọng sinh xuyên không | Nghịch tập lật kèo | Vén màn bí ẩn | Tát mặt phục thù |
+| Luân lý gia đình | Tát mặt phục thù | Nghịch tập lật kèo | Bùng nổ cảm xúc |
+| Cổ trang cung đình | Nghịch tập lật kèo | Tát mặt phục thù | Vén màn bí ẩn |
+| Trinh thám huyền nghi | Vén màn bí ẩn | Nghịch tập lật kèo | Bùng nổ cảm xúc |
+| Tận thế trọng sinh | Nghịch tập lật kèo | Áp đảo bằng thân phận | Vén màn bí ẩn |
+| Nghịch tập truyền cảm hứng | Nghịch tập lật kèo | Tát mặt phục thù | Bùng nổ cảm xúc |
+| Bé cưng | Áp đảo bằng thân phận | Bùng nổ cảm xúc | Vén màn bí ẩn |
 
 ---
 
-## 爽点质量自检
+## Tự kiểm tra chất lượng điểm sướng
 
-写完每个爽点场景后，对照检查：
+Sau khi viết xong mỗi cảnh điểm sướng, đối chiếu kiểm tra:
 
-| 检查项 | 标准 | 不合格处理 |
+| Mục kiểm tra | Tiêu chuẩn | Xử lý khi không đạt |
 |--------|------|-----------|
-| 有前期压抑吗？ | 爽点前至少有1-2集的压抑/蓄力 | 补充压抑段落 |
-| 释放够彻底吗？ | 观众积累的情绪有没有被完全释放 | 加强爽点强度 |
-| 有旁观者反应吗？ | 围观者的震惊/赞叹/恐惧放大爽感 | 补充群众反应 |
-| 反派下场交代了吗？ | 施害者要付出代价 | 补写反派结局 |
-| 是否过于套路？ | 有没有让人意想不到的元素 | 增加意外细节 |
-| 节奏是否合适？ | 前期压抑节奏慢，释放时节奏快 | 调整场次节奏 |
+| Có dồn nén ở giai đoạn trước không? | Trước điểm sướng có ít nhất 1-2 tập dồn nén/tích lực | Bổ sung đoạn dồn nén |
+| Giải toả đã đủ triệt để chưa? | Cảm xúc khán giả tích tụ đã được giải toả hoàn toàn chưa | Tăng cường cường độ điểm sướng |
+| Có phản ứng của người ngoài cuộc không? | Sự chấn động/thán phục/khiếp sợ của người xung quanh khuếch đại cảm giác sướng | Bổ sung phản ứng đám đông |
+| Đã giao đãi kết cục của phản diện chưa? | Kẻ gây hại phải trả giá | Viết bổ sung kết cục phản diện |
+| Có quá công thức không? | Có yếu tố nào khiến người ta bất ngờ không | Thêm chi tiết bất ngờ |
+| Nhịp điệu có phù hợp không? | Giai đoạn trước dồn nén nhịp chậm, lúc giải toả nhịp nhanh | Điều chỉnh nhịp điệu phân cảnh |
 
-**致命爽点问题：**
-- ❌ 无铺垫的突然"爽"→ 廉价感，观众不买账
-- ❌ 爽点被立刻推翻 → 观众觉得被耍
-- ❌ 同类型爽点连续3次以上 → 审美疲劳
-- ❌ 爽点强度不递增 → 后续乏力
-- ❌ 全剧最强爽点不在最后阶段 → 虎头蛇尾
+**Vấn đề điểm sướng chí mạng:**
+- ❌ "Sướng" đột ngột không có dẫn dắt → cảm giác rẻ tiền, khán giả không mua
+- ❌ Điểm sướng bị lật đổ ngay lập tức → khán giả thấy bị chơi khăm
+- ❌ Điểm sướng cùng loại liên tiếp trên 3 lần → bội thực
+- ❌ Cường độ điểm sướng không tăng dần → về sau đuối sức
+- ❌ Điểm sướng mạnh nhất toàn phim không nằm ở giai đoạn cuối → đầu voi đuôi chuột

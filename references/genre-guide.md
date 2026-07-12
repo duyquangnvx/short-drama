@@ -1,195 +1,195 @@
-# 题材指南
+# Cẩm nang thể loại
 
-## 13 种主流微短剧题材
+## 13 thể loại phim ngắn chủ đạo
 
-### 1. 都市情感
-- **一句话描述：** 都市男女的爱恨纠葛与情感博弈
-- **核心受众：** 女频，20-35岁城市女性
-- **典型爽点：** 甜宠撒糖、误会冰释、深情告白、渣男被弃
-- **常见设定：** 公司、咖啡馆、公寓、闺蜜聚会
-- **关键要素：** 情感纠葛至少三角关系，身份差距制造张力
+### 1. Tình cảm đô thị
+- **Mô tả một câu:** Những vướng mắc yêu-hận và cuộc đấu trí tình cảm của nam nữ chốn đô thị
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, phụ nữ thành thị 20-35 tuổi
+- **Điểm sướng tiêu biểu:** Ngọt sủng rải đường, hiểu lầm hoá giải, tỏ tình sâu đậm, kẻ tồi bị bỏ
+- **Bối cảnh thường gặp:** Công ty, quán cà phê, căn hộ, tụ tập hội bạn thân
+- **Yếu tố then chốt:** Vướng mắc tình cảm ít nhất là quan hệ tam giác, chênh lệch thân phận tạo căng thẳng
 
-### 2. 霸道总裁
-- **一句话描述：** 冷面总裁遇上不按常理出牌的她
-- **核心受众：** 女频，18-40岁女性（最广受众面）
-- **典型爽点：** 身份碾压、宠溺反差、豪门打脸、霸气护妻
-- **常见设定：** 集团大厦、豪宅、拍卖会、宴会
-- **关键要素：** 男主必须有"冷面→独宠"的反差弧线，女主不卑不亢
+### 2. Tổng tài bá đạo
+- **Mô tả một câu:** Tổng tài lạnh lùng gặp phải cô nàng không chơi theo lẽ thường
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, phụ nữ 18-40 tuổi (diện khán giả rộng nhất)
+- **Điểm sướng tiêu biểu:** Áp đảo bằng thân phận, tương phản cưng chiều, tát mặt nhà hào môn, bá khí bảo vệ vợ
+- **Bối cảnh thường gặp:** Toà nhà tập đoàn, biệt thự, buổi đấu giá, tiệc chiêu đãi
+- **Yếu tố then chốt:** Nam chính bắt buộc phải có cung tương phản "lạnh lùng → sủng riêng một mình", nữ chính không nhún nhường cũng không kiêu ngạo
 
-### 3. 甜宠
-- **一句话描述：** 从头甜到尾的高糖恋爱故事
-- **核心受众：** 女频，18-28岁年轻女性
-- **典型爽点：** 撒糖名场面、醋精男主、壁咚吻戏、花式宠溺
-- **常见设定：** 校园、职场、同居、甜品店
-- **关键要素：** 甜度持续在线，虐不过三集必须发糖
+### 3. Ngọt sủng
+- **Mô tả một câu:** Chuyện tình ngọt lịm từ đầu tới cuối
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, phụ nữ trẻ 18-28 tuổi
+- **Điểm sướng tiêu biểu:** Cảnh rải đường để đời, nam chính hay ghen, cảnh hôn ép tường, cưng chiều đủ kiểu
+- **Bối cảnh thường gặp:** Học đường, công sở, sống chung, tiệm đồ ngọt
+- **Yếu tố then chốt:** Độ ngọt luôn duy trì, ngược không quá ba tập là phải rải đường
 
-### 4. 重生穿越
-- **一句话描述：** 带着前世记忆或未来知识改写命运
-- **核心受众：** 男女通吃，20-35岁
-- **典型爽点：** 先知先觉碾压、复仇逆袭、蝴蝶效应、二次人生
-- **常见设定：** 回到关键时间节点、穿越到平行世界
-- **关键要素：** 重生/穿越后的"金手指"要明确，改写命运线要有节奏感
+### 4. Trọng sinh xuyên không
+- **Mô tả một câu:** Mang ký ức kiếp trước hoặc tri thức tương lai để viết lại vận mệnh
+- **Đối tượng khán giả cốt lõi:** Cả nam lẫn nữ đều mê, 20-35 tuổi
+- **Điểm sướng tiêu biểu:** Áp đảo nhờ biết trước, báo thù nghịch tập, hiệu ứng cánh bướm, cuộc đời thứ hai
+- **Bối cảnh thường gặp:** Quay về mốc thời gian then chốt, xuyên không sang thế giới song song
+- **Yếu tố then chốt:** "Kim thủ chỉ" (cheat) sau khi trọng sinh/xuyên không phải rõ ràng, tuyến viết lại vận mệnh phải có nhịp điệu
 
-### 5. 战神归来
-- **一句话描述：** 隐藏身份的绝世强者重返都市
-- **核心受众：** 男频，25-45岁男性
-- **典型爽点：** 身份揭露碾压全场、打脸狗眼看人低、护妻护家
-- **常见设定：** 退伍/下山/回国、家族企业、江湖势力
-- **关键要素：** 前期"受辱"蓄力越久，揭露时爽感越强
+### 5. Chiến thần trở về
+- **Mô tả một câu:** Cường giả tuyệt thế giấu thân phận quay lại đô thị
+- **Đối tượng khán giả cốt lõi:** Hướng nam, nam giới 25-45 tuổi
+- **Điểm sướng tiêu biểu:** Lộ thân phận áp đảo toàn trường, tát mặt kẻ khinh người, bảo vệ vợ bảo vệ nhà
+- **Bối cảnh thường gặp:** Xuất ngũ/xuống núi/về nước, doanh nghiệp gia tộc, thế lực giang hồ
+- **Yếu tố then chốt:** Giai đoạn đầu "chịu nhục" dồn nén càng lâu, lúc lộ diện cảm giác sướng càng mạnh
 
-### 6. 古装宫廷
-- **一句话描述：** 后宫争宠、权谋博弈、帝王心术
-- **核心受众：** 女频，20-40岁女性
-- **典型爽点：** 宫斗反杀、计谋得逞、扳倒对手、帝王独宠
-- **常见设定：** 皇宫、后宫、朝堂、冷宫
-- **关键要素：** 智商在线，每次博弈必须有策略支撑，不能纯靠运气
+### 6. Cổ trang cung đình
+- **Mô tả một câu:** Hậu cung tranh sủng, đấu trí quyền mưu, tâm thuật đế vương
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, phụ nữ 20-40 tuổi
+- **Điểm sướng tiêu biểu:** Cung đấu phản sát, mưu kế đắc thủ, hạ bệ đối thủ, đế vương sủng riêng
+- **Bối cảnh thường gặp:** Hoàng cung, hậu cung, triều đình, lãnh cung
+- **Yếu tố then chốt:** Trí tuệ luôn online, mỗi lần đấu trí phải có chiến lược làm nền, không thể chỉ dựa vào may mắn
 
-### 7. 励志逆袭
-- **一句话描述：** 从底层一步步走向巅峰
-- **核心受众：** 男女通吃，20-35岁
-- **典型爽点：** 绝地翻盘、实力碾压、贵人相助、小人落败
-- **常见设定：** 职场、商业竞争、技能比赛
-- **关键要素：** 逆袭路径要合理，每一步进阶要有代价和成长
+### 7. Nghịch tập truyền cảm hứng
+- **Mô tả một câu:** Từ tầng đáy từng bước vươn tới đỉnh cao
+- **Đối tượng khán giả cốt lõi:** Cả nam lẫn nữ đều mê, 20-35 tuổi
+- **Điểm sướng tiêu biểu:** Lật kèo trong tuyệt cảnh, áp đảo bằng thực lực, được quý nhân giúp đỡ, kẻ tiểu nhân thất bại
+- **Bối cảnh thường gặp:** Công sở, cạnh tranh thương mại, thi đấu kỹ năng
+- **Yếu tố then chốt:** Lộ trình nghịch tập phải hợp lý, mỗi bước tiến đều phải có cái giá và sự trưởng thành
 
-### 8. 家庭伦理
-- **一句话描述：** 家长里短中的人性博弈与亲情考验
-- **核心受众：** 女频，30-50岁（下沉市场核心受众）
-- **典型爽点：** 恶婆婆被治、白眼狼现形、善人得好报、家产争夺真相大白
-- **常见设定：** 家庭聚餐、婆媳同住、遗产分配、老家
-- **关键要素：** 矛盾要接地气，观众能代入，善恶分明
+### 8. Luân lý gia đình
+- **Mô tả một câu:** Cuộc đấu nhân tính và thử thách tình thân giữa những chuyện vặt trong nhà
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, 30-50 tuổi (đối tượng khán giả cốt lõi của thị trường bình dân)
+- **Điểm sướng tiêu biểu:** Mẹ chồng ác bị trị, kẻ vô ơn lộ mặt, người tốt được báo đáp, tranh đoạt gia sản sự thật phơi bày
+- **Bối cảnh thường gặp:** Bữa cơm gia đình, mẹ chồng nàng dâu sống chung, phân chia di sản, quê nhà
+- **Yếu tố then chốt:** Mâu thuẫn phải gần gũi đời thường, khán giả nhập tâm được, thiện ác rõ ràng
 
-### 9. 萌宝
-- **一句话描述：** 天才萌娃牵线搭桥促成姻缘
-- **核心受众：** 女频，25-40岁已婚女性
-- **典型爽点：** 萌娃金句打脸、童言无忌揭真相、父子/母子温馨、萌娃助攻恋爱
-- **常见设定：** 幼儿园、游乐场、意外相认
-- **关键要素：** 萌宝必须聪明伶俐且有记忆点（口头禅/特殊技能），亲子线和爱情线并行
+### 9. Bé cưng
+- **Mô tả một câu:** Nhóc tì thần đồng làm mai mối se duyên
+- **Đối tượng khán giả cốt lõi:** Hướng nữ, phụ nữ đã kết hôn 25-40 tuổi
+- **Điểm sướng tiêu biểu:** Bé cưng nói câu vàng tát mặt, trẻ con nói thật lộ chân tướng, cha con/mẹ con ấm áp, bé cưng "trợ công" chuyện yêu đương
+- **Bối cảnh thường gặp:** Nhà trẻ, khu vui chơi, nhận nhau bất ngờ
+- **Yếu tố then chốt:** Bé cưng bắt buộc thông minh lanh lợi và có điểm ghi nhớ (câu cửa miệng/kỹ năng đặc biệt), tuyến cha-con và tuyến tình cảm chạy song song
 
-### 10. 悬疑探案
-- **一句话描述：** 层层迷雾中追查真相
-- **核心受众：** 男女通吃，22-40岁
-- **典型爽点：** 反转揭秘、真凶现形、推理碾压、善恶终有报
-- **常见设定：** 案发现场、审讯室、暗线调查
-- **关键要素：** 每集必须有新线索或新嫌疑人，节奏快不拖沓
+### 10. Trinh thám huyền nghi
+- **Mô tả một câu:** Truy tìm sự thật giữa lớp lớp màn sương
+- **Đối tượng khán giả cốt lõi:** Cả nam lẫn nữ đều mê, 22-40 tuổi
+- **Điểm sướng tiêu biểu:** Cú lật hé lộ bí mật, hung thủ thật lộ diện, áp đảo bằng suy luận, thiện ác cuối cùng đều có báo
+- **Bối cảnh thường gặp:** Hiện trường vụ án, phòng thẩm vấn, điều tra tuyến ngầm
+- **Yếu tố then chốt:** Mỗi tập bắt buộc có manh mối mới hoặc nghi phạm mới, nhịp nhanh không lê thê
 
-### 11. 软科幻
-- **一句话描述：** 轻度科幻设定下的情感或冒险故事
-- **核心受众：** 男频为主，20-35岁
-- **典型爽点：** 超能力碾压、科技逆袭、未来预知、系统升级
-- **常见设定：** 系统面板、异能觉醒、时间循环
-- **关键要素：** 科幻只是外壳，核心还是人物情感和冲突
+### 11. Khoa học viễn tưởng nhẹ
+- **Mô tả một câu:** Chuyện tình cảm hoặc phiêu lưu dưới bối cảnh khoa học viễn tưởng nhẹ
+- **Đối tượng khán giả cốt lõi:** Chủ yếu hướng nam, 20-35 tuổi
+- **Điểm sướng tiêu biểu:** Áp đảo bằng siêu năng lực, nghịch tập nhờ công nghệ, tiên tri tương lai, nâng cấp hệ thống
+- **Bối cảnh thường gặp:** Bảng hệ thống, thức tỉnh dị năng, vòng lặp thời gian
+- **Yếu tố then chốt:** Khoa học viễn tưởng chỉ là lớp vỏ, cốt lõi vẫn là tình cảm và xung đột của nhân vật
 
-### 12. 末日重生
-- **一句话描述：** 末世降临，带着前世经验求生逆袭
-- **核心受众：** 男频，20-35岁
-- **典型爽点：** 资源囤积碾压、先知先觉、危机化解、团队组建
-- **常见设定：** 丧尸、自然灾害、资源争夺
-- **关键要素：** 生存压力持续在线，阶段性的安全感→新危机循环
+### 12. Tận thế trọng sinh
+- **Mô tả một câu:** Tận thế ập đến, mang kinh nghiệm kiếp trước để sinh tồn và nghịch tập
+- **Đối tượng khán giả cốt lõi:** Hướng nam, 20-35 tuổi
+- **Điểm sướng tiêu biểu:** Áp đảo nhờ tích trữ tài nguyên, biết trước mọi việc, hoá giải nguy cơ, lập đội nhóm
+- **Bối cảnh thường gặp:** Thây ma, thiên tai, tranh đoạt tài nguyên
+- **Yếu tố then chốt:** Áp lực sinh tồn luôn duy trì, vòng lặp cảm giác an toàn theo từng giai đoạn → nguy cơ mới
 
-### 13. 喜剧
-- **一句话描述：** 笑点密集的轻松故事
-- **核心受众：** 全年龄
-- **典型爽点：** 反差笑料、误会喜剧、吐槽金句、荒诞反转
-- **常见设定：** 各种日常场景
-- **关键要素：** 每分钟至少一个笑点，节奏轻快不说教
+### 13. Hài kịch
+- **Mô tả một câu:** Chuyện nhẹ nhàng với điểm cười dày đặc
+- **Đối tượng khán giả cốt lõi:** Mọi lứa tuổi
+- **Điểm sướng tiêu biểu:** Trò cười tương phản, hài kịch hiểu lầm, câu vàng "cà khịa", cú lật phi lý
+- **Bối cảnh thường gặp:** Đủ loại bối cảnh đời thường
+- **Yếu tố then chốt:** Mỗi phút ít nhất một điểm cười, nhịp nhẹ nhàng không lên lớp
 
 ---
 
-## 题材叠加规则
+## Quy tắc xếp chồng thể loại
 
-短剧的差异化竞争力来自题材叠加。规则：
+Sức cạnh tranh khác biệt của phim ngắn đến từ việc xếp chồng thể loại. Quy tắc:
 
-1. **主题材 + 副题材**：主题材定基调，副题材加特色
-2. **叠加上限：** 最多叠加 3 种题材，超过会导致剧情散乱
-3. **避免冲突组合：** 喜剧+暗黑悬疑、甜宠+末日（除非刻意反差）
+1. **Thể loại chính + thể loại phụ:** Thể loại chính định tông chủ đạo, thể loại phụ thêm nét đặc sắc
+2. **Giới hạn xếp chồng:** Xếp chồng tối đa 3 thể loại, vượt quá sẽ khiến cốt truyện rời rạc
+3. **Tránh tổ hợp xung khắc:** Hài kịch + trinh thám hắc ám, Ngọt sủng + tận thế (trừ khi cố ý tạo tương phản)
 
-**经典叠加公式：**
+**Công thức xếp chồng kinh điển:**
 
-| 组合 | 效果 | 示例 |
+| Tổ hợp | Hiệu quả | Ví dụ |
 |------|------|------|
-| 战神 + 萌宝 | 硬汉带娃反差萌 | 《战神奶爸归来》 |
-| 霸总 + 重生 | 带记忆的商战碾压 | 《重生后我成了霸总的白月光》 |
-| 甜宠 + 穿越 | 古今融合高糖 | 《穿越后被太子殿下宠上天》 |
-| 家庭伦理 + 逆袭 | 底层翻身打脸全家 | 《被赶出家门后我成了首富》 |
-| 霸总 + 萌宝 | 豪门认子修罗场 | 《总裁爹地超凶的》 |
-| 悬疑 + 重生 | 带记忆查凶手 | 《重生后我知道凶手是谁》 |
+| Chiến thần + Bé cưng | Đàn ông rắn rỏi chăm con tạo nét đáng yêu tương phản | 《Chiến Thần Bỉm Sữa Trở Về》 |
+| Tổng tài + Trọng sinh | Áp đảo thương chiến nhờ mang ký ức | 《Trọng Sinh Thành Bạch Nguyệt Quang Của Tổng Tài》 |
+| Ngọt sủng + Xuyên không | Cổ kim hoà quyện, ngọt lịm | 《Xuyên Không Được Thái Tử Điện Hạ Sủng Lên Mây》 |
+| Luân lý gia đình + Nghịch tập | Tầng đáy lật mình tát mặt cả nhà | 《Bị Đuổi Khỏi Nhà Rồi Tôi Thành Thủ Phú》 |
+| Tổng tài + Bé cưng | Nhà hào môn nhận con, tu la trường | 《Tổng Tài Ba Ơi Siêu Dữ》 |
+| Trinh thám + Trọng sinh | Mang ký ức truy tìm hung thủ | 《Trọng Sinh Rồi Tôi Biết Ai Là Hung Thủ》 |
 
 ---
 
-## 出海题材指南
+## Cẩm nang thể loại vươn ra nước ngoài
 
-### 文化映射表
+### Bảng ánh xạ văn hoá
 
-| 国内题材 | 欧美对应 | 东南亚对应 | 中东对应 |
+| Thể loại kiểu Trung | Tương ứng Âu-Mỹ | Tương ứng Đông Nam Á | Tương ứng Trung Đông |
 |----------|----------|------------|----------|
-| 霸道总裁 | Billionaire/CEO | 财阀继承人 | 石油王子/王储 |
-| 战神归来 | Special Forces/Ex-Military | 退役军人 | 部落勇士归来 |
-| 重生穿越 | Second Chance/Time Loop | 转世重生 | 命运轮回 |
-| 古装宫廷 | Royal Family/Nobility | 王室剧 | 王宫后宫 |
-| 甜宠 | Sweet Romance | 浪漫爱情 | 纯爱故事 |
-| 家庭伦理 | Family Drama | 家族恩怨 | 大家庭矛盾 |
-| 萌宝 | Secret Baby/Hidden Heir | 私生子/隐藏身世 | 血脉传承 |
-| 修仙 | Supernatural/Werewolf/Vampire | 灵异/降头 | 精灵/巫术 |
+| Tổng tài bá đạo | Billionaire/CEO | Người thừa kế tài phiệt | Hoàng tử dầu mỏ/Thái tử |
+| Chiến thần trở về | Special Forces/Ex-Military | Quân nhân giải ngũ | Dũng sĩ bộ lạc trở về |
+| Trọng sinh xuyên không | Second Chance/Time Loop | Chuyển thế trọng sinh | Vòng luân hồi vận mệnh |
+| Cổ trang cung đình | Royal Family/Nobility | Phim hoàng thất | Vương cung hậu cung |
+| Ngọt sủng | Sweet Romance | Tình yêu lãng mạn | Chuyện tình thuần khiết |
+| Luân lý gia đình | Family Drama | Ân oán gia tộc | Mâu thuẫn đại gia đình |
+| Bé cưng | Secret Baby/Hidden Heir | Con ngoài giá thú/Thân thế ẩn giấu | Truyền thừa huyết mạch |
+| Tu tiên | Supernatural/Werewolf/Vampire | Linh dị/Bùa ngải | Tinh linh/Ma thuật |
 
-### 欧美已验证爆款元素（ReelShort / DramaBox 数据）
+### Yếu tố bom tấn đã được kiểm chứng tại Âu-Mỹ (dữ liệu ReelShort / DramaBox)
 
-**S 级（最高转化率）：**
-- **Billionaire Romance** — 亿万富翁浪漫，是欧美短剧第一大赛道
-- **Werewolf/Alpha** — 狼人/Alpha设定，独占欧美短剧独特品类
-- **Flash Marriage** — 闪婚设定（契约婚姻、醉酒结婚、假结婚变真）
-- **Secret Baby** — 秘密孩子（多年后相认、DNA揭秘、隐藏继承人）
+**Hạng S (tỷ lệ chuyển đổi cao nhất):**
+- **Billionaire Romance** — Chuyện tình tỷ phú, là đường đua lớn nhất của phim ngắn Âu-Mỹ
+- **Werewolf/Alpha** — Thiết lập người sói/Alpha, chiếm lĩnh dòng độc đáo riêng của phim ngắn Âu-Mỹ
+- **Flash Marriage** — Thiết lập kết hôn chớp nhoáng (hôn nhân hợp đồng, cưới trong lúc say, giả kết hôn thành thật)
+- **Secret Baby** — Đứa con bí mật (nhiều năm sau nhận nhau, DNA hé lộ, người thừa kế ẩn giấu)
 
-**A 级（高转化率）：**
-- **Revenge/Payback** — 复仇线（被背叛后华丽归来）
-- **Hidden Identity** — 隐藏身份（女主/男主真实身份超越对方想象）
-- **Rejected Mate** — 被拒绝的伴侣（狼人题材变体，被拒后逆袭）
-- **Mafia/Dark Romance** — 黑帮/暗黑浪漫（危险男主+被保护女主）
+**Hạng A (tỷ lệ chuyển đổi cao):**
+- **Revenge/Payback** — Tuyến báo thù (bị phản bội rồi trở về rực rỡ)
+- **Hidden Identity** — Thân phận ẩn giấu (thân phận thật của nữ chính/nam chính vượt xa tưởng tượng của đối phương)
+- **Rejected Mate** — Người bạn đời bị chối bỏ (biến thể của thể loại người sói, bị chối bỏ rồi nghịch tập)
+- **Mafia/Dark Romance** — Xã hội đen/lãng mạn hắc ám (nam chính nguy hiểm + nữ chính được che chở)
 
-**B 级（稳定流量）：**
-- **Royal Romance** — 王室浪漫
-- **Fake Dating** — 假交往变真爱
-- **Enemies to Lovers** — 仇人变爱人
-- **Second Chance** — 第二次机会（重逢旧爱）
+**Hạng B (lưu lượng ổn định):**
+- **Royal Romance** — Chuyện tình hoàng gia
+- **Fake Dating** — Giả hẹn hò thành yêu thật
+- **Enemies to Lovers** — Kẻ thù hoá người yêu
+- **Second Chance** — Cơ hội thứ hai (tái ngộ người yêu cũ)
 
-### 欧美文化元素速查
+### Tra nhanh yếu tố văn hoá Âu-Mỹ
 
-**社交场景本地化：**
-- 慈善晚宴（Charity Gala）替代中式宴会
-- 法庭场景（Court Scene）替代宗族议事
-- 圣诞聚会（Christmas Gathering）替代春节聚餐
-- 毕业舞会（Prom/Graduation）替代中式校园活动
+**Bản địa hoá bối cảnh xã giao:**
+- Tiệc từ thiện (Charity Gala) thay cho tiệc chiêu đãi kiểu Trung
+- Cảnh toà án (Court Scene) thay cho họp bàn dòng tộc
+- Tiệc Giáng sinh (Christmas Gathering) thay cho bữa cơm Tết
+- Dạ hội tốt nghiệp (Prom/Graduation) thay cho hoạt động học đường kiểu Trung
 
-**文化符号本地化：**
-- 黑卡（Black Card）替代金卡/VIP
-- 家族信托（Family Trust）替代家族企业
-- 律师函（Lawyer's Letter）替代派人警告
-- 私人飞机/游艇替代豪车车队
+**Bản địa hoá biểu tượng văn hoá:**
+- Thẻ đen (Black Card) thay cho thẻ vàng/VIP
+- Quỹ tín thác gia tộc (Family Trust) thay cho doanh nghiệp gia tộc
+- Thư luật sư (Lawyer's Letter) thay cho việc cử người cảnh cáo
+- Máy bay riêng/du thuyền thay cho đoàn xe sang
 
-**情感表达差异：**
-- 欧美观众接受更直接的情感冲突（当面对峙 > 背后算计）
-- 肢体接触和亲密场景比国内尺度更大
-- 独立和个人价值观优先于家庭服从
-- 心理治疗/therapy是正常情节元素
+**Khác biệt trong biểu đạt cảm xúc:**
+- Khán giả Âu-Mỹ chấp nhận xung đột cảm xúc trực diện hơn (đối đầu trực tiếp > toan tính sau lưng)
+- Tiếp xúc cơ thể và cảnh thân mật có mức độ táo bạo hơn so với phim kiểu Trung
+- Giá trị độc lập và cá nhân được ưu tiên hơn sự phục tùng gia đình
+- Trị liệu tâm lý/therapy là yếu tố tình tiết bình thường
 
-### 中式叙事陷阱（出海必须避免）
+### Bẫy tự sự kiểu Trung (bắt buộc tránh khi vươn ra nước ngoài)
 
-| 中式套路 | 问题 | 替代方案 |
+| Mô-típ kiểu Trung | Vấn đề | Phương án thay thế |
 |----------|------|----------|
-| "你不孝" 作为核心压力 | 欧美观众不理解孝道绑架 | 改为经济控制或情感操纵 |
-| 跪地道歉 | 被视为屈辱/不可理解 | 改为语言道歉或行为补偿 |
-| 重男轻女作为核心冲突 | 老套且欧美不共鸣 | 改为继承权争夺或能力证明 |
-| 长辈包办婚姻 | 不符合个人主义价值观 | 改为家族利益联姻但主角反抗 |
-| "为了家族忍辱负重" | 欧美观众倾向主动反击 | 缩短忍耐期，快速进入反击阶段 |
-| 闺蜜/兄弟无底线背叛 | 需要合理动机 | 增加背叛的具体利益驱动 |
-| 扇耳光解决冲突 | 暴力尺度问题 | 改为语言打脸或资源碾压 |
-| 苦情戏哭诉 | 拖节奏且不共鸣 | 压缩苦情篇幅，快速进入反击 |
+| "Ngươi bất hiếu" làm áp lực cốt lõi | Khán giả Âu-Mỹ không hiểu kiểu ràng buộc bằng đạo hiếu | Đổi thành kiểm soát kinh tế hoặc thao túng cảm xúc |
+| Quỳ gối xin lỗi | Bị xem là nhục nhã/khó hiểu | Đổi thành xin lỗi bằng lời hoặc bù đắp bằng hành động |
+| Trọng nam khinh nữ làm xung đột cốt lõi | Sáo mòn và không tạo đồng cảm ở Âu-Mỹ | Đổi thành tranh quyền thừa kế hoặc chứng minh năng lực |
+| Bề trên sắp đặt hôn nhân | Không phù hợp với giá trị chủ nghĩa cá nhân | Đổi thành hôn nhân vì lợi ích gia tộc nhưng nhân vật chính phản kháng |
+| "Vì gia tộc mà nhẫn nhục chịu đựng" | Khán giả Âu-Mỹ thiên về chủ động phản công | Rút ngắn giai đoạn nhẫn nhịn, nhanh chóng bước vào giai đoạn phản công |
+| Bạn thân/anh em phản bội không giới hạn | Cần có động cơ hợp lý | Bổ sung động lực lợi ích cụ thể cho sự phản bội |
+| Tát tai để giải quyết xung đột | Vấn đề mức độ bạo lực | Đổi thành tát mặt bằng lời hoặc áp đảo bằng tài nguyên |
+| Cảnh bi luỵ khóc lóc kể lể | Kéo lê nhịp và không tạo đồng cảm | Nén phần bi luỵ, nhanh chóng bước vào phản công |
 
-### 英文台词写作要点
+### Điểm mấu chốt khi viết lời thoại tiếng Anh
 
-1. **避免中式英语：** 不要逐字翻译中文对话结构
-2. **使用缩写：** "I'm", "don't", "can't"（非"I am", "do not"）
-3. **俚语适量：** 加入当代美式口语增加真实感
-4. **语气词自然化：** "Well...", "Look,", "I mean...", "Honestly?"
-5. **对话节奏：** 英文对话更短更快，少用长篇独白
-6. **文化梗：** 可适当加入流行文化引用（影视/音乐/社交媒体）
-7. **禁止生硬翻译：** "give face" → "show respect"; "eat vinegar" → "get jealous"
+1. **Tránh tiếng Anh kiểu Trung:** Đừng dịch từng chữ cấu trúc đối thoại tiếng Trung
+2. **Dùng dạng viết tắt:** "I'm", "don't", "can't" (không phải "I am", "do not")
+3. **Tiếng lóng vừa phải:** Thêm khẩu ngữ Mỹ đương đại để tăng độ chân thực
+4. **Từ ngữ khí tự nhiên hoá:** "Well...", "Look,", "I mean...", "Honestly?"
+5. **Nhịp đối thoại:** Đối thoại tiếng Anh ngắn hơn nhanh hơn, ít dùng độc thoại dài
+6. **Chất liệu văn hoá (meme):** Có thể thêm vừa phải các trích dẫn văn hoá đại chúng (phim ảnh/âm nhạc/mạng xã hội)
+7. **Cấm dịch cứng nhắc:** "give face" → "show respect"; "eat vinegar" → "get jealous"

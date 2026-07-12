@@ -1,4 +1,4 @@
-# 创作过程中生成的工作文件
+# Tệp làm việc sinh ra trong quá trình sáng tác
 .drama-state.json
 creative-plan.md
 characters.md
@@ -8,7 +8,7 @@ reviews/
 compliance-report.md
 export/
 
-# 系统文件
+# Tệp hệ thống
 .DS_Store
 Thumbs.db
 *.swp
