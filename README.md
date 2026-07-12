@@ -83,6 +83,7 @@ Một quy trình sáng tác phim ngắn điển hình:
 /review all      → Kiểm tra chất lượng toàn bộ tập
 /compliance          → Kiểm duyệt tuân thủ
 /export          → Xuất kịch bản hoàn chỉnh
+/novelize all    → Chuyển kịch bản sang truyện chữ (tùy chọn)
 ```
 
 ### Chế độ nước ngoài
@@ -277,6 +278,35 @@ Tích hợp toàn bộ nội dung sáng tác thành kịch bản hoàn chỉnh �
 
 ---
 
+### `/novelize {N}` — Chuyển thành truyện chữ
+
+Chuyển kịch bản phân tập đã viết thành truyện chữ (văn xuôi) theo văn phong truyện mạng — để đăng nền tảng đọc truyện hoặc làm nguyên liệu audiobook.
+
+**Điều kiện tiên quyết:** Tập tương ứng đã được viết
+
+**Tệp đầu ra:** `novel/ch{NNN}.md`
+
+**Định dạng tham số:**
+
+```
+/novelize 1          → Chuyển Tập 1
+/novelize 3-5        → Chuyển hàng loạt Tập 3-5
+/novelize all        → Chuyển toàn bộ tập đã viết
+/novelize next       → Chuyển chương tiếp theo chưa có bản truyện
+```
+
+**Đặc điểm chuyển thể:**
+
+- Ngôi thứ ba bám sát góc nhìn nhân vật chính, bổ sung nội tâm hợp lý
+- Bỏ toàn bộ ký hiệu kịch bản (`△` cỡ cảnh, `♪` nhạc, tiêu đề cảnh, nhãn tên, meta, hook)
+- Thoại chuyển sang ngoặc kép kèm lời dẫn/động tác; chuyển cảnh bằng `* * *`
+- Giữ tên riêng Hán-Việt & bối cảnh Trung Quốc; trung thành cốt truyện, không bịa tình tiết mới
+- Độ dài tự nhiên ~2.500–3.200 chữ/chương (≈ 1 chương truyện mạng cỡ vừa)
+
+**Ước tính:** mỗi tập kịch bản ≈ 1 chương ~3.000 chữ ≈ ~18–20 phút audiobook (`phút ≈ số chữ ÷ 160`).
+
+---
+
 ### `/overseas` — Chế độ nước ngoài
 
 Chuyển sáng tác sang tiếng Anh + định dạng chuẩn Hollywood.
@@ -331,6 +361,10 @@ your-project/
 ├── episodes/                 # Thư mục kịch bản phân tập
 │   ├── ep001.md
 │   ├── ep002.md
+│   └── ...
+├── novel/                    # Bản truyện chữ (nếu chạy /novelize)
+│   ├── ch001.md
+│   ├── ch002.md
 │   └── ...
 ├── reviews/                  # Thư mục báo cáo kiểm tra
 │   ├── ep001-review.md
@@ -452,7 +486,7 @@ Tổng điểm: 42/50 ⭐⭐⭐⭐ Tốt
 
 ```
 short-drama/
-├── SKILL.md              # Tệp đầu vào của kỹ năng (528 dòng)
+├── SKILL.md              # Tệp đầu vào của kỹ năng (572 dòng)
 └── references/           # Kho tri thức tham khảo (8 tệp)
     ├── compliance-checklist.md
     ├── genre-guide.md
@@ -464,7 +498,7 @@ short-drama/
     └── villain-design.md
 ```
 
-- **Tổng cộng:** 9 tệp, 2654 dòng, khoảng 93KB
+- **Tổng cộng:** 9 tệp, 2698 dòng, khoảng 150KB
 - **Không phụ thuộc:** Tệp quy tắc Markdown thuần túy, không cần cài đặt gói bổ sung
 - **Tải theo nhu cầu:** Tài liệu tham khảo được tải động theo điều kiện kích hoạt của lệnh, không nạp toàn bộ vào ngữ cảnh
 
@@ -481,6 +515,7 @@ short-drama/
 | `/compliance` | compliance-checklist.md |
 | `/overseas` | — |
 | `/export` | — |
+| `/novelize {N}` | — |
 
 ### Tính tương thích
 

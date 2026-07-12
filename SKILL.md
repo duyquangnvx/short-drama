@@ -23,6 +23,10 @@ Tất cả sản phẩm sáng tác được lưu trong thư mục dự án hiệ
 │   ├── ep001.md
 │   ├── ep002.md
 │   └── ...
+├── novel/                    # Bản truyện chữ (nếu chạy /novelize)
+│   ├── ch001.md
+│   ├── ch002.md
+│   └── ...
 ├── compliance-report.md      # Báo cáo kiểm duyệt (nếu được tạo)
 └── export/                   # Thư mục xuất bản
     └── {tên phim}-kịch bản đầy đủ.md
@@ -35,7 +39,7 @@ Mỗi khi bắt đầu cuộc trò chuyện, kiểm tra xem trong thư mục d�
 ```
 Tệp trạng thái: .drama-state.json
 {
-  "currentStep": "start|plan|characters|outline|episode|review|export",
+  "currentStep": "start|plan|characters|outline|episode|review|novelize|export",
   "genre": [],
   "audience": "",
   "tone": "",
@@ -447,6 +451,46 @@ CLOSE-UP - {key detail}
 
 💡 Gợi ý: Có thể dùng https://markdowntoword.io/zh để chuyển .md sang định dạng .docx nộp kiểm duyệt
 ```
+
+---
+
+### /novelize {N}
+
+**Chức năng:** Chuyển kịch bản phân tập đã viết thành truyện chữ (văn xuôi) theo văn phong truyện mạng — để đăng nền tảng đọc truyện hoặc làm nguyên liệu cho audiobook.
+
+**Điều kiện tiên quyết:** Tập tương ứng đã được viết (`episodes/epNNN.md` tồn tại)
+
+**Hỗ trợ định dạng:**
+- `/novelize 1` — chuyển tập 1
+- `/novelize 5-8` — chuyển hàng loạt tập 5 đến 8
+- `/novelize all` — chuyển toàn bộ tập đã viết
+- `/novelize next` — chuyển chương tiếp theo chưa có bản truyện
+
+**Quy tắc chuyển thể:**
+
+1. **Ngôi kể & góc nhìn:** ngôi thứ ba, bám sát góc nhìn nhân vật chính; được phép thêm nội tâm/cảm nhận hợp lý (suy nghĩ, hồi ức, cảm giác cơ thể) để tăng chiều sâu.
+2. **Giữ bối cảnh:** tên riêng dùng âm Hán-Việt, bối cảnh Trung Quốc (theo mục "Bối cảnh & ngôn ngữ mặc định").
+3. **Bỏ toàn bộ ký hiệu kịch bản:** `△` và nhãn cỡ cảnh; `♪` gợi ý nhạc; tiêu đề `## Phân cảnh`; các dòng `**Cảnh:**`, `**Nhân vật xuất hiện:**`; khối meta blockquote đầu tập; nhãn `🎣 Hook`, `📺 Giới thiệu tập sau`.
+4. **Mô tả `△` → văn tả cảnh/hành động** liền mạch, giữ trọn chi tiết, mở rộng cảm giác/không khí vừa đủ.
+5. **Thoại → ngoặc kép "…"** lồng lời dẫn + động tác/biểu cảm; không để nhãn tên trần trụi kiểu kịch bản.
+6. **Chuyển cảnh:** ưu tiên mạch liền bằng câu chuyển tiếp; đổi cảnh dứt khoát dùng dấu ngăn `* * *`.
+7. **Kết chương:** giữ đúng nút thắt/hook của tập, viết thành văn xuôi, dừng ở khoảnh khắc khiến người đọc muốn đọc tiếp — KHÔNG viết nhãn "Hook".
+8. **Trung thành cốt truyện:** chỉ khai triển nội dung đã có + nội tâm hợp lý, KHÔNG bịa tình tiết mới.
+9. **Độ dài:** tự nhiên ~2.500–3.200 chữ/chương. Nếu người dùng muốn gọn hơn, ưu tiên cắt bớt độc thoại nội tâm.
+
+**Định dạng chương:**
+
+```markdown
+# Chương {N}: {tên tập}
+
+{truyện văn xuôi thuần, không còn ký hiệu kịch bản}
+```
+
+**Đầu ra:** lưu thành `novel/ch{NNN}.md` (bù số 0 thành 3 chữ số)
+
+**Sau khi viết:** báo số chữ của chương và ước tính thời lượng audiobook (`phút ≈ số chữ ÷ 160`).
+
+**Gợi ý kết thúc:** `✅ Đã tạo bản truyện chương {N}! (~{X} chữ ≈ {Y} phút audio) Nhập /novelize {N+1} để tiếp tục.`
 
 ---
 
