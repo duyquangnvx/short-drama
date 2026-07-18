@@ -90,18 +90,37 @@ ${ctx.previousChapter.content}`
 Viết TOÀN VĂN chương ${n} (${phase.name}) bằng văn xuôi thuần, ${THRESHOLDS.chapterWordCount.min}-${THRESHOLDS.chapterWordCount.max} chữ. Kết chương dừng đúng hook của beat sheet. Chỉ trả về văn truyện, không tiêu đề, không lời bình.`
         )
 
+        deps.onEvent?.({
+          type: 'generation:call',
+          step: 'writeChapter',
+          name: 'chapter_prose',
+          attempt,
+          system: SYSTEM_ROLE,
+          prompt
+        })
         const stream = streamText({ model, system: SYSTEM_ROLE, prompt })
         for await (const delta of stream.textStream) {
           deps.onEvent?.({ type: 'generation:delta', step: 'writeChapter', attempt, text: delta })
         }
         const content = await stream.text
-        const proseUsage = await stream.usage
+        const proseUsage = addUsage(emptyUsage, await stream.usage)
+        deps.onEvent?.({
+          type: 'generation:result',
+          step: 'writeChapter',
+          name: 'chapter_prose',
+          attempt,
+          text: content,
+          usage: proseUsage
+        })
 
         const meta = await generateArtifact({
           model,
           schema: chapterMetaSchema,
           name: 'chapter_meta',
-          prompt: `Đọc chương truyện sau và trả về tiêu đề + tóm tắt theo schema. Tiêu đề bám mục lục: "${ctx.targetRow.title}".\n\n${content}`
+          prompt: `Đọc chương truyện sau và trả về tiêu đề + tóm tắt theo schema. Tiêu đề bám mục lục: "${ctx.targetRow.title}".\n\n${content}`,
+          step: 'writeChapter',
+          attempt,
+          onEvent: deps.onEvent
         })
 
         const chapter: Chapter = {
@@ -114,7 +133,7 @@ Viết TOÀN VĂN chương ${n} (${phase.name}) bằng văn xuôi thuần, ${THR
         }
         return {
           value: chapter,
-          usage: mergeUsage(addUsage(emptyUsage, proseUsage), meta.usage)
+          usage: mergeUsage(proseUsage, meta.usage)
         }
       }
     })

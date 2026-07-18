@@ -30,7 +30,7 @@ export async function runPlan(deps: StepDeps, input: StepInput): Promise<StepRes
       step: 'plan',
       onEvent: deps.onEvent,
       validate: (plan) => validatePlan(plan, config.totalChapters),
-      generate: async (_attempt, priorIssues) => {
+      generate: async (attempt, priorIssues) => {
         const prompt = joinSections(
           configBrief(config),
           GENRE_STACKING_GUIDE,
@@ -48,7 +48,15 @@ ${SATISFACTION_GUIDE}`,
 Tạo khung xương câu chuyện hoàn chỉnh cho truyện ${config.totalChapters} chương theo đúng schema. Ba hồi phải phủ liên tục chương 1..${config.totalChapters} (hồi 1 thiết kế mở màn theo quy tắc chương 1 ở trên). Quy hoạch ${paywallCount.min}-${paywallCount.max} điểm chốt trả phí theo vị trí vàng ở trên, mỗi điểm ghi rõ chiêu thức chốt (type) trong 5 chiêu thức.`
         )
 
-        return generateArtifact({ model, schema: creativePlanSchema, name: 'creative_plan', prompt })
+        return generateArtifact({
+          model,
+          schema: creativePlanSchema,
+          name: 'creative_plan',
+          prompt,
+          step: 'plan',
+          attempt,
+          onEvent: deps.onEvent
+        })
       }
     })
 

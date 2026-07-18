@@ -45,6 +45,19 @@ describe('plan step', () => {
     expect(result.usage.totalTokens).toBe(15)
     expect(events[0]).toEqual({ type: 'step:start', step: 'plan' })
     expect(events.at(-1)).toEqual({ type: 'step:finish', step: 'plan', usage: result.usage })
+
+    const call = events.find((e) => e.type === 'generation:call')
+    expect(call).toMatchObject({ step: 'plan', name: 'creative_plan', attempt: 1 })
+    if (call?.type === 'generation:call') {
+      expect(call.prompt).toContain('## Nhiệm vụ')
+      expect(call.system).toContain('tác giả truyện mạng')
+    }
+    const generation = events.find((e) => e.type === 'generation:result')
+    expect(generation).toMatchObject({ step: 'plan', name: 'creative_plan', attempt: 1 })
+    if (generation?.type === 'generation:result') {
+      expect(JSON.parse(generation.text)).toEqual(makePlan())
+      expect(generation.usage.calls).toBe(1)
+    }
   })
 
   test('ngôn ngữ không hỗ trợ ném UNSUPPORTED_LANGUAGE trước khi gọi model', async () => {
@@ -175,6 +188,18 @@ describe('writeChapter step', () => {
     const deltas = events.filter((e) => e.type === 'generation:delta')
     expect(deltas.length).toBeGreaterThan(0)
     expect(deltas[0]).toMatchObject({ step: 'writeChapter', attempt: 1 })
+
+    const calls = events.filter(
+      (e): e is Extract<StorywrightEvent, { type: 'generation:call' }> =>
+        e.type === 'generation:call'
+    )
+    expect(calls.map((e) => e.name)).toEqual(['chapter_prose', 'chapter_meta'])
+    const results = events.filter(
+      (e): e is Extract<StorywrightEvent, { type: 'generation:result' }> =>
+        e.type === 'generation:result'
+    )
+    expect(results.map((e) => e.name)).toEqual(['chapter_prose', 'chapter_meta'])
+    expect(results[0]?.text).toBe(`${half} ${half}`)
   })
 
   test('revision thiếu bản nháp cũ ném MISSING_ARTIFACT', async () => {

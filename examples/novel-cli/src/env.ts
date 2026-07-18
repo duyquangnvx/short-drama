@@ -1,5 +1,7 @@
+import { join } from 'node:path'
 import {
   createProxyModelProvider,
+  createWireLogMiddleware,
   type LanguageModel,
   type ProxyConfig
 } from './llm/index.js'
@@ -17,6 +19,7 @@ export function modelFromEnv(): LanguageModel {
     throw new Error(`Thiếu biến môi trường: ${missing.join(', ')}`)
   }
 
-  const config: ProxyConfig = baseURL ? { apiKey, baseURL } : { apiKey }
+  const wireLog = createWireLogMiddleware(join(process.cwd(), 'out', 'trace', 'wire.jsonl'))
+  const config: ProxyConfig = baseURL ? { apiKey, baseURL, wireLog } : { apiKey, wireLog }
   return createProxyModelProvider(config).languageModel(modelId)
 }

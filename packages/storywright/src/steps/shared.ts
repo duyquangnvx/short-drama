@@ -42,14 +42,34 @@ export async function generateArtifact<T>(options: {
   schema: z.ZodType<T>
   name: string
   prompt: string
+  step: StepName
+  attempt: number
+  onEvent?: EventHandler | undefined
 }): Promise<{ value: T; usage: UsageSummary }> {
+  options.onEvent?.({
+    type: 'generation:call',
+    step: options.step,
+    name: options.name,
+    attempt: options.attempt,
+    system: SYSTEM_ROLE,
+    prompt: options.prompt
+  })
   const result = await generateText({
     model: options.model,
     output: Output.object({ schema: options.schema, name: options.name }),
     system: SYSTEM_ROLE,
     prompt: options.prompt
   })
-  return { value: result.output, usage: addUsage(emptyUsage, result.usage) }
+  const usage = addUsage(emptyUsage, result.usage)
+  options.onEvent?.({
+    type: 'generation:result',
+    step: options.step,
+    name: options.name,
+    attempt: options.attempt,
+    text: result.text,
+    usage
+  })
+  return { value: result.output, usage }
 }
 
 export function parseConfig(state: StoryState): StoryConfig {

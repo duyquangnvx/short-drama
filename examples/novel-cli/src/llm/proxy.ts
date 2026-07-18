@@ -1,5 +1,5 @@
 import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
-import { wrapProvider } from "ai";
+import { type LanguageModelMiddleware, wrapProvider } from "ai";
 import { jsonTextMiddleware } from "./json-text-middleware.js";
 import type { ModelProvider } from "./model-provider.js";
 
@@ -12,6 +12,9 @@ const PROVIDER_NAME = "9router";
 export interface ProxyConfig {
 	apiKey: string;
 	baseURL?: string;
+	// Placed innermost (after jsonTextMiddleware) so it observes the actual wire
+	// request, including the JSON instruction the quirk-fix injects.
+	wireLog?: LanguageModelMiddleware;
 }
 
 // The one place a real connection to the proxy is opened, so it lives in composition
@@ -20,6 +23,7 @@ export interface ProxyConfig {
 export function createProxyModelProvider({
 	apiKey,
 	baseURL = DEFAULT_BASE_URL,
+	wireLog,
 }: ProxyConfig): ModelProvider {
 	const provider = createOpenAICompatible({
 		name: PROVIDER_NAME,
@@ -28,6 +32,8 @@ export function createProxyModelProvider({
 	});
 	return wrapProvider({
 		provider,
-		languageModelMiddleware: jsonTextMiddleware,
+		languageModelMiddleware: wireLog
+			? [jsonTextMiddleware, wireLog]
+			: jsonTextMiddleware,
 	});
 }

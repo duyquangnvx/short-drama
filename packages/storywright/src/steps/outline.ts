@@ -45,7 +45,7 @@ export async function runOutline(
       step: 'outline',
       onEvent: deps.onEvent,
       validate: (outline) => validateOutline(outline, total),
-      generate: async (_attempt, priorIssues) => {
+      generate: async (attempt, priorIssues) => {
         const prompt = joinSections(
           configBrief(config),
           planBrief(plan),
@@ -66,7 +66,15 @@ Ràng buộc CỨNG (sẽ bị kiểm bằng máy):
 Mục lục phải thể hiện biến đổi nhịp điệu ba hồi và bám sát điểm chốt trả phí đã quy hoạch trong plan.`
         )
 
-        return generateArtifact({ model, schema: chapterOutlineSchema, name: 'chapter_outline', prompt })
+        return generateArtifact({
+          model,
+          schema: chapterOutlineSchema,
+          name: 'chapter_outline',
+          prompt,
+          step: 'outline',
+          attempt,
+          onEvent: deps.onEvent
+        })
       }
     })
 

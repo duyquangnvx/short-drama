@@ -33,7 +33,7 @@ export async function runCastCharacters(
       step: 'castCharacters',
       onEvent: deps.onEvent,
       validate: (roster) => validateRoster(roster, config.totalChapters),
-      generate: async (_attempt, priorIssues) => {
+      generate: async (attempt, priorIssues) => {
         const prompt = joinSections(
           configBrief(config),
           planBrief(plan),
@@ -47,7 +47,15 @@ ${VILLAIN_GUIDE}`,
 Tạo hệ thống nhân vật hoàn chỉnh theo schema: hồ sơ nhân vật (id slug không dấu, tên âm Hán-Việt), quan hệ, cung nhân vật từ chương 1 đến chương ${config.totalChapters}, mốc tuyến tình cảm (đánh số chương), cài sẵn đủ 4 loại cảnh tương tác then chốt (first-conflict, identity-reveal, romance-shift, final-showdown), và các tầng phản diện phù hợp thể loại. Mọi id trong relationships/arcs/villainTiers phải trỏ tới nhân vật có trong danh sách characters.`
         )
 
-        return generateArtifact({ model, schema: characterRosterSchema, name: 'character_roster', prompt })
+        return generateArtifact({
+          model,
+          schema: characterRosterSchema,
+          name: 'character_roster',
+          prompt,
+          step: 'castCharacters',
+          attempt,
+          onEvent: deps.onEvent
+        })
       }
     })
 

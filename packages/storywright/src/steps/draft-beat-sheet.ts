@@ -40,7 +40,7 @@ export async function runDraftBeatSheet(
       step: 'draftBeatSheet',
       onEvent: deps.onEvent,
       validate: (sheet) => validateBeatSheet(sheet, { expectedChapter: n, knownPlants }),
-      generate: async (_attempt, priorIssues) => {
+      generate: async (attempt, priorIssues) => {
         const prompt = joinSections(
           planBrief(ctx.plan),
           rosterBrief(ctx.roster),
@@ -76,7 +76,15 @@ Quy tắc: mối mới gieo dùng id mới dạng "f-<slug-khong-dau>" đặt tr
 Tạo beat sheet cho chương ${n} theo schema: 3-6 beat dồn tiến từng lớp (id dạng "c${n}-b1", "c${n}-b2"...), phác thoại then chốt nếu cần, hook kết chương đúng loại phù hợp giai đoạn${ctx.targetRow.tag === 'paywall' ? ' — đây là chương 💰, hook phải mạnh nhất, cắt phựt ngay khoảnh khắc then chốt' : ''}, và các điểm sướng chương này nhắm tới. Trường chapter phải bằng ${n}.`
         )
 
-        return generateArtifact({ model, schema: beatSheetSchema, name: 'beat_sheet', prompt })
+        return generateArtifact({
+          model,
+          schema: beatSheetSchema,
+          name: 'beat_sheet',
+          prompt,
+          step: 'draftBeatSheet',
+          attempt,
+          onEvent: deps.onEvent
+        })
       }
     })
 

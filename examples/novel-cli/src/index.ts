@@ -1,9 +1,15 @@
+import { join } from 'node:path'
 import { parseArgs } from 'node:util'
-import { createStorywright, type StoryState } from '@duyquangnvx/storywright'
+import {
+  createStorywright,
+  type StoryState,
+  type StorywrightEvent
+} from '@duyquangnvx/storywright'
 import { configFromDramaState } from './demo-config.js'
 import { modelFromEnv } from './env.js'
 import { renderEvent } from './progress.js'
 import { loadOrInitState, saveChapterMarkdown, saveState } from './storage.js'
+import { createTraceWriter } from './trace.js'
 
 function nextChapterNumber(state: StoryState): number | null {
   for (let n = 1; n <= state.config.totalChapters; n++) {
@@ -28,7 +34,12 @@ async function main(): Promise<void> {
   const model = modelFromEnv()
   const config = await configFromDramaState()
   let state = await loadOrInitState(config)
-  const sw = createStorywright({ model, onEvent: renderEvent })
+  const writeTrace = createTraceWriter(join(process.cwd(), 'out', 'trace'))
+  const onEvent = (event: StorywrightEvent): void => {
+    renderEvent(event)
+    writeTrace(event)
+  }
+  const sw = createStorywright({ model, onEvent })
 
   if (!state.plan) {
     const { artifact } = await sw.plan({ state })
@@ -37,9 +48,10 @@ async function main(): Promise<void> {
   }
 
   if (!state.roster) {
-    const { artifact } = await sw.castCharacters({ state })
+    const { artifact, warnings } = await sw.castCharacters({ state })
     state = { ...state, roster: artifact }
     await saveState(state)
+    for (const w of warnings) console.warn(`⚠ [${w.code}] ${w.message}`)
   }
 
   if (!state.outline) {

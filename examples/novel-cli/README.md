@@ -28,3 +28,10 @@ pnpm -F novel-cli start -- --chapters 3   # viết 3 chương
 ```
 
 Lần chạy đầu sẽ tạo plan, roster, outline trước khi viết chương. Chương bị review chấm `rewrite` được viết lại một lần dựa trên báo cáo review.
+
+## Trace
+
+Mỗi lượt gọi model được ghi lại ở hai tầng trong `out/trace/`:
+
+- `NNN-<step>-<name>-lanK.md` — trace tầng engine: system prompt, prompt lắp ráp của step, output thô và usage của từng lượt gọi (kể cả các lần retry).
+- `wire.jsonl` — trace tầng dây: params và reply đúng như những gì đi qua proxy, sau khi `jsonTextMiddleware` đã chèn JSON instruction (mỗi dòng một call, đọc bằng `jq`).

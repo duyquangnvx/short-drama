@@ -50,7 +50,7 @@ export async function runReviewChapter(
       step: 'reviewChapter',
       onEvent: deps.onEvent,
       validate: () => [],
-      generate: async () => {
+      generate: async (attempt) => {
         const prompt = joinSections(
           `## Chương cần kiểm tra
 ### Chương ${chapter.number}: ${chapter.title}
@@ -76,7 +76,15 @@ Chấm chương theo 4 chiều (1-10 điểm, khắt khe như biên tập viên 
 Liệt kê issues cụ thể (severity "critical" nếu phải sửa, "suggestion" nếu nên sửa) kèm gợi ý sửa.`
         )
 
-        return generateArtifact({ model, schema: reviewGenSchema, name: 'review_report', prompt })
+        return generateArtifact({
+          model,
+          schema: reviewGenSchema,
+          name: 'review_report',
+          prompt,
+          step: 'reviewChapter',
+          attempt,
+          onEvent: deps.onEvent
+        })
       }
     })
 
