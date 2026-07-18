@@ -8,7 +8,7 @@
 
 ## Conventions
 
-- English for code & docs; **Vietnamese** when talking to the user.
+- English for code; **Vietnamese** when talking to the user.
 
 ## Pre-release
 
