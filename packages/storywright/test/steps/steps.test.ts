@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import { simulateReadableStream } from 'ai'
-import { MockLanguageModelV3 } from 'ai/test'
+import { MockLanguageModelV4 } from 'ai/test'
 import { createStorywright } from '../../src/factory.js'
 import { StorywrightError } from '../../src/errors.js'
 import type { StorywrightEvent } from '../../src/events.js'
@@ -14,8 +14,8 @@ function v3Usage(input = 10, output = 5) {
   }
 }
 
-function jsonModel(payload: unknown): MockLanguageModelV3 {
-  return new MockLanguageModelV3({
+function jsonModel(payload: unknown): MockLanguageModelV4 {
+  return new MockLanguageModelV4({
     doGenerate: async () => ({
       content: [{ type: 'text' as const, text: JSON.stringify(payload) }],
       finishReason: { unified: 'stop' as const, raw: undefined },
@@ -133,7 +133,7 @@ describe('writeChapter step', () => {
     state.beatSheets[5] = sheetFx(5, { mentions: 'Tô Niệm' })
 
     const half = 'chữ '.repeat(1400).trim()
-    const model = new MockLanguageModelV3({
+    const model = new MockLanguageModelV4({
       doStream: async () => ({
         stream: simulateReadableStream({
           chunks: [
