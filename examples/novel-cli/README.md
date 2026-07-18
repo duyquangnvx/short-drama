@@ -2,6 +2,8 @@
 
 Demo consumer của `@duyquangnvx/storywright`: chạy trọn pipeline plan → castCharacters → outline → draftBeatSheet → writeChapter → reviewChapter với provider openai-compatible. Phần lưu trữ do consumer tự lo — state ghi ra `out/state.json`, chương ghi ra `out/chapters/chuong-XX.md`; chạy lại sẽ tiếp tục từ chỗ dừng.
 
+StoryConfig được đọc từ `.drama-state.json` ở root repo — cùng đề bài với demo run của skill gốc, để so sánh output của storywright (`out/`) với bản gốc (`creative-plan.md`, `characters.md`, `episode-directory.md`, `novel/`).
+
 ## Chạy
 
 ```bash

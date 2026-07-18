@@ -1,17 +1,9 @@
 import { parseArgs } from 'node:util'
-import { createStorywright, type StoryConfig, type StoryState } from '@duyquangnvx/storywright'
+import { createStorywright, type StoryState } from '@duyquangnvx/storywright'
+import { configFromDramaState } from './demo-config.js'
 import { modelFromEnv } from './env.js'
 import { renderEvent } from './progress.js'
 import { loadOrInitState, saveChapterMarkdown, saveState } from './storage.js'
-
-const DEMO_CONFIG: StoryConfig = {
-  genres: ['ngọt sủng', 'vả mặt'],
-  audience: 'female-oriented',
-  tone: 'ngọt nước, nhịp nhanh, thiên vả mặt sảng khoái',
-  ending: 'happy',
-  totalChapters: 20,
-  language: 'vi-VN'
-}
 
 function nextChapterNumber(state: StoryState): number | null {
   for (let n = 1; n <= state.config.totalChapters; n++) {
@@ -30,7 +22,8 @@ async function main(): Promise<void> {
   }
 
   const model = modelFromEnv()
-  let state = await loadOrInitState(DEMO_CONFIG)
+  const config = await configFromDramaState()
+  let state = await loadOrInitState(config)
   const sw = createStorywright({ model, onEvent: renderEvent })
 
   if (!state.plan) {
