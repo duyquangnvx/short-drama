@@ -1,0 +1,25 @@
+{
+  "name": "novel-cli",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Demo consumer của @duyquangnvx/storywright: chạy trọn pipeline với provider openai-compatible, tự lo lưu trữ.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.12",
+    "@duyquangnvx/storywright": "workspace:*",
+    "ai": "7.0.31",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

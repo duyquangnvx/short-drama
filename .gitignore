@@ -9,6 +9,11 @@ reviews/
 compliance-report.md
 export/
 
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
 # Tệp hệ thống
 .DS_Store
 Thumbs.db
