@@ -108,7 +108,7 @@ Bối cảnh: ${plan.setting.era}, ${plan.setting.location} — ${plan.setting.s
 Ba hồi:
 ${plan.acts.map((a) => `- Hồi ${a.act} (chương ${a.fromChapter}-${a.toChapter}): ${a.summary}. Sự kiện chính: ${a.keyEvents.join('; ')}`).join('\n')}
 Nhịp điệu: ${plan.rhythmNotes}
-Điểm chốt trả phí dự kiến: ${plan.paywallPlan.map((p) => `chương ${p.chapter} (${p.knotDesign})`).join('; ')}
+Điểm chốt trả phí dự kiến: ${plan.paywallPlan.map((p) => `chương ${p.chapter} (${p.type} — ${p.knotDesign})`).join('; ')}
 Thiết kế cái kết: tuyến chính — ${plan.endingDesign.mainline}; tình cảm — ${plan.endingDesign.romance}; thu hồi phục bút — ${plan.endingDesign.foreshadowResolution}`
 }
 
@@ -120,7 +120,8 @@ ${roster.characters
       `- ${c.name} (${c.id}, ${c.role}): ${c.publicIdentity}${c.trueIdentity ? ` / thân phận thật: ${c.trueIdentity}` : ''}. Động cơ: ${c.coreMotivation}. Tính cách: ${c.personalityKeywords.join(', ')}${c.speechPattern ? `. Đặc trưng ngôn ngữ: ${c.speechPattern}` : ''}`
   )
   .join('\n')}
-Quan hệ: ${roster.relationships.map((r) => `${r.from} —${r.type}→ ${r.to}`).join('; ')}`
+Quan hệ: ${roster.relationships.map((r) => `${r.from} —${r.type}→ ${r.to}`).join('; ')}
+Cảnh then chốt cài sẵn: ${roster.keyScenes.map((s) => `${s.type}${s.chapter !== null ? ` (chương ~${s.chapter})` : ''}: ${s.description}`).join('; ')}`
 }
 
 export function summariesSection(summaries: ChapterSummaryRef[]): string {

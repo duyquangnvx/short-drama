@@ -5,7 +5,7 @@ export const THRESHOLDS = {
   openingWindow: 10,
   openingKeyMin: 3,
   openingPaywallMin: 2,
-  chapterWordCount: { min: 2500, max: 3200 },
+  chapterWordCount: { min: 2500, max: 4000 },
   summaryMaxChars: 400,
   maxAttempts: 3,
   endgameWindow: 5,
@@ -17,6 +17,6 @@ export const THRESHOLDS = {
 } as const
 
 export interface StorywrightWarning {
-  code: 'RATIO_NEAR_EDGE' | 'FORESHADOW_UNRESOLVED'
+  code: 'RATIO_NEAR_EDGE' | 'FORESHADOW_UNRESOLVED' | 'VILLAIN_TIER_MISSING'
   message: string
 }

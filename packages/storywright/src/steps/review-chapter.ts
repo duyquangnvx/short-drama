@@ -58,7 +58,14 @@ ${chapter.content}`,
           `## Beat sheet gốc của chương (đối chiếu độ bám sát)
 ${ctx.beatSheet.beats.map((b) => `- ${b.summary}`).join('\n')}
 Hook kết: ${ctx.beatSheet.hook.description}`,
+          `## Nhân vật xuất hiện (đối chiếu độ phân biệt lời thoại)
+${ctx.characters.map((c) => `- ${c.name}: ${c.publicIdentity}. Tính cách: ${c.personalityKeywords.join(', ')}${c.speechPattern ? `. Đặc trưng ngôn ngữ: ${c.speechPattern}` : ''}`).join('\n')}`,
           summariesSection(ctx.chapterSummaries),
+          ctx.previousChapter
+            ? `## Toàn văn chương liền trước (đối chiếu tính liền mạch và nối hook)
+### Chương ${ctx.previousChapter.number}: ${ctx.previousChapter.title}
+${ctx.previousChapter.content}`
+            : '',
           guidanceSection(input.guidance),
           `## Nhiệm vụ
 Chấm chương theo 4 chiều (1-10 điểm, khắt khe như biên tập viên nền tảng đọc truyện):

@@ -2,10 +2,11 @@ import { describe, expect, test } from 'vitest'
 import {
   collectForeshadows,
   foreshadowWarnings,
-  outlineWarnings
+  outlineWarnings,
+  rosterWarnings
 } from '../../src/validate/warnings.js'
 import type { BeatSheet } from '../../src/schemas/beat-sheet.js'
-import { makeOutline } from '../fixtures.js'
+import { makeOutline, makeRoster } from '../fixtures.js'
 
 function sheet(chapter: number, plants: string[], payoffs: string[]): BeatSheet {
   return {
@@ -53,6 +54,28 @@ describe('foreshadowWarnings', () => {
   test('không cảnh báo khi mọi mối đã gặt', () => {
     const paid = [sheet(1, ['f-a'], []), sheet(2, [], ['f-a'])]
     expect(foreshadowWarnings(paid, 47, 50)).toEqual([])
+  })
+})
+
+describe('rosterWarnings', () => {
+  test('cảnh báo tầng phản diện còn thiếu', () => {
+    const warnings = rosterWarnings(makeRoster())
+    expect(warnings).toHaveLength(1)
+    expect(warnings[0]?.code).toBe('VILLAIN_TIER_MISSING')
+    expect(warnings[0]?.message).toContain('mid, major, hidden')
+  })
+
+  test('không cảnh báo khi đủ 4 tầng', () => {
+    const roster = makeRoster()
+    const full = {
+      ...roster,
+      villainTiers: (['minor', 'mid', 'major', 'hidden'] as const).map((tier) => ({
+        tier,
+        characterId: 'tran-vu',
+        strategy: 'x'
+      }))
+    }
+    expect(rosterWarnings(full)).toEqual([])
   })
 })
 

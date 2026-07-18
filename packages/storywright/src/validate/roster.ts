@@ -1,7 +1,7 @@
-import type { CharacterRoster } from '../schemas/character-roster.js'
+import { keySceneTypeSchema, type CharacterRoster } from '../schemas/character-roster.js'
 import type { ValidationIssue } from '../errors.js'
 
-export function validateRoster(roster: CharacterRoster): ValidationIssue[] {
+export function validateRoster(roster: CharacterRoster, totalChapters: number): ValidationIssue[] {
   const issues: ValidationIssue[] = []
   const ids = new Set(roster.characters.map((c) => c.id))
 
@@ -36,6 +36,33 @@ export function validateRoster(roster: CharacterRoster): ValidationIssue[] {
       issues.push({
         path: `villainTiers[${i}]`,
         message: `Tầng phản diện trỏ id nhân vật không tồn tại: ${v.characterId}.`
+      })
+    }
+  })
+
+  const sceneTypes = new Set(roster.keyScenes.map((s) => s.type))
+  const missingScenes = keySceneTypeSchema.options.filter((t) => !sceneTypes.has(t))
+  if (missingScenes.length > 0) {
+    issues.push({
+      path: 'keyScenes',
+      message: `Thiếu cảnh tương tác then chốt loại: ${missingScenes.join(', ')}. Phải cài sẵn đủ 4 loại cảnh.`
+    })
+  }
+
+  roster.keyScenes.forEach((s, i) => {
+    if (s.chapter !== null && s.chapter > totalChapters) {
+      issues.push({
+        path: `keyScenes[${i}]`,
+        message: `Cảnh then chốt trỏ chương ${s.chapter} ngoài phạm vi 1..${totalChapters}.`
+      })
+    }
+  })
+
+  roster.romanceMilestones.forEach((m, i) => {
+    if (m.chapter > totalChapters) {
+      issues.push({
+        path: `romanceMilestones[${i}]`,
+        message: `Mốc tình cảm trỏ chương ${m.chapter} ngoài phạm vi 1..${totalChapters}.`
       })
     }
   })

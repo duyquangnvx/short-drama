@@ -1,5 +1,6 @@
 import type { BeatSheet } from '../schemas/beat-sheet.js'
 import type { ChapterOutline } from '../schemas/chapter-outline.js'
+import { villainTierSchema, type CharacterRoster } from '../schemas/character-roster.js'
 import { THRESHOLDS, type StorywrightWarning } from '../knowledge/thresholds.js'
 
 export interface ForeshadowLedger {
@@ -34,6 +35,18 @@ export function foreshadowWarnings(
     {
       code: 'FORESHADOW_UNRESOLVED',
       message: `Đã vào ${THRESHOLDS.endgameWindow} chương cuối nhưng còn mối phục bút chưa gặt: ${open.join(', ')}. Lên kế hoạch thu hồi trước chương ${totalChapters}.`
+    }
+  ]
+}
+
+export function rosterWarnings(roster: CharacterRoster): StorywrightWarning[] {
+  const present = new Set(roster.villainTiers.map((v) => v.tier))
+  const missing = villainTierSchema.options.filter((t) => !present.has(t))
+  if (missing.length === 0) return []
+  return [
+    {
+      code: 'VILLAIN_TIER_MISSING',
+      message: `Hệ thống phản diện thiếu tầng: ${missing.join(', ')}. Cấu trúc chuẩn có 4 tầng (minor/mid/major/hidden) — chấp nhận được với thể loại ít phản diện, nhưng nên cân nhắc bổ sung.`
     }
   ]
 }

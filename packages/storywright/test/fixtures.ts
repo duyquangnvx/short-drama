@@ -40,7 +40,7 @@ export function makePlan(): CreativePlan {
       { act: 3, fromChapter: 16, toChapter: 20, summary: 'Cao trào', keyEvents: ['Đoàn viên'] }
     ],
     rhythmNotes: 'Cao trào tại 6, 15, 19; đáy vực tại 12.',
-    paywallPlan: [{ chapter: 5, knotDesign: 'Thân phận hé lộ một nửa' }],
+    paywallPlan: [{ chapter: 5, type: 'identity-reveal', knotDesign: 'Thân phận hé lộ một nửa' }],
     satisfactionMatrix: [{ type: 'ngọt sủng', placement: 'rải đều, đậm tại 6 và 19' }],
     endingDesign: {
       mainline: 'Đại đoàn viên',
@@ -70,6 +70,12 @@ export function makeRoster(): CharacterRoster {
     relationships: [{ from: 'tran-vu', to: 'to-niem', type: 'ganh ghét' }],
     arcs: [{ characterId: 'to-niem', arc: 'Từ rụt rè đến chủ động' }],
     romanceMilestones: [{ chapter: 6, milestone: 'Lần đầu nắm tay' }],
+    keyScenes: [
+      { type: 'first-conflict', description: 'Va chạm ngày chuyển trường', chapter: 1 },
+      { type: 'identity-reveal', description: 'Lộ thân phận ân nhân', chapter: 15 },
+      { type: 'romance-shift', description: 'Nắm tay dưới mưa', chapter: 6 },
+      { type: 'final-showdown', description: 'Đối chất trước toàn trường', chapter: 19 }
+    ],
     villainTiers: [{ tier: 'minor', characterId: 'tran-vu', strategy: 'Gây khó dễ giai đoạn đầu' }]
   }
 }

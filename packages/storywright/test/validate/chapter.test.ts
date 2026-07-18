@@ -34,9 +34,25 @@ describe('validateChapter', () => {
   })
 
   test('báo lỗi khi văn quá dài', () => {
-    const issues = validateChapter(makeChapter(4000), 3)
+    const issues = validateChapter(makeChapter(4500), 3)
     expect(issues).toHaveLength(1)
     expect(issues[0]?.path).toBe('content')
+  })
+
+  test('báo lỗi khi văn còn ký hiệu kịch bản hoặc tiêu đề markdown', () => {
+    const base = makeChapter(2800).content
+    const withSymbols = makeChapter(2800, {
+      content: `${base}\n△ （toàn cảnh）sân trường\n♪ Nhạc nền dịu`
+    })
+    const symbolIssues = validateChapter(withSymbols, 3)
+    expect(symbolIssues).toHaveLength(1)
+    expect(symbolIssues[0]?.path).toBe('content')
+    expect(symbolIssues[0]?.message).toContain('△')
+
+    const withHeading = makeChapter(2800, { content: `## Phân cảnh một\n${base}` })
+    const headingIssues = validateChapter(withHeading, 3)
+    expect(headingIssues).toHaveLength(1)
+    expect(headingIssues[0]?.message).toContain('tiêu đề markdown')
   })
 
   test('báo lỗi khi summary vượt ngưỡng ký tự', () => {

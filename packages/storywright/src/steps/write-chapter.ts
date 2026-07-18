@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { assembleChapterContext } from '../context/assemble.js'
 import { missingArtifact } from '../errors.js'
 import { generateValidated } from '../generate.js'
+import { OPENING_GUIDE } from '../knowledge/opening.js'
 import { PROSE_RULES } from '../knowledge/prose.js'
 import { THRESHOLDS } from '../knowledge/thresholds.js'
 import { phaseForChapter } from '../knowledge/rhythm.js'
@@ -81,6 +82,7 @@ ${ctx.characters.map((c) => `- ${c.name}: ${c.publicIdentity}. Tính cách: ${c.
 ${ctx.previousChapter.content}`
             : '',
           PROSE_RULES,
+          n === 1 ? OPENING_GUIDE : '',
           revisionSection,
           guidanceSection(input.guidance),
           issuesSection(priorIssues),
