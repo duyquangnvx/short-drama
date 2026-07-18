@@ -13,7 +13,11 @@ function nextChapterNumber(state: StoryState): number | null {
 }
 
 async function main(): Promise<void> {
+  // pnpm forwards the `--` arg separator literally; drop a leading one so `pnpm start -- --chapters 3` works.
+  const rawArgs = process.argv.slice(2)
+  const args = rawArgs[0] === '--' ? rawArgs.slice(1) : rawArgs
   const { values } = parseArgs({
+    args,
     options: { chapters: { type: 'string', default: '1' } }
   })
   const chapterCount = Number.parseInt(values.chapters ?? '1', 10)

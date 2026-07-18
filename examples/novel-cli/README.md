@@ -11,10 +11,17 @@ StoryConfig được đọc từ `.drama-state.json` ở root repo — cùng đ�
 pnpm install
 pnpm -F @duyquangnvx/storywright build
 
-# biến môi trường bắt buộc
-export STORYWRIGHT_BASE_URL="https://api.example.com/v1"
-export STORYWRIGHT_API_KEY="sk-..."
-export STORYWRIGHT_MODEL="model-id"
+# biến môi trường — tạo examples/novel-cli/.env
+cat > examples/novel-cli/.env <<'EOF'
+STORYWRIGHT_API_KEY="sk-..."
+STORYWRIGHT_MODEL="model-id"
+# STORYWRIGHT_BASE_URL tùy chọn — bỏ trống sẽ trỏ về proxy local http://localhost:20128/v1
+STORYWRIGHT_BASE_URL="https://api.example.com/v1"
+EOF
+# start dùng --env-file-if-exists nên .env là tùy chọn: có thể export ra shell thay cho file
+
+# Model được lấy qua createProxyModelProvider: mọi request structured-output
+# đi kèm jsonTextMiddleware, vá các model proxy không honor responseFormat.
 
 pnpm -F novel-cli start              # viết 1 chương tiếp theo
 pnpm -F novel-cli start -- --chapters 3   # viết 3 chương
