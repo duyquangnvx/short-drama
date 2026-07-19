@@ -22,3 +22,5 @@ Thumbs.db
 *~
 
 .env
+/examples/novel-cli/out
+/externals
