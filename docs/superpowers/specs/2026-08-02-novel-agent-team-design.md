@@ -35,7 +35,7 @@ short-drama/
 │   └── templates/            # template artifact có YAML front-matter
 │       ├── novel-plan.md, characters.md, arc-map.md
 │       ├── chapter-outline.md, chapter.md, style-guide.md
-│       └── story-bible.yaml, threads.yaml, recap.yaml
+│       └── story-bible.json, threads.json, recap.json
 ├── .claude/agents/
 │   ├── novel-architect.md, novel-outliner.md, novel-writer.md
 │   ├── novel-editor.md, novel-continuity.md, novel-compliance.md
@@ -45,7 +45,7 @@ short-drama/
     ├── novel-plan.md, characters.md, arc-map.md, style-guide.md
     ├── outlines/arc01.md ...
     ├── chapters/ch001.md ...
-    ├── bible/story-bible.yaml, threads.yaml, recaps/ch001.yaml ...
+    ├── bible/story-bible.json, threads.json, recaps/ch001.json ...
     ├── reviews/ch001-review.md, arc01-review.md ...
     └── digests/arc01.md ...
 ```
@@ -76,7 +76,7 @@ Skill short-drama hiện có không bị đụng tới. Kho `references/` gốc 
 | Đề cương chương N | `outlines/arcXX.md` |
 | Style guide đã khóa | `style-guide.md` |
 | Toàn văn chương N−1 + recap 3–5 chương gần nhất | `chapters/`, `bible/recaps/` |
-| Lát cắt bible: nhân vật xuất hiện trong chương + thread liên quan | Continuity trích từ `story-bible.yaml`, `threads.yaml` |
+| Lát cắt bible: nhân vật xuất hiện trong chương + thread liên quan | Continuity trích từ `story-bible.json`, `threads.json` |
 
 ## Vòng lặp chương
 
@@ -117,7 +117,7 @@ Chương được canonize; state tiến; /chapter auto → chương N+1
 | `characters` | Đủ hồ sơ cho mọi tên trong plan; phản diện đủ 4 tầng; front-matter hợp lệ |
 | `outline` | Mỗi chương có beat + POV + hook cuối chương; số chương khớp arc map; phân bố loại hook trong tỷ lệ tham khảo |
 | `chapter` | Word count 2.500–3.200; front-matter đủ (POV, nhân vật xuất hiện, thread chạm tới, loại hook); không sót ký hiệu kịch bản (`△`, `♪`, `**Tên**:`); tên nhân vật ∈ registry bible (tên lạ → warning) |
-| `bible` / `recap` | YAML đúng schema; recap tham chiếu thread-id tồn tại; thread mở quá 2 arc không đụng tới → warning |
+| `bible` / `recap` | JSON đúng schema (bible dùng JSON để validator không cần dependency parse YAML; front-matter markdown vẫn là YAML phẳng do template kiểm soát); recap tham chiếu thread-id tồn tại; thread mở quá 2 arc không đụng tới → warning |
 
 Validator chỉ bắt **cấu trúc và tính nhất quán đếm được** — chất lượng văn chương thuộc về Editor, không nhét heuristic văn học vào script.
 
@@ -135,7 +135,7 @@ Validator chỉ bắt **cấu trúc và tính nhất quán đếm được** —
   "styleGuideLocked": true,
   "config": {
     "title": "", "genre": [], "audience": "", "tone": "", "ending": "",
-    "totalChapters": 150, "chapterWords": [2500, 3200],
+    "totalChapters": 150, "chapterWords": [2500, 3200], "arcChapters": [15, 25],
     "setting": "china", "language": "vi-VN"
   }
 }

@@ -1,0 +1,231 @@
+{
+  "characters": {
+    "Tô Vãn Ninh": {
+      "role": "chính",
+      "status": "26 tuổi. Đã mang thùng vô chủ ra lễ giỗ lần thứ sáu nhà họ Cố và công bố tờ lệnh dọn di vật ký ngày 3 tháng 3. Tự đóng cửa tiệm Vãn Đăng một tuần sau đó vì chính mình vi phạm điều khoản bảo mật, rồi mở lại dưới tấm biển mới mang tên Vãn Quy.",
+      "location": "Tiệm Vãn Quy, phố Trường Nhạc",
+      "knows": [
+        "Ba câu hỏi Vãn Đăng và toàn bộ quy tắc nghề do mẹ đặt ra; lệ của mẹ: thẻ viết tại chỗ trước mặt người nhà, và giấy tờ của người ta thì đọc trước mặt người ta",
+        "Sáu năm nay Cố Trầm Chu mua lại mọi lô đồ có dán thẻ Vãn Đăng — chợ đồ cũ, tiệm ký gửi, sàn đấu giá nhỏ, có lần mua cả kho hàng để lấy đúng một tờ giấy — vì anh tìm nét chữ chứ không tìm đồ",
+        "Tấm thẻ trong ví anh do chính cô viết năm hai mươi tuổi, nội dung: \"Thùng số bảy. Không huỷ. Chủ nó chưa ký vào ô người thân xác nhận. Chưa ai ký thì chưa ai được vứt.\" Anh nhặt nó dưới khe cửa phòng ngủ nhà mình, mười một tháng sau ngày anh \"chết\"",
+        "Tấm lồng khung giữa phòng là tấm đầu tiên anh tìm được có cùng nét chữ, ba năm trước; từ hôm ấy anh biết người viết còn sống và còn làm nghề",
+        "\"Một người. Cô ấy không biết là mình còn nhớ\" chính là cô — hiểu lầm ở ngày thứ nhất đã được hoá giải; ba ngày hợp đồng chưa bao giờ là ngẫu nhiên, kể cả lời khen về đánh giá trên mạng lẫn ấm trà lài pha loãng",
+        "Thùng vô chủ trong kho tiệm chính là thùng số bảy của đơn hàng ngày 14 tháng 3; trên nắp có hai tấm thẻ dán chồng, một của cô và một của mẹ cô",
+        "Bên trong thùng: đôi giày da đánh xi dở, mấy quyển sổ tay, đồng hồ đeo tay hết pin, khung ảnh chụp anh đứng cùng người đàn bà mặc chiếc áo len lạc đà có cúc thứ hai khác màu, tờ phiếu giao di vật mười bảy món với ô \"người thân xác nhận\" bỏ trắng sáu năm, và một phong bì dán kín đề \"hồ sơ bên đặt\"",
+        "Trong phong bì là tờ lệnh dọn di vật bản gốc: ngày ký mùng 3 tháng 3 — sớm hơn ngày tai nạn mười một ngày — chữ ký Thẩm Tú Manh, và ở góc dưới bên phải chữ ký đồng ký Lục Chính Đình",
+        "Lệnh dọn di vật in ba liên, liên gốc có dấu giáp lai của bên phát hành và số liên chạy theo sổ của họ, nên không thể nguỵ tạo ngày",
+        "Mẹ cô đã đọc tờ lệnh và biết rõ trong phong bì có gì, nhưng vẫn niêm phong và giữ nguyên sáu năm theo đúng lệ của chính mình, rồi mang bí mật ấy xuống mồ",
+        "Tên trên dòng thứ ba trang cuối sổ nghề chính là quyền chủ tịch danh dự chủ trì lễ giỗ — Thẩm Tú Manh; cô ráp được nhờ tấm ảnh dưới bản tin lúc ba giờ sáng",
+        "Dòng ghi thừa của mẹ về người mở cửa đeo nhẫn bạc tay trái — cô đã đọc to nó trước cả gian sảnh, nhưng VẪN KHÔNG NỐI ĐƯỢC VỚI KỶ HÀM; với cô việc anh ta ra ngoài nghe điện thoại chỉ là thói quen ba ngày nay lần nào cũng vậy",
+        "Hội đồng rút lại đơn đề nghị toà giữ nguyên bản án tuyên bố chết trước mười một giờ trưa; ba giờ chiều Thẩm Tú Manh nộp đơn rời mọi chức vụ ở Cố Thị",
+        "Lẵng hoa trắng cắm thiếp trắng đứng ở chân bàn thờ tới lúc dọn sảnh và không ai nhận là của mình",
+        "Cô đã tự phá điều khoản bảo mật của tiệm và tự ghi rõ lý do ấy trên thông báo đóng cửa dán ngoài cửa kính"
+      ],
+      "relationships": {
+        "Tô Mạn": "mẹ ruột; cô đã dùng đúng cuốn sổ và đúng cái lệ của mẹ để đóng tờ phiếu mẹ không đóng được, và hiểu ra vì sao mẹ ngừng nhận đơn",
+        "Cố Trầm Chu": "từ khách hàng thành người nhà; anh ký vào ô người thân xác nhận và viết thêm một dòng ngoài mẫu, hai người cùng chọn tấm biển mới và ôm nhau đúng một lần",
+        "Kỷ Hàm": "vẫn là người trợ lý chu đáo trong mắt cô; cô không hề nghi ngờ gì",
+        "Thẩm Tú Manh": "đã đối mặt trực tiếp ở lễ giỗ và hạ bà bằng giấy tờ chứ không bằng lời",
+        "Cố Vân Kiêu": "hắn định gọi bảo vệ đuổi cô rồi bị cả gian sảnh bỏ mặc"
+      },
+      "lastSeen": 3
+    },
+    "Cố Trầm Chu": {
+      "role": "chính",
+      "status": "31 tuổi. Đứng dậy giữa lễ giỗ của chính mình để trả lời câu hỏi thứ ba, ký đóng tờ phiếu giao di vật bỏ trống sáu năm, và được khôi phục thân phận bằng quyết định của toà cùng biên bản sang tên tài sản từ di sản người đã mất về chủ sở hữu còn sống.",
+      "location": "Trụ sở Cố Thị, tầng mười tám",
+      "knows": [
+        "Ngày 14 tháng 3 sáu năm trước tàu chìm ngoài khơi Chu San; mười một tháng nằm bệnh viện huyện anh không có tên, người ta gọi anh là giường số bốn",
+        "Về đến nhà thì tang đã xong, đồ đã dọn sạch, cả nhà đã đồng ý là anh chết — trừ một người không đồng ý",
+        "Anh nhặt tấm thẻ ngà dưới khe cửa phòng ngủ nhà mình và giữ trong ví sáu năm; suốt sáu năm ấy anh mua lại mọi lô đồ có dán thẻ Vãn Đăng để tìm nét chữ",
+        "Ba năm trước anh tìm được tấm đầu tiên cùng nét chữ và biết người viết còn sống, còn làm nghề; anh lồng khung tấm ấy treo giữa phòng",
+        "Sáu năm anh chưa tìm ra thùng số bảy; chính Vãn Ninh là người tìm ra nó trong kho tiệm mình",
+        "Lệnh dọn di vật căn hộ anh được ký ngày mùng 3 tháng 3, sớm hơn ngày tai nạn mười một ngày, chữ ký Thẩm Tú Manh và chữ ký đồng ký Lục Chính Đình — anh biết điều này cùng lúc với cả gian sảnh",
+        "Vãn Ninh là người viết tấm thẻ trong ví anh",
+        "Bản án tuyên bố chết đã được rút; anh có giấy khôi phục thân phận và quyết định của toà",
+        "VẪN CHƯA BIẾT Kỷ Hàm là người của quỹ Trạm Hải, cũng không nối chiếc nhẫn bạc với dòng ghi trong sổ nghề"
+      ],
+      "relationships": {
+        "Tô Vãn Ninh": "người viết tấm thẻ đã giữ anh sống qua mười một tháng vô danh, và là người trả lại tên cho anh; anh viết lời tỏ tình duy nhất của mình vào lề một tờ biểu mẫu",
+        "Kỷ Hàm": "trợ lý đặc biệt, vẫn tin tưởng tuyệt đối, vẫn là người đưa bút cho anh ký giấy khôi phục thân phận",
+        "Thẩm Tú Manh": "thím dâu đã rời khỏi Cố Thị; anh không nói với bà một câu nào trong cả chương",
+        "Cố Vân Kiêu": "em họ; đứng chết trân giữa hai hàng ghế khi anh đi lên",
+        "Lục Chính Đình": "cổ đông ngoài; giờ anh biết có một chữ ký đồng ký mang tên ông trên tờ lệnh, nhưng chưa có động thái nào",
+        "Tô Mạn": "người đã dọn nhà anh sáu năm trước, người từ chối huỷ thùng số bảy và giữ kín tờ lệnh tới lúc chết"
+      },
+      "lastSeen": 3
+    },
+    "Kỷ Hàm": {
+      "role": "phản diện T4",
+      "status": "34 tuổi, trợ lý đặc biệt. Có mặt ở lễ giỗ; đúng lúc Vãn Ninh đọc to dòng ghi về người mở cửa đeo nhẫn bạc thì anh ta xin phép lách ra cửa sau nghe điện thoại. Vỏ bọc còn nguyên tới dòng cuối truyện — không nhân vật nào nghi ngờ, chỉ người đọc biết.",
+      "location": "Trụ sở Cố Thị, tầng mười tám",
+      "knows": [
+        "Anh là người của quỹ Trạm Hải, được cài vào từ trước vụ chìm tàu",
+        "Chiếc nhẫn bạc trơn ở ngón áp út tay trái là nhẫn cưới đăng ký kín với con gái Lục Chính Đình; ai hỏi thì anh nói là nhẫn của mẹ",
+        "Anh chính là người nam đeo nhẫn bạc đã mở cửa cho đội dọn di vật của Tô Mạn trong đơn hàng nhận ngày 14 tháng 3 sáu năm trước, và không xưng tên",
+        "Anh giữ chìa khoá thứ ba của căn penthouse và chưa bao giờ bị thu hồi",
+        "Anh biết Tô Vãn Ninh uống trà lài ướp hai lần, pha loãng, không đường — thứ anh không có lý do chính đáng nào để biết",
+        "Từ lễ giỗ, anh biết cuốn sổ nghề của Tô Mạn đã ghi lại đặc điểm chiếc nhẫn bạc của mình và dòng ấy vừa được đọc to trước cả gian sảnh cùng đám phóng viên",
+        "Anh là người đưa bút cho Cố Trầm Chu ký biên bản sang tên tài sản và giấy khôi phục thân phận"
+      ],
+      "relationships": {
+        "Cố Trầm Chu": "chủ; tận tuỵ tới dòng cuối, không một lời thoại nào đổi giọng",
+        "Tô Vãn Ninh": "cô vẫn không nghi ngờ gì về anh",
+        "Lục Chính Đình": "người chỉ đạo thật sự, đồng thời là bố vợ kín",
+        "Thẩm Tú Manh": "bà đã sụp và rời Cố Thị mà vẫn không biết anh cùng phe Trạm Hải"
+      },
+      "lastSeen": 3
+    },
+    "Thẩm Tú Manh": {
+      "role": "phản diện T2",
+      "status": "58 tuổi. Xuất hiện trực diện lần đầu và cũng là lần cuối tại lễ giỗ lần thứ sáu do chính bà chủ trì: bị công bố ngày ký lệnh, đánh rơi tràng hạt, bị đám đông dạt ra để lộ một mình giữa khoảng trống trước ống kính, gọi ba lần cho một số máy không ai bắt. Ba giờ chiều hôm ấy nộp đơn rời mọi chức vụ ở Cố Thị.",
+      "location": "Đã rời Cố Thị",
+      "knows": [
+        "Chính bà ký lệnh dọn di vật căn hộ Cố Trầm Chu ngày 3 tháng 3 — sớm hơn ngày tai nạn Chu San mười một ngày — và Lục Chính Đình đồng ký ở góc dưới",
+        "Trong chương 2 bà là người cho công ty quản lý toà nhà cắt hợp đồng thuê của tiệm Vãn Đăng và thả tin cô ăn cắp đồ khách vào nhóm nghề; cả hai đường đều sạch dấu tay bà và truyện không bao giờ nêu tên bà cho hai việc ấy",
+        "Từ lễ giỗ bà biết đơn hàng năm ấy do Tô Mạn nhận, biết tồn tại cuốn sổ nghề, và biết tờ lệnh bản gốc vẫn còn nguyên trong thùng số bảy",
+        "Bà biết liên gốc của lệnh dọn có dấu giáp lai và số liên chạy theo sổ bên phát hành, nên lời chối \"giấy tờ sáu năm trước thì ghi ngày nào chẳng được\" không đứng được",
+        "Lục Chính Đình không bắt máy khi bà gọi ba lần — bà hiểu mình bị bỏ rơi",
+        "Vẫn không biết Kỷ Hàm là người của Trạm Hải"
+      ],
+      "relationships": {
+        "Cố Trầm Chu": "cháu chồng; bà thua trắng và không nói với anh một câu nào",
+        "Cố Vân Kiêu": "con trai ruột; hắn bước một bước về phía bà rồi dừng lại và không ai nhường đường cho hắn đi tiếp",
+        "Lục Chính Đình": "chỗ dựa bà tin là đang đứng sau mình, hoá ra là một số máy không ai bắt",
+        "Tô Vãn Ninh": "người đã hạ bà bằng đúng giấy tờ và thủ tục, thứ vũ khí bà vẫn dùng"
+      },
+      "lastSeen": 3
+    },
+    "Cố Vân Kiêu": {
+      "role": "phản diện T1",
+      "status": "29 tuổi. Ở lễ giỗ chỉ kịp gọi bảo vệ rồi bị Vãn Ninh đi qua; bước một bước về phía mẹ và bị cả gian sảnh bỏ mặc giữa chừng. Không còn đòn nào sau đó.",
+      "location": "Gian sảnh nhà họ Cố",
+      "knows": [
+        "Mẹ anh ta mới là người quyết, và giờ cả gian sảnh cùng đám phóng viên đều biết điều đó",
+        "Lệnh dọn di vật được ký trước ngày tai nạn mười một ngày, mang chữ ký mẹ mình và chữ ký đồng ký Lục Chính Đình",
+        "Cố Trầm Chu còn sống và vừa đứng dậy giữa lễ giỗ của chính anh",
+        "Ba ngày trên tầng 39 mà hắn muốn xoá dấu nay đã thành hồ sơ công khai"
+      ],
+      "relationships": {
+        "Thẩm Tú Manh": "mẹ ruột, vừa sụp đổ trước mặt hắn và họ hàng",
+        "Cố Trầm Chu": "anh họ, nay đã khôi phục thân phận",
+        "Tô Vãn Ninh": "đã ra đòn hai lần và thua cả hai; lần thứ ba chỉ kịp gọi bảo vệ"
+      },
+      "lastSeen": 3
+    },
+    "Lục Chính Đình": {
+      "role": "phản diện T3",
+      "status": "60 tuổi, chủ tịch quỹ Trạm Hải, cổ đông ngoài lớn nhất của Cố Thị. Chưa từng xuất hiện trực diện một lần nào trong cả arc và không bị đánh bại. Trong chương 3 ông để lại đúng ba dấu vết: lẵng hoa trắng cắm thiếp trắng ở chân bàn thờ mà không ai nhận là của mình, số máy ông không bắt khi Thẩm Tú Manh gọi ba lần, và chữ ký đồng ký ở góc dưới bên phải tờ lệnh dọn. lastSeen giữ 0 vì ông chưa từng lên trang; mức hiện diện gián tiếp gần nhất là chương 3.",
+      "location": "Ngoài khung hình",
+      "knows": [
+        "Ông đồng ký tờ lệnh dọn di vật đề ngày 3 tháng 3, sớm hơn ngày tai nạn mười một ngày, và chữ ký ấy vừa bị đọc to trước họ hàng nhà họ Cố cùng đám phóng viên",
+        "Ông đã bỏ Thẩm Tú Manh bằng cách không bắt máy",
+        "Kỷ Hàm là người của ông, cài vào Cố Thị từ trước vụ chìm tàu, và là con rể đăng ký kín — quân bài này vẫn còn nguyên",
+        "Một ghế chủ tịch bỏ trống là một ghế mua được rẻ hơn giá thị trường"
+      ],
+      "relationships": {
+        "Thẩm Tú Manh": "đã bỏ rơi bà sau khi tờ lệnh bị công bố",
+        "Kỷ Hàm": "người của ông cài trong Cố Thị, đồng thời là con rể kín; vẫn đang ở nguyên vị trí bên cạnh Cố Trầm Chu",
+        "Cố Trầm Chu": "cổ đông ngoài; không thù oán, chỉ thấy tiện"
+      },
+      "lastSeen": 0
+    },
+    "Tô Mạn": {
+      "role": "phụ",
+      "status": "Đã mất năm 51 tuổi, bốn năm trước. Người mở nghề chỉnh lý di vật ở khu Trường Nhạc và tác giả ba câu hỏi Vãn Đăng. Chương 3 cho thấy bà là người đã gài sẵn toàn bộ vật chứng bốn năm trước khi có ai cần đến nó.",
+      "location": "Không hiện diện; sổ nghề và thùng số bảy đã được con gái bà đưa ra ánh sáng",
+      "knows": [
+        "Đơn hàng cuối cùng của bà nhận ngày 14 tháng 3 sáu năm trước; bà chép vào trang cuối sổ nghề ngày nhận đơn, số hợp đồng mười hai chữ số, tên người ký lệnh và người đồng ký, nhưng không chép địa chỉ và không chép ngày ký",
+        "Bà đã đọc tờ lệnh dọn và BIẾT RÕ trong phong bì \"hồ sơ bên đặt\" có gì; bà vẫn niêm phong nó và giữ nguyên sáu năm theo đúng lệ của mình — giấy tờ của người ta thì đọc trước mặt người ta — rồi mang theo xuống mồ",
+        "Bà viết thêm dòng không ai thuê bà viết và không mẫu phiếu nào có ô cho nó: \"Người mở cửa hôm ấy: nam, khoảng ba mươi, nhẫn bạc tay trái, không xưng tên\"",
+        "Bà từ chối tiêu huỷ thùng số bảy vì chủ nó chưa ký vào ô người thân xác nhận, và tự dán thẻ của mình chồng lên tấm thẻ con gái đã dán",
+        "Sau đơn hàng ấy bà không nhận thêm đơn nào nữa suốt hai năm cuối đời"
+      ],
+      "relationships": {
+        "Tô Vãn Ninh": "con gái; hai mẹ con cùng ký một cái thùng, cách nhau sáu năm",
+        "Cố Trầm Chu": "người bà dọn di vật năm ấy; hai người chưa từng gặp nhau",
+        "Kỷ Hàm": "người mở cửa hôm ấy, bà chỉ ghi lại đặc điểm chứ không biết tên"
+      },
+      "lastSeen": 0
+    }
+  },
+  "world": [
+    "Bối cảnh Thượng Hải hiện đại, mùa xuân; nghề chỉnh lý di vật mới nổi được mươi năm, khách chủ yếu là gia đình có người mất đột ngột và những căn hộ bị thu hồi.",
+    "Ba sân khấu của arc: tiệm Vãn Đăng chật hẹp ở phố Trường Nhạc, căn penthouse tầng 39 trắng trơn như phòng bệnh, và gian sảnh nhà họ Cố nơi diễn ra lễ giỗ lần thứ sáu.",
+    "Ba câu hỏi Vãn Đăng do Tô Mạn đặt ra, hỏi trước mỗi món đồ: \"Người này còn ai nhớ không? Món này thay cho lời nào chưa nói? Ai có quyền vứt nó đi?\" — món nào trả lời được cả ba thì giữ.",
+    "Thẻ ngà: mỗi món giữ lại đều kèm một tấm thẻ viết tay ghi lý do giữ; nét chữ trên thẻ là chữ ký nghề của người làm. Giấy bồi hai lớp màu ngà, góc trái cắt vát bốn mươi lăm độ bằng chiếc kéo trong ngăn bàn tiệm. Lệ của Tô Mạn: thẻ phải viết tại chỗ trước mặt người nhà, vì viết sau lưng người ta thì thành lời bình, viết trước mặt thì thành lời hứa.",
+    "Lệ thứ hai của Tô Mạn: giấy tờ của người ta thì đọc trước mặt người ta — lý do bà giữ nguyên phong bì \"hồ sơ bên đặt\" không mở suốt sáu năm, và cũng là lý do Vãn Ninh rọc nó giữa lễ giỗ chứ không rọc trong kho.",
+    "Hộp vô chủ: đồ không ai nhận thì lưu kho ba năm rồi tiêu huỷ. Tô Mạn phá lệ đúng một lần với thùng số bảy của đơn hàng ngày 14 tháng 3.",
+    "Phiếu giao di vật chỉ được đóng lại khi có chữ ký ở ô \"người thân xác nhận\"; thủ tục này không có giá trị pháp lý nào nhưng trong nghề thì tuyệt đối. Tờ phiếu của đơn hàng ngày 14 tháng 3 gồm mười bảy món và đã được Cố Trầm Chu ký đóng tại lễ giỗ lần thứ sáu, kèm một dòng ghi chú ngoài mẫu ở phần lề.",
+    "Sổ nghề Vãn Đăng chỉ chép số để đối chiếu, không chép địa chỉ; địa chỉ nằm trong tập hồ sơ giấy lưu ở kho, và tập hồ sơ mang số hợp đồng của đơn hàng ngày 14 tháng 3 không còn trong kho tiệm.",
+    "Tiệm Vãn Đăng có bảng giá gỗ treo trên tường từ ngày mở tiệm với bảy khoản và ba mức phụ thu; điều khoản bảo mật thông tin khách hàng — giá không đồng — nằm trong mọi hợp đồng của tiệm suốt mười một năm, và chính điều khoản này là thứ chủ tiệm tự phá ở chương 3.",
+    "Tiệm Vãn Đăng không có website, không có tài khoản trên nền tảng đặt dịch vụ, không có một trang đánh giá nào; thứ duy nhất trên mạng mang tên tiệm là bức ảnh tấm biển gỗ ai đó vô tình chụp khi chụp phố Trường Nhạc. Đây là chỗ hổng trong lời giải thích của Kỷ Hàm ở chương 1.",
+    "Nhóm nghề chỉnh lý di vật ở Thượng Hải có hơn ba trăm người; chương 2 lan tin chủ tiệm Vãn Đăng giữ lại đồ có giá của khách rồi khai đã tiêu huỷ, tin không nhắc tên người tung ra.",
+    "Căn penthouse tầng 39 trống trơn, chỉ có một chiếc ghế gấp, một bàn trà thấp và bảy thùng carton còn mới đựng đồ cũ — đồ đạc của chính Cố Trầm Chu bị phát tán sau lần dọn nhà năm xưa rồi được anh mua lại dần, có món còn nguyên nhãn mã số của cửa hàng đồ cũ trong lần lót.",
+    "Căn phòng cuối hành lang penthouse tầng 39, không nằm trong danh mục hợp đồng: bốn mặt tường giá gỗ đựng bốn trăm tấm thẻ ngà Vãn Đăng có lẻ xếp theo năm, hàng cũ nhất ghi sáu năm trước, chính giữa là một tấm lồng khung kính mang nét chữ Tô Vãn Ninh năm hai mươi tuổi — tấm đầu tiên anh tìm được có cùng nét chữ với tấm trong ví, tìm được ba năm trước.",
+    "Tô Vãn Ninh viết tấm thẻ đầu tiên năm hai mươi tuổi và bỏ nét móc hất lên ở nét cuối từ năm hai mươi mốt tuổi, vì mẹ bảo viết thế người ta khó đọc.",
+    "Điều lệ tập đoàn Cố Thị buộc ghế chủ tịch phải thuộc huyết thống trực hệ còn sống.",
+    "Ngày 14 tháng 3 sáu năm trước là ngày tai nạn Chu San, ngày mất ghi trên giấy tờ của Cố Trầm Chu, và là ngày Tô Mạn nhận đơn dọn di vật căn hộ anh.",
+    "[ĐÃ LỘ CÔNG KHAI Ở CHƯƠNG 3] Tờ lệnh dọn di vật căn hộ Cố Trầm Chu đề ngày ký mùng 3 tháng 3, sớm hơn ngày tai nạn mười một ngày, mang chữ ký Thẩm Tú Manh và chữ ký đồng ký Lục Chính Đình ở góc dưới bên phải. Vãn Ninh đọc to nó tại lễ giỗ lần thứ sáu trước toàn bộ họ hàng nhà họ Cố, năm thành viên hội đồng và đám phóng viên đứng ngoài cổng, nên từ chương 3 sự thật này là công khai với mọi nhân vật — trước đó chỉ Thẩm Tú Manh, Lục Chính Đình và Kỷ Hàm biết.",
+    "Lệnh dọn di vật in ba liên; liên gốc mang dấu giáp lai của bên phát hành và số liên chạy theo sổ của họ, nên ngày ký trên liên gốc không thể nguỵ tạo — đây là thứ bẻ gãy lời chối của Thẩm Tú Manh.",
+    "Thùng số bảy của đơn hàng ngày 14 tháng 3 nằm sáu năm ở giá dưới cùng kho tiệm Vãn Đăng dưới một tấm nilon; trên nắp có hai tấm thẻ ngà dán chồng nửa phần, một của Tô Vãn Ninh và một của Tô Mạn. Bên trong: đôi giày da đánh xi dở, mấy quyển sổ tay, đồng hồ đeo tay hết pin, khung ảnh chụp Cố Trầm Chu đứng cùng người đàn bà mặc áo len lạc đà cúc thứ hai khác màu, tờ phiếu giao di vật, và phong bì \"hồ sơ bên đặt\" đựng lệnh dọn bản gốc.",
+    "[VẪN ẨN SAU KHI TRUYỆN KẾT — chỉ người đọc biết, không nhân vật nào trong truyện nhận ra] Kỷ Hàm là người của quỹ Trạm Hải, cài vào Cố Thị từ trước vụ chìm tàu; chiếc nhẫn bạc ở ngón áp út tay trái là nhẫn cưới đăng ký kín với con gái Lục Chính Đình, và chính anh ta là người mở cửa cho đội dọn ngày 14 tháng 3. Chuỗi dấu vết để lại: lời khen về đánh giá trên mạng cho một tiệm không có trang đánh giá nào (ch.1), việc vào được căn hộ tầng 39 khi chưa có ai với lý do mượn thẻ bảo vệ (ch.2), và việc ra ngoài nghe điện thoại đúng lúc dòng ghi về chiếc nhẫn bạc được đọc to (ch.3). Chìa khoá thứ ba của căn penthouse vẫn nằm trong tay anh ta và chưa bao giờ bị thu hồi.",
+    "Công ty quản lý toà nhà cho tiệm Vãn Đăng thuê mặt bằng ở phố Trường Nhạc đã đổi chủ ngày thứ hai của hợp đồng: Cố Trầm Chu mua đứt lúc mười giờ bốn mươi, thông báo chấm dứt theo điều khoản sáu chấm hai bị huỷ, tiệm được ký lại mười năm theo giá cũ.",
+    "Bản án tuyên bố Cố Trầm Chu đã chết đã bị rút: hội đồng rút đơn đề nghị toà giữ nguyên bản án trước mười một giờ trưa ngày lễ giỗ, và anh có giấy khôi phục thân phận, quyết định của toà, biên bản sang tên tài sản từ di sản người đã mất về chủ sở hữu còn sống.",
+    "Thẩm Tú Manh nộp đơn rời mọi chức vụ ở Cố Thị vào ba giờ chiều ngày lễ giỗ lần thứ sáu.",
+    "Tiệm Vãn Đăng đóng cửa một tuần sau lễ giỗ; chủ tiệm tự dán thông báo ghi rõ lý do là chính mình đã đưa tài sản của một khách hàng ra trước mặt người ngoài, vi phạm điều khoản bảo mật do tiệm đặt ra, kèm danh sách khách ký gửi và lịch hẹn trả đồ. Tấm biển gỗ Tô Mạn khắc được hạ xuống, lau sạch, gói vải và cất vào thùng đồ được giữ.",
+    "Tiệm mở lại dưới tấm biển mới giữ nguyên chữ Vãn của Tô Mạn và đổi chữ Đăng thành chữ Quy — tên Vãn Quy do hai người cùng chọn trên một tờ giấy nháp kẻ ô như phiếu nhận việc."
+  ],
+  "timeline": [
+    {
+      "chapter": 3,
+      "when": "3 tháng 3, sáu năm trước",
+      "note": "Ngày ký tờ lệnh dọn di vật — sớm hơn tai nạn mười một ngày. Chỉ được công bố ở chương 3."
+    },
+    {
+      "chapter": 1,
+      "when": "14 tháng 3, sáu năm trước",
+      "note": "Tai nạn chìm tàu ngoài khơi Chu San; cũng là ngày mất ghi trên giấy tờ của Cố Trầm Chu và ngày Tô Mạn nhận đơn hàng cuối cùng của đời mình."
+    },
+    {
+      "chapter": 3,
+      "when": "Mười một tháng sau tai nạn",
+      "note": "Cố Trầm Chu về đến căn hộ đã bị dọn sạch và nhặt tấm thẻ ngà dưới khe cửa phòng ngủ."
+    },
+    {
+      "chapter": 1,
+      "when": "Ngày thứ nhất của hợp đồng ba ngày, hiện tại — 9h15 sáng đến 9h tối",
+      "note": "Vãn Ninh nhận việc ở penthouse tầng 39 và hỏi câu hỏi thứ nhất trước chiếc ca sứ quai mẻ; tấm thẻ ngà rơi khỏi ví Cố Trầm Chu rồi bị anh giật lại; trưa ở sảnh Cố Vân Kiêu doạ hợp đồng thuê mặt bằng; chín giờ tối cô gọi hỏi ngày mất, mở sổ nghề của mẹ và thấy trang cuối ghi đúng ngày ấy."
+    },
+    {
+      "chapter": 2,
+      "when": "Ngày thứ hai của hợp đồng — 8h sáng đến 11h đêm",
+      "note": "Câu hỏi thứ hai trước chiếc áo khoác len của mẹ anh; công ty quản lý toà nhà cắt hợp đồng thuê lúc sáng và tin đồn lan trong nhóm nghề; hai giờ chiều Cố Vân Kiêu mang tiền tới tiệm và bị trả lại bằng hoá đơn; bốn giờ chiều thông báo cắt hợp đồng bị huỷ vì công ty đổi chủ (Cố Trầm Chu mua lúc 10h40); bảy giờ tối cô lên trả hợp đồng; mười một giờ đêm cô đọc hết trang cuối sổ nghề."
+    },
+    {
+      "chapter": 2,
+      "when": "Ngày thứ ba của hợp đồng — 3h chiều",
+      "note": "Vãn Ninh đóng thùng cuối cùng và ký phiếu bàn giao tạm; Cố Trầm Chu đưa chìa khoá căn phòng cuối hành lang và cô mở cửa."
+    },
+    {
+      "chapter": 3,
+      "when": "Ngày thứ ba, ngay sau đó đến ba giờ sáng hôm sau",
+      "note": "Anh nói ra sáu năm đi tìm nét chữ và đọc tấm thẻ trong ví; cô về kho tiệm tìm ra thùng số bảy, cắt niêm phong nhưng không mở phong bì \"hồ sơ bên đặt\"; ngồi cân nhắc bốn tiếng; ba giờ sáng tra tên khách hàng và ráp được tên Thẩm Tú Manh với dòng thứ ba trong sổ nghề."
+    },
+    {
+      "chapter": 3,
+      "when": "Sáng hôm sau, 7 giờ — lễ giỗ lần thứ sáu tại tư gia nhà họ Cố",
+      "note": "Vãn Ninh đặt thùng số bảy lên bàn thờ, đối chiếu số hợp đồng, rọc phong bì và công bố ngày ký mùng 3 tháng 3 cùng hai chữ ký; Thẩm Tú Manh đánh rơi tràng hạt và gọi ba lần cho số máy không ai bắt; cô đọc dòng ghi về người mở cửa đeo nhẫn bạc và Kỷ Hàm ra ngoài nghe điện thoại; câu hỏi thứ ba được hỏi cho một con người và Cố Trầm Chu đứng dậy ở hàng ghế cuối rồi ký đóng tờ phiếu. Trước 11h trưa hội đồng rút đơn; 3h chiều Thẩm Tú Manh rời Cố Thị."
+    },
+    {
+      "chapter": 3,
+      "when": "Một tuần sau lễ giỗ",
+      "note": "Tiệm Vãn Đăng đóng cửa theo thông báo do chính chủ tiệm viết; biển cũ được cất vào thùng đồ được giữ và biển mới mang tên Vãn Quy treo lên; hai người ôm nhau đúng một lần ngoài vỉa hè."
+    },
+    {
+      "chapter": 3,
+      "when": "Chiều thứ Sáu, trụ sở Cố Thị tầng mười tám — vĩ thanh",
+      "note": "Cố Trầm Chu ký xấp hồ sơ khôi phục thân phận và sang tên tài sản; Kỷ Hàm chìa bút, ống kính dừng ba giây trên chiếc nhẫn bạc ở ngón áp út tay trái anh ta."
+    }
+  ]
+}

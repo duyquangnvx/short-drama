@@ -14,7 +14,7 @@ _Avoid_: hồi, phần, quyển
 Bản đồ toàn truyện liệt kê các arc (premise, xung đột, phản diện hoạt động, điểm nổ), do Architect tạo ở `/novel-plan`.
 
 **Thread**:
-Sợi tình tiết/phục bút có id, vòng đời mở → tiến → đóng, theo dõi trong `bible/threads.yaml`.
+Sợi tình tiết/phục bút có id, vòng đời mở → tiến → đóng, theo dõi trong `bible/threads.json`.
 _Avoid_: foreshadowing, phục bút (khi nói về bản ghi có id)
 
 ### Vận hành pipeline
@@ -26,7 +26,7 @@ Lát cắt context tối thiểu điều phối gom cho một vai trước khi s
 Nguồn sự thật về trạng thái truyện (nhân vật, thread, timeline) trong `bible/`; chỉ Continuity được ghi.
 
 **Recap**:
-Tóm tắt có cấu trúc (YAML) của một chương đã canonize; transaction log của truyện, nuôi ngược context pack các chương sau.
+Tóm tắt có cấu trúc (JSON) của một chương đã canonize; transaction log của truyện, nuôi ngược context pack các chương sau.
 
 **Canonize**:
 Chốt chương vào chính sử — chỉ xảy ra sau khi Continuity cập nhật bible xong; bible và chương không bao giờ lệch nhau.

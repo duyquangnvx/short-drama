@@ -1,0 +1,11 @@
+{
+  "threads": [
+    {
+      "id": "T01",
+      "desc": "mô tả sợi tình tiết/phục bút, một câu",
+      "openedIn": 1,
+      "status": "open",
+      "lastTouched": 1
+    }
+  ]
+}

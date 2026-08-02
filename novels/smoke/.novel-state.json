@@ -1,0 +1,20 @@
+{
+  "currentStep": "export",
+  "currentArc": 1,
+  "completedChapters": 3,
+  "chapterStatus": { "1": "canonized", "2": "canonized", "3": "canonized" },
+  "flags": [],
+  "styleGuideLocked": true,
+  "config": {
+    "title": "Di Vật Của Người Còn Sống",
+    "genre": ["Tổng tài bá đạo", "Ngọt sủng"],
+    "audience": "hướng nữ",
+    "tone": "ngọt ngược",
+    "ending": "HE",
+    "totalChapters": 3,
+    "chapterWords": [2500, 3200],
+    "arcChapters": [3, 3],
+    "setting": "china",
+    "language": "vi-VN"
+  }
+}

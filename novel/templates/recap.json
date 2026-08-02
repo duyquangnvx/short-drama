@@ -1,0 +1,7 @@
+{
+  "chapter": 1,
+  "events": ["sự kiện theo thứ tự xảy ra, mỗi mục một câu"],
+  "stateChanges": { "<Tên nhân vật>": "thay đổi trạng thái sau chương" },
+  "threads": { "opened": [], "advanced": ["T01"], "closed": [] },
+  "newCharacters": []
+}

@@ -1,0 +1,14 @@
+{
+  "characters": {
+    "<Tên nhân vật>": {
+      "role": "chính | phản diện T1..T4 | phụ",
+      "status": "trạng thái hiện tại, một câu",
+      "location": "đang ở đâu",
+      "knows": ["điều nhân vật đã biết (để tránh lộ/quên thông tin)"],
+      "relationships": { "<Tên khác>": "quan hệ + trạng thái hiện tại" },
+      "lastSeen": 0
+    }
+  },
+  "world": ["sự thật thế giới đã thiết lập, mỗi mục một câu"],
+  "timeline": [{ "chapter": 0, "when": "mốc thời gian trong truyện", "note": "sự kiện neo" }]
+}

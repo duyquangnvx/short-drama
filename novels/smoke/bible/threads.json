@@ -1,0 +1,46 @@
+{
+  "threads": [
+    {
+      "id": "T01",
+      "desc": "Cái chết trên giấy tờ của Cố Trầm Chu — đóng ở chương 3: hội đồng rút đơn đề nghị toà giữ nguyên bản án, thân phận được khôi phục bằng quyết định của toà",
+      "openedIn": 1,
+      "status": "closed",
+      "lastTouched": 3
+    },
+    {
+      "id": "T02",
+      "desc": "Tấm thẻ ngà trong ví và bốn trăm tấm còn lại — đóng ở chương 3: anh nói ra sáu năm thu mua mọi lô đồ dán thẻ Vãn Đăng để tìm nét chữ, cô đọc được nội dung tấm thẻ trong ví",
+      "openedIn": 1,
+      "status": "closed",
+      "lastTouched": 3
+    },
+    {
+      "id": "T03",
+      "desc": "Sổ nghề Tô Mạn và đơn hàng cuối cùng ngày 14 tháng 3 — đóng ở chương 3: sổ thành vật chứng đối chiếu số hợp đồng ngay trên bàn thờ",
+      "openedIn": 1,
+      "status": "closed",
+      "lastTouched": 3
+    },
+    {
+      "id": "T04",
+      "desc": "Chìa khoá thứ ba — người mở cửa hôm ấy, nhẫn bạc tay trái. CỐ Ý ĐỂ MỞ: chương 3 mới hé đúng ba giây ở vĩ thanh, ống kính dừng trên chiếc nhẫn bạc ngón áp út tay trái Kỷ Hàm lúc anh ta chìa bút; không nhân vật nào trong truyện nhận ra, chỉ người đọc biết",
+      "openedIn": 2,
+      "status": "open",
+      "lastTouched": 3
+    },
+    {
+      "id": "T05",
+      "desc": "Tuyến tình cảm: từ khách hàng thành người nhà — đóng ở chương 3: anh ký vào ô \"người thân xác nhận\" và viết thêm một dòng ngoài mẫu; biển mới mang tên hai người cùng chọn",
+      "openedIn": 1,
+      "status": "closed",
+      "lastTouched": 3
+    },
+    {
+      "id": "T06",
+      "desc": "Tiệm Vãn Đăng bị ép: mặt bằng, danh tiếng, và cái giá của việc phá lệ — đóng ở chương 3: tiệm tự đóng cửa vì chủ tiệm phá điều khoản bảo mật của chính mình, rồi mở lại dưới tên Vãn Quy",
+      "openedIn": 1,
+      "status": "closed",
+      "lastTouched": 3
+    }
+  ]
+}
