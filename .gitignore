@@ -1,13 +1,8 @@
-# Tệp làm việc sinh ra trong quá trình sáng tác
-.drama-state.json
-creative-plan.md
-characters.md
-episode-directory.md
-episodes/
-novel/
-reviews/
-compliance-report.md
-export/
+# Repo này là phòng sáng tác: tác phẩm trong projects/ được commit, không giấu.
+# Bản toolkit cũ ignore episodes/, novel/, reviews/… — những dòng đó đã bị bỏ
+# vì chúng nuốt luôn cả episodes/ của fixture mà không ai biết.
+
+node_modules/
 
 # Tệp hệ thống
 .DS_Store
