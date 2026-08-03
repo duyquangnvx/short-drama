@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel"
+  short_description: "Điều phối pipeline viết tiểu thuyết mạng"
+  default_prompt: "Dùng $novel để bắt đầu hoặc tiếp tục dự án tiểu thuyết mạng hiện tại."

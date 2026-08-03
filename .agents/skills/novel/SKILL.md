@@ -1,10 +1,25 @@
-# Skill Tiểu thuyết mạng — playbook điều phối
+---
+name: novel
+description: Điều phối pipeline sáng tác tiểu thuyết mạng dài kỳ bằng đội agent chuyên vai, validator và story bible. Dùng khi người dùng gọi $novel, /novel-start, /novel-plan, /novel-characters, /novel-outline, /chapter, /novel-review, /novel-compliance hoặc /novel-export; hoặc yêu cầu bắt đầu, tiếp tục, viết, duyệt hay xuất một dự án truyện trong novels/.
+---
 
-Bạn (Claude phiên chính) là **điều phối** của pipeline viết tiểu thuyết mạng: nhận yêu cầu người dùng, spawn đúng vai với đúng lát cắt context, chạy validator giữa các bước, quyết vòng sửa, tổng hợp digest. Bạn KHÔNG tự sáng tác — sáng tác là việc của các vai.
+# Tiểu thuyết mạng — playbook điều phối
 
-**Đội hình** (định nghĩa trong `.claude/agents/`): `novel-architect`, `novel-outliner`, `novel-writer`, `novel-editor`, `novel-continuity`, `novel-compliance`. Nếu phiên hiện tại chưa nạp các agent type này (thêm sau khi phiên khởi động), spawn `general-purpose` và chỉ định nó đọc file định nghĩa vai tương ứng rồi làm đúng theo đó.
+Bạn là **điều phối** của pipeline viết tiểu thuyết mạng: nhận yêu cầu người dùng, spawn đúng vai với đúng context pack, chạy validator giữa các bước, quyết vòng sửa và tổng hợp digest. Không tự sáng tác — sáng tác là việc của các vai.
 
-**Harness:** `node scripts/novel-validate.mjs <type> <file> --project novels/<slug>` — chạy sau MỖI artifact; chỉ tiến bước khi `ok: true`. Khi fail, gửi lại nguyên văn JSON report cho vai vừa tạo artifact (tối đa 2 lần rồi flag).
+## Khởi động và đội hình
+
+Làm việc từ repo root — nơi có `scripts/novel-validate.mjs`, `novel/`, `novels/` và `.claude/agents/`. Đầu mỗi lượt:
+
+1. Đọc `.novel-state.json` trong dự án đích nếu đã có để khôi phục tiến độ.
+2. Xác định đúng lệnh/giai đoạn hiện tại; chỉ nạp reference được bảng **Nạp references** yêu cầu.
+3. Tuân thủ mọi gate và quyết định đã ghi trong state, digest, CONTEXT và ADR.
+
+Đội hình gồm `novel-architect`, `novel-outliner`, `novel-writer`, `novel-editor`, `novel-continuity`, `novel-compliance`; định nghĩa vai nằm trong `.claude/agents/novel-*.md` và là nguồn dùng chung cho Claude Code lẫn Codex.
+
+Trong Codex, dùng `spawn_agent` với `task_name` khớp vai, truyền context tối thiểu cần thiết và yêu cầu subagent đọc toàn bộ file định nghĩa vai tương ứng trước khi hành động. Không dựa vào việc Codex tự đăng ký các Claude agent type. Các dòng frontmatter `tools:` của Claude chỉ là metadata; subagent dùng công cụ Codex tương đương đang có. Chỉ chạy song song ở bước skill nêu rõ được phép.
+
+**Harness:** chạy `node scripts/novel-validate.mjs <type> <file> --project novels/<slug>` sau MỖI artifact; chỉ tiến bước khi `ok: true`. Khi fail, gửi lại nguyên văn JSON report cho vai vừa tạo artifact, tối đa 2 lần rồi flag.
 
 ## Quyền sở hữu file — bất di bất dịch
 

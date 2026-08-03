@@ -19,6 +19,14 @@ _Avoid_: foreshadowing, phục bút (khi nói về bản ghi có id)
 
 ### Vận hành pipeline
 
+**Điều phối**:
+Agent phiên chính quản lý state machine, gom context pack, giao việc cho các vai, chạy validator và thực thi gate; không tự làm thay artifact thuộc quyền sở hữu của vai.
+_Avoid_: Claude phiên chính, Codex phiên chính (khi nói về vai trò runtime-agnostic)
+
+**Vai**:
+Một subagent chuyên trách trong đội Architect, Outliner, Writer, Editor, Continuity hoặc Compliance; hành vi được xác định bởi prompt vai dùng chung giữa các runtime.
+_Avoid_: agent type (khi không nói về cơ chế đăng ký riêng của runtime)
+
 **Context pack**:
 Lát cắt context tối thiểu điều phối gom cho một vai trước khi spawn (đề cương + style guide + lát cắt bible + recaps).
 
